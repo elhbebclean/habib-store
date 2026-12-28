@@ -1,6 +1,11 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
+    <!-- Initialize dataLayer before lazy-loaded GTM so zero early clicks are lost -->
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    </script>
+
     <!-- Microsoft Clarity -->
     <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
@@ -32,116 +37,248 @@
             window.addEventListener(event, loadGTM, { once: true, passive: true });
         });
 
-        setTimeout(loadGTM, 2000);
+        setTimeout(loadGTM, 5500);
     });
     </script>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Habib Store | جاليري الزلط والأحجار للديكور واللاندسكيب. توريد وتركيب زلط أبيض، أسيوطي، بركاني وميكس ألوان للفلل والقصور في مصر بإشراف هندسي.">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="author" content="Habib Store">
 
-    <!-- Favicon -->
+    <!-- Favicon & Manifest -->
     <link rel="icon" href="https://res.cloudinary.com/dwa0e5sup/image/upload/c_pad,w_192,h_192,f_auto/v1775695027/My%20Brand/Habib_Landscape_Boutique_lfd7am.png" type="image/png" sizes="192x192">
     <link rel="apple-touch-icon" href="https://res.cloudinary.com/dwa0e5sup/image/upload/c_pad,w_192,h_192,f_auto/v1775695027/My%20Brand/Habib_Landscape_Boutique_lfd7am.png">
+    <link rel="manifest" href="/manifest.json">
 
     <title>أسعار وتوريد الزلط والأحجار الديكورية للحدائق | Habib Store</title>
+
+    <link rel="preconnect" href="https://res.cloudinary.com" crossorigin>
+    <link rel="dns-prefetch" href="https://res.cloudinary.com">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Preload Hero LCP image -->
+    <link rel="preload" as="image" href="../assets/images/zalat/zalat-garden-ideas-luxury.jpg" fetchpriority="high">
 
     <link rel="canonical" href="https://habib-landscape-boutique.com/products/white-marble.html">
     <link rel="alternate" hreflang="ar-EG" href="https://habib-landscape-boutique.com/products/white-marble.html">
     <link rel="alternate" hreflang="x-default" href="https://habib-landscape-boutique.com/products/white-marble.html">
 
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_EG">
+    <meta property="og:site_name" content="Habib Store">
     <meta property="og:title" content="Habib Store | مقايسة وتنسيق حدائق الزلط والأحجار">
     <meta property="og:description" content="جاليري الزلط والأحجار للديكور واللاندسكيب. توريد وتركيب زلط بأعلى جودة وإشراف هندسي في مصر.">
     <meta property="og:url" content="https://habib-landscape-boutique.com/products/white-marble.html">
-    <meta property="og:image" content="https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto:eco,f_auto,w_600/v1775695027/My%20Brand/Habib_Landscape_Boutique_lfd7am.png">
+    <meta property="og:image" content="https://habib-landscape-boutique.com/assets/images/zalat/zalat-garden-ideas-luxury.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Habib Store | مقايسة وتنسيق حدائق الزلط والأحجار">
+    <meta name="twitter:description" content="جاليري الزلط والأحجار للديكور واللاندسكيب. توريد وتركيب زلط بأعلى جودة وإشراف هندسي في مصر.">
+    <meta name="twitter:image" content="https://habib-landscape-boutique.com/assets/images/zalat/zalat-garden-ideas-luxury.jpg">
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" as="style" crossorigin onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"></noscript>
+
     <link rel="stylesheet" href="../style.css">
     <script src="../main.js" defer></script>
 
+    <!-- Structured Data Graph (valid without Product offers/review/aggregateRating) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "HomeAndConstructionBusiness",
+          "@id": "https://habib-landscape-boutique.com/#organization",
+          "name": "Habib Store",
+          "image": "https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto,f_auto,w_600/v1775695027/My%20Brand/Habib_Landscape_Boutique_lfd7am.png",
+          "url": "https://habib-landscape-boutique.com/",
+          "telephone": "+201505543649",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "شارع 105",
+            "addressLocality": "المعادي",
+            "addressRegion": "القاهرة",
+            "postalCode": "11728",
+            "addressCountry": "EG"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 29.9628,
+            "longitude": 31.2590
+          },
+          "areaServed": [
+            { "@type": "City", "name": "Cairo" },
+            { "@type": "City", "name": "Giza" },
+            { "@type": "Neighborhood", "name": "New Cairo" },
+            { "@type": "City", "name": "Sheikh Zayed" }
+          ],
+          "description": "جاليري الزلط والأحجار للديكور واللاندسكيب. توريد وتركيب زلط أبيض، أسيوطي، بركاني وميكس ألوان للفلل والقصور في مصر بإشراف هندسي.",
+          "priceRange": "$$$$"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "الرئيسية",
+              "item": "https://habib-landscape-boutique.com/index.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "معرض الزلط والأحجار الديكورية",
+              "item": "https://habib-landscape-boutique.com/products/white-marble.html"
+            }
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://habib-landscape-boutique.com/products/white-marble.html#webpage",
+          "name": "أسعار وتوريد الزلط والأحجار الديكورية للحدائق | Habib Store",
+          "description": "Habib Store | جاليري الزلط والأحجار للديكور واللاندسكيب. توريد وتركيب زلط أبيض، أسيوطي، بركاني وميكس ألوان للفلل والقصور في مصر بإشراف هندسي.",
+          "url": "https://habib-landscape-boutique.com/products/white-marble.html",
+          "inLanguage": "ar-EG",
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://habib-landscape-boutique.com/assets/images/zalat/zalat-garden-ideas-luxury.jpg"
+          },
+          "isPartOf": {
+            "@type": "WebSite",
+            "name": "Habib Landscape Boutique",
+            "url": "https://habib-landscape-boutique.com/"
+          },
+          "publisher": {
+            "@id": "https://habib-landscape-boutique.com/#organization"
+          }
+        }
+      ]
+    }
+    </script>
+
     <style>
         :root { --royal-green: #1a3c34; --gold: #c5a059; --soft-bg: #f8f9fa; }
-        body { font-family: 'Cairo', sans-serif; background-color: var(--soft-bg); margin: 0; padding: 0; color: #333; scroll-behavior: smooth; overflow-x: hidden; }
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Cairo', sans-serif; background-color: var(--soft-bg); margin: 0; padding: 0; color: #333; overflow-x: clip; }
+        img { max-width: 100%; }
+
+        .skip-link { position: absolute; top: -100px; right: 16px; background: var(--royal-green); color: #fff; padding: 10px 16px; border-radius: 6px; z-index: 2000; text-decoration: none; font-weight: 700; }
+        .skip-link:focus { top: 12px; }
 
         .cart-float { position: fixed; top: 70px; left: 20px; background: white; color: var(--royal-green); width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 5px 15px rgba(0,0,0,0.15); text-decoration: none; z-index: 1000; font-size: 1.2rem; transition: 0.3s; border: 1px solid rgba(197, 160, 89, 0.5); }
         .cart-float:hover { transform: scale(1.1) rotate(5deg); color: var(--gold); border-color: var(--gold); }
         .cart-badge { position: absolute; top: -5px; right: -5px; background: var(--gold); color: #1a3c34; font-size: 0.75rem; width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
 
-        .hero-banner { position: relative; width: 100%; min-height: 550px; overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 20px; box-sizing: border-box; background: var(--royal-green); }
+        .hero-banner { position: relative; width: 100%; min-height: 550px; overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 40px 20px; background: var(--royal-green); }
         .hero-banner img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; filter: brightness(0.60); }
-        .hero-content { position: relative; z-index: 2; text-align: center; color: white; max-width: 900px; width: 100%; animation: fadeInUp 1.2s ease-out; }
-        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        .hero-content { position: relative; z-index: 2; text-align: center; color: white; max-width: 900px; width: 100%; animation: fadeInUp 1.0s ease-out; }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+        .hero-phone { display: inline-flex; align-items: center; gap: 10px; background: rgba(26, 60, 52, 0.85); color: #fff; padding: 8px 25px; border-radius: 50px; border: 1px solid var(--gold); font-weight: bold; font-size: 1.1rem; margin-bottom: 20px; backdrop-filter: blur(5px); direction: ltr; text-decoration: none; transition: 0.3s; }
+        .hero-phone:hover { background: var(--gold); color: var(--royal-green); }
+        .hero-phone:hover i { color: var(--royal-green) !important; }
         .hero-content h1 { font-size: clamp(2rem, 5vw, 3.8rem); font-weight: 800; margin: 0 0 15px 0; line-height: 1.3; text-shadow: 0 5px 20px rgba(0,0,0,0.6); }
-        .hero-content p { font-size: clamp(1.1rem, 3vw, 1.5rem); opacity: 0.95; font-weight: 300; margin-top: 10px; line-height: 1.6; text-shadow: 0 2px 10px rgba(0,0,0,0.6); }
+        .hero-content p { font-size: clamp(1.05rem, 3vw, 1.45rem); opacity: 0.95; font-weight: 400; margin: 10px auto 0; line-height: 1.7; text-shadow: 0 2px 10px rgba(0,0,0,0.6); max-width: 780px; }
+        .hero-speed-pill { margin-top: 25px; color: var(--royal-green); background: var(--gold); display: inline-flex; align-items: center; gap: 8px; padding: 12px 28px; border-radius: 30px; font-weight: 800; font-size: 1.05rem; box-shadow: 0 10px 25px rgba(197, 160, 89, 0.4); }
 
-        .container { max-width: 1400px; margin: 60px auto; padding: 0 15px; }
-        .section-header { text-align: center; margin-bottom: 60px; }
-        .section-header h2 { font-size: 2.5rem; color: var(--royal-green); font-weight: 800; position: relative; display: inline-block; padding-bottom: 15px; }
+        .breadcrumbs { max-width: 1400px; margin: 24px auto 0; padding: 0 15px; font-size: 0.9rem; color: #666; font-weight: 600; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+        .breadcrumbs a { color: var(--royal-green); text-decoration: none; }
+        .breadcrumbs a:hover { color: var(--gold); text-decoration: underline; }
+        .breadcrumbs span[aria-hidden="true"] { color: #999; }
+
+        .container { max-width: 1400px; margin: 40px auto 70px; padding: 0 15px; }
+        .section-header { text-align: center; margin-bottom: 50px; }
+        .section-header h2 { font-size: clamp(1.75rem, 3.5vw, 2.5rem); color: var(--royal-green); font-weight: 800; position: relative; display: inline-block; padding-bottom: 15px; margin: 0; }
         .section-header h2::after { content: ''; position: absolute; bottom: 0; left: 25%; width: 50%; height: 3px; background: var(--gold); border-radius: 10px; }
 
-        .product-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; margin-bottom: 80px; }
+        .product-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; margin-bottom: 50px; }
         @media (min-width: 992px) { .product-grid { grid-template-columns: repeat(4, 1fr); gap: 30px; } }
 
-        .card { background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.04); transition: 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275); text-decoration: none; border: 1px solid rgba(0,0,0,0.03); display: flex; flex-direction: column; position: relative; }
-        .card:hover { transform: translateY(-12px); box-shadow: 0 30px 60px rgba(0,0,0,0.1); border-color: var(--gold); z-index: 2; }
+        .card { background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.04); transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); border: 1px solid rgba(0,0,0,0.04); display: flex; flex-direction: column; position: relative; }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 28px 55px rgba(0,0,0,0.1); border-color: var(--gold); z-index: 2; }
 
         .badge { position: absolute; top: 12px; right: 12px; background: var(--gold); color: #112621; font-size: 0.65rem; padding: 5px 10px; border-radius: 4px; font-weight: 900; z-index: 5; text-transform: uppercase; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
 
-        .img-wrapper { width: 100%; aspect-ratio: 1/1; overflow: hidden; position: relative; background: #fff; padding: 10px; box-sizing: border-box; }
-        .img-wrapper img { width: 100%; height: 100%; object-fit: contain; transition: 0.8s; }
-        .card:hover .img-wrapper img { transform: scale(1.08); }
+        .img-wrapper { width: 100%; aspect-ratio: 1/1; overflow: hidden; position: relative; background: #fff; padding: 10px; }
+        .img-wrapper img { width: 100%; height: 100%; object-fit: contain; transition: 0.6s ease; display: block; }
+        .card:hover .img-wrapper img { transform: scale(1.06); }
 
         .card-body { padding: 18px; text-align: center; flex-grow: 1; display: flex; flex-direction: column; }
         .card-body span { color: var(--gold); font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 8px; }
         .card-body h3 { margin: 0; font-size: 1.1rem; color: var(--royal-green); font-weight: 800; line-height: 1.4; }
-        .card-body p { color: #444; font-size: 0.9rem; margin-top: 10px; font-weight: 600; line-height: 1.6; }
+        .card-body p { color: #444; font-size: 0.9rem; margin: 10px 0 0; font-weight: 600; line-height: 1.6; }
 
-        .price-note { color: #777; font-size: 0.8rem; margin-top: 12px; font-style: italic; font-weight: 400; }
+        .price-note { color: #666; font-size: 0.8rem; margin-top: auto; padding-top: 12px; font-style: italic; font-weight: 400; }
         .card-actions { padding: 10px 18px 18px; display: flex; flex-direction: column; gap: 10px; }
-        .btn-add-cart { background: var(--royal-green); color: white; border: none; padding: 14px; border-radius: 12px; cursor: pointer; font-family: inherit; font-weight: 700; transition: 0.3s; display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 0.95rem; }
+        .btn-add-cart { background: var(--royal-green); color: white; border: none; padding: 13px; border-radius: 12px; cursor: pointer; font-family: inherit; font-weight: 700; transition: 0.3s; display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 0.95rem; }
         .btn-add-cart:hover { background: var(--gold); color: var(--royal-green); transform: translateY(-2px); }
-        .btn-details { text-align: center; color: var(--royal-green); font-size: 0.9rem; font-weight: 700; text-decoration: none; border: 2px solid var(--royal-green); padding: 12px; border-radius: 12px; transition: 0.3s; display: block; }
+        .btn-add-cart.added { background: #25d366; color: #fff; }
+        .btn-details { text-align: center; color: var(--royal-green); font-size: 0.9rem; font-weight: 700; text-decoration: none; border: 2px solid var(--royal-green); padding: 11px; border-radius: 12px; transition: 0.3s; display: block; }
         .btn-details:hover { background: var(--royal-green); color: white; }
 
-        .catalog-float-btn { position: fixed; bottom: 105px; right: 40px; background: var(--royal-green); color: white; padding: 12px 25px; border-radius: 50px; cursor: pointer; z-index: 1000; font-weight: 800; display: flex; align-items: center; gap: 10px; box-shadow: 0 10px 25px rgba(0,0,0,0.25); border: 1px solid var(--gold); transition: 0.3s; }
-        .catalog-float-btn:hover { background: #fff; color: var(--royal-green); border-color: var(--royal-green); transform: translateY(-5px); }
+        .spider-web-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin: 10px auto 30px; }
+        .spider-btn { background: #fff; border: 1.5px solid var(--gold); color: var(--royal-green); padding: 12px 22px; border-radius: 30px; font-weight: 700; font-size: 0.95rem; text-decoration: none; transition: 0.3s; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.04); }
+        .spider-btn:hover { background: var(--gold); color: #fff; transform: translateY(-2px); }
 
-        .catalog-lightbox { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); z-index: 3000; display: none; align-items: center; justify-content: center; flex-direction: column; backdrop-filter: blur(5px); }
+        .catalog-float-btn { position: fixed; bottom: 112px; right: 40px; background: var(--royal-green); color: white; padding: 12px 24px; border-radius: 50px; cursor: pointer; z-index: 1000; font-family: inherit; font-size: 0.95rem; line-height: 1.2; font-weight: 800; display: inline-flex; align-items: center; gap: 10px; box-shadow: 0 10px 25px rgba(0,0,0,0.25); border: 1px solid var(--gold); transition: 0.3s; }
+        .catalog-float-btn:hover { background: #fff; color: var(--royal-green); border-color: var(--royal-green); transform: translateY(-4px); }
+
+        .catalog-lightbox { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.92); z-index: 3000; display: none; align-items: center; justify-content: center; flex-direction: column; padding: 64px 16px 24px; backdrop-filter: blur(5px); }
         .catalog-lightbox.active { display: flex; }
-        .slider-container { position: relative; width: 90%; max-width: 800px; text-align: center; }
-        .slider-container img { max-width: 100%; max-height: 75vh; border-radius: 15px; box-shadow: 0 0 30px rgba(0,0,0,0.5); border: 2px solid var(--gold); }
-        .close-btn { position: absolute; top: -50px; right: 0; color: white; font-size: 2.5rem; background: none; border: none; cursor: pointer; transition: 0.3s; z-index: 10; }
-        .close-btn:hover { color: var(--gold); transform: scale(1.1); }
-        .nav-arrow { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,0.2); color: white; border: none; width: 50px; height: 50px; border-radius: 50%; cursor: pointer; font-size: 1.2rem; transition: 0.3s; z-index: 5; }
+        .slider-container { position: relative; width: 92%; max-width: 820px; text-align: center; }
+        .slider-container img { max-width: 100%; max-height: 68vh; border-radius: 15px; box-shadow: 0 0 30px rgba(0,0,0,0.5); border: 2px solid var(--gold); object-fit: contain; }
+        .close-btn { position: fixed; top: 18px; right: 24px; color: white; font-size: 2.5rem; line-height: 1; background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.25); border-radius: 50%; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: 0.3s; z-index: 3010; }
+        .close-btn:hover { color: var(--gold); border-color: var(--gold); transform: scale(1.08); }
+        .nav-arrow { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,0.22); color: white; border: none; width: 48px; height: 48px; border-radius: 50%; cursor: pointer; font-size: 1.2rem; transition: 0.3s; z-index: 5; display: flex; align-items: center; justify-content: center; }
         .nav-arrow:hover { background: var(--gold); color: var(--royal-green); }
-        .nav-left { left: -70px; } .nav-right { right: -70px; }
-        @media (max-width: 768px) { .nav-left { left: 10px; } .nav-right { right: 10px; } .close-btn { top: -40px; right: 10px; } }
-        .order-design-btn { margin-top: 25px; background: #25d366; color: white; padding: 15px 35px; border-radius: 50px; text-decoration: none; font-weight: 700; display: flex; align-items: center; gap: 10px; transition: 0.3s; box-shadow: 0 10px 20px rgba(37, 211, 102, 0.2); }
+        .nav-left { left: -66px; }
+        .nav-right { right: -66px; }
+        .order-design-btn { margin-top: 20px; background: #25d366; color: white; padding: 14px 32px; border-radius: 50px; border: none; cursor: pointer; font-family: inherit; font-size: 1rem; font-weight: 700; display: inline-flex; align-items: center; gap: 10px; transition: 0.3s; box-shadow: 0 10px 20px rgba(37, 211, 102, 0.2); }
         .order-design-btn:hover { background: #1ebe57; transform: translateY(-3px); }
-        #catalogDescription { margin-top: 18px; color: #fff; text-align: center; font-size: 1rem; line-height: 1.8; max-width: 850px; padding: 0 16px; }
+        #catalogDescription { margin-top: 16px; color: #fff; text-align: center; font-size: 1rem; line-height: 1.8; max-width: 850px; padding: 0 16px; }
 
-        .expert-btn { position: fixed; bottom: 40px; right: 40px; background: #25d366; color: white; padding: 18px 35px; border-radius: 60px; text-decoration: none; box-shadow: 0 15px 35px rgba(37, 211, 102, 0.4); z-index: 1000; font-weight: 700; display: flex; align-items: center; gap: 15px; transition: 0.4s; animation: pulseBtn 2s infinite; }
-        @keyframes pulseBtn { 0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); } 70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); } 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); } }
-        .expert-btn:hover { transform: scale(1.05); background: #1ebe57; animation: none; }
-        @media (max-width: 768px) {
-            .expert-btn { bottom: 20px; right: 20px; padding: 15px 25px; animation: pulseBtnMobile 2s infinite; }
-            @keyframes pulseBtnMobile { 0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); } 70% { box-shadow: 0 0 0 10px rgba(37, 211, 102, 0); } 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); } }
-            .expert-btn span { display: none; }
-            .catalog-float-btn { bottom: 75px !important; right: 20px !important; }
-        }
+        .expert-btn { position: fixed; bottom: 40px; right: 40px; background: #25d366; color: white; padding: 18px 35px; border-radius: 60px; text-decoration: none; box-shadow: 0 15px 35px rgba(37, 211, 102, 0.35); z-index: 1000; font-weight: 700; display: flex; align-items: center; gap: 15px; transition: 0.3s; }
+        .expert-btn:hover { transform: translateY(-4px) scale(1.03); background: #1ebe57; }
 
-        #smartGlassSlider { position: fixed; bottom: 110px; left: 50%; transform: translate(-50%, 200%); background: rgba(255, 255, 255, 0.65); backdrop-filter: blur(15px); -webkit-backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.4); border-radius: 20px; padding: 10px 20px; display: flex; gap: 20px; z-index: 999; transition: 1s cubic-bezier(0.175, 0.885, 0.32, 1.275); box-shadow: 0 15px 35px rgba(0,0,0,0.15); width: max-content; }
+        #smartGlassSlider { position: fixed; bottom: 110px; left: 50%; transform: translate(-50%, 200%); background: rgba(255, 255, 255, 0.65); backdrop-filter: blur(15px); -webkit-backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.4); border-radius: 20px; padding: 10px 20px; display: flex; gap: 20px; z-index: 999; transition: 1s cubic-bezier(0.175, 0.885, 0.32, 1.275); box-shadow: 0 15px 35px rgba(0,0,0,0.15); width: max-content; max-width: calc(100vw - 24px); }
         #smartGlassSlider.visible { transform: translate(-50%, 0); }
         .smart-glass-item { display: flex; flex-direction: column; align-items: center; text-decoration: none; transition: 0.3s; }
         .smart-glass-item:hover { transform: translateY(-5px); }
         .smart-glass-item img { width: 50px; height: 50px; object-fit: cover; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
         .smart-glass-item span { font-size: 0.75rem; color: var(--royal-green); font-weight: 800; margin-top: 5px; }
+
+        @media (max-width: 768px) {
+            .cart-float { top: 64px; left: 14px; width: 46px; height: 46px; }
+            .hero-banner { min-height: 450px; padding: 36px 16px; }
+            .hero-speed-pill { font-size: 0.92rem; padding: 10px 20px; }
+            .product-grid { gap: 12px; }
+            .card-body { padding: 14px 10px; }
+            .card-body h3 { font-size: 0.98rem; }
+            .card-body p { font-size: 0.82rem; }
+            .card-actions { padding: 8px 10px 14px; gap: 8px; }
+            .btn-add-cart, .btn-details { padding: 10px 8px; font-size: 0.84rem; }
+            .nav-left { left: 8px; }
+            .nav-right { right: 8px; }
+            .close-btn { top: 14px; right: 14px; width: 44px; height: 44px; font-size: 2rem; }
+            .expert-btn { bottom: 20px; right: 20px; padding: 14px 17px; border-radius: 50%; }
+            .expert-btn span { display: none; }
+            .catalog-float-btn { bottom: 84px; right: 20px; padding: 11px 18px; font-size: 0.88rem; }
+            #smartGlassSlider { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; background: rgba(255, 255, 255, 0.94); bottom: 146px; padding: 8px 14px; gap: 14px; }
+            .card:hover, .card:hover .img-wrapper img, .smart-glass-item:hover, .btn-add-cart:hover { transform: none !important; }
+            .container { margin-bottom: 120px; }
+        }
     </style>
 </head>
 <body>
 
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NT75WPGT" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+    <a class="skip-link" href="#main-content">تخطي إلى المحتوى</a>
 
     <header>
         <a href="https://habib-landscape-boutique.com/index.html" class="logo">HABIB STORE</a>
@@ -162,8 +299,9 @@
             <a href="https://habib-landscape-boutique.com/products/marble.html"><i class="fas fa-cubes" aria-hidden="true"></i> معرض الرخام</a>
             <a href="https://habib-landscape-boutique.com/products/white-marble.html"><i class="fas fa-gem" aria-hidden="true"></i> معرض الزلط</a>
             <a href="https://habib-landscape-boutique.com/products/trees.html"><i class="fas fa-tree" aria-hidden="true"></i> معرض الأشجار</a>
+            <a href="https://habib-landscape-boutique.com/blog/index.html"><i class="fas fa-book-open" aria-hidden="true"></i> المدونة الهندسية</a>
             <a href="https://habib-landscape-boutique.com/contact.html" class="mobile-menu-contact-link"><i class="fas fa-envelope" aria-hidden="true"></i> اتصل بنا</a>
-    </nav>
+        </nav>
     </div>
 
     <a href="../cart.html" class="cart-float" title="قائمة المقايسة" aria-label="الذهاب إلى قائمة المقايسة">
@@ -171,273 +309,295 @@
         <span class="cart-badge" id="cartCount">0</span>
     </a>
 
-    <section class="hero-banner">
-        <img src="../assets/images/zalat/zalat-garden-ideas-luxury.jpg" alt="تصميم حدائق فاخرة بالزلط" fetchpriority="high">
-        <div class="hero-content">
-            <div style="display: inline-flex; align-items: center; gap: 10px; background: rgba(26, 60, 52, 0.85); padding: 8px 25px; border-radius: 50px; border: 1px solid var(--gold); font-weight: bold; font-size: 1.1rem; margin-bottom: 20px; backdrop-filter: blur(5px); direction: ltr;">
-                <i class="fas fa-phone-alt" style="color: var(--gold);" aria-hidden="true"></i> +20 150 554 3649
+    <main id="main-content">
+        <section class="hero-banner">
+            <img src="../assets/images/zalat/zalat-garden-ideas-luxury.jpg" alt="تصميم حدائق فاخرة بالزلط" fetchpriority="high" decoding="async">
+            <div class="hero-content">
+                <a href="tel:+201505543649" class="hero-phone" aria-label="اتصل على رقم 01505543649">
+                    <i class="fas fa-phone-alt" style="color: var(--gold);" aria-hidden="true"></i> +20 150 554 3649
+                </a>
+                <h1>صمم مساحتك بروعة الزلط والأحجار..</h1>
+                <p>اختار اللي يناسب ذوقك من الزلط الطبيعي وأحجار الديكور، ضيفهم للمقايسة، وسيب الباقي لخبراء Habib Store للتوريد والتركيب الهندسي.</p>
+                <div class="hero-speed-pill">
+                    <i class="fas fa-stopwatch" aria-hidden="true"></i> معاينة فورية وتركيب دقيق في خلال 48 ساعة
+                </div>
             </div>
-            <h1>صمم مساحتك بروعة الزلط والأحجار..</h1>
-            <p>اختار اللي يناسب ذوقك من الزلط الطبيعي وأحجار الديكور، ضيفهم للمقايسة، وسيب الباقي لخبراء Habib Store للتوريد والتركيب الهندسي.</p>
-            <div style="margin-top: 25px; color: #fff; background: var(--gold); display: inline-block; padding: 12px 30px; border-radius: 30px; font-weight: 800; font-size: 1.1rem; box-shadow: 0 10px 25px rgba(197, 160, 89, 0.4);">
-                <i class="fas fa-stopwatch" style="margin-left: 8px;" aria-hidden="true"></i> معاينة فورية وتركيب دقيق في خلال 48 ساعة
+        </section>
+
+        <nav class="breadcrumbs" aria-label="مسار التنقل">
+            <a href="https://habib-landscape-boutique.com/index.html">الرئيسية</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">معرض الزلط والأحجار الديكورية</span>
+        </nav>
+
+        <div class="container">
+            <div class="section-header">
+                <h2>مجموعة الزلط والأحجار النادرة</h2>
+            </div>
+
+            <div class="product-grid">
+
+                <div class="card">
+                    <div class="img-wrapper">
+                        <div class="badge">BEST SELLER</div>
+                        <img src="../assets/images/zalat/white-zalat.jpg" alt="زلط أبيض Habib White Zalat" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card-body">
+                        <span>Royal Collection</span>
+                        <h3>Habib White Zalat</h3>
+                        <p>إشراقة نقية تضيء مسارات قصركم بهدوء</p>
+                        <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
+                    </div>
+                    <div class="card-actions">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, 'white-zalat', 'Habib White Zalat', 'zalat', '../assets/images/zalat/white-zalat.jpg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
+                        <a href="zalat.html?id=white-zalat" class="btn-details">عرض التفاصيل</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="img-wrapper">
+                        <div class="badge">PREMIUM</div>
+                        <img src="../assets/images/zalat/zalat-asyuti-v2.jpeg" alt="زلط أسيوطي Habib Asyuti Zalat" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card-body">
+                        <span>Heritage Line</span>
+                        <h3>Habib Asyuti Zalat V2</h3>
+                        <p>أصالة التاريخ في تصميم حدائقكم الخاصة</p>
+                        <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
+                    </div>
+                    <div class="card-actions">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, 'asyuti-v2', 'Habib Asyuti Zalat V2', 'zalat', '../assets/images/zalat/zalat-asyuti-v2.jpeg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
+                        <a href="zalat.html?id=asyuti-v2" class="btn-details">عرض التفاصيل</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="img-wrapper">
+                        <div class="badge">ENGINEER'S CHOICE</div>
+                        <img src="../assets/images/zalat/zalat-black-royal.jpg" alt="زلط أسود ملكي Habib Black Royal Zalat" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card-body">
+                        <span>Majestic Series</span>
+                        <h3>Habib Black Royal Zalat</h3>
+                        <p>فخامة الغموض والتباين المعماري الراقي</p>
+                        <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
+                    </div>
+                    <div class="card-actions">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, 'black-royal', 'Habib Black Royal Zalat', 'zalat', '../assets/images/zalat/zalat-black-royal.jpg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
+                        <a href="zalat.html?id=black-royal" class="btn-details">عرض التفاصيل</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="img-wrapper">
+                        <div class="badge">HIGH QUALITY</div>
+                        <img src="../assets/images/zalat/zalat-black-volcanic.jpeg" alt="زلط بركاني أسود Habib Black Volcanic" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card-body">
+                        <span>Nature Elite</span>
+                        <h3>Habib Black Volcanic Zalat</h3>
+                        <p>قوة الطبيعة تتجسد في مساحاتكم الخارجية</p>
+                        <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
+                    </div>
+                    <div class="card-actions">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, 'black-volcanic', 'Habib Black Volcanic Zalat', 'zalat', '../assets/images/zalat/zalat-black-volcanic.jpeg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
+                        <a href="zalat.html?id=black-volcanic" class="btn-details">عرض التفاصيل</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="img-wrapper">
+                        <div class="badge">BEST SELLER</div>
+                        <img src="../assets/images/zalat/zalat-light-gray.jpg" alt="زلط رمادي فاتح Habib Light Gray Zalat" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card-body">
+                        <span>Serene Touch</span>
+                        <h3>Habib Light Gray Zalat</h3>
+                        <p>لمسة من السكينة والتوازن البصري</p>
+                        <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
+                    </div>
+                    <div class="card-actions">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, 'light-gray', 'Habib Light Gray Zalat', 'zalat', '../assets/images/zalat/zalat-light-gray.jpg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
+                        <a href="zalat.html?id=light-gray" class="btn-details">عرض التفاصيل</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="img-wrapper">
+                        <div class="badge">ENGINEER'S CHOICE</div>
+                        <img src="../assets/images/zalat/zalat-mix-colors.jpeg" alt="زلط ميكس ألوان Habib Mix Colors Zalat" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card-body">
+                        <span>Harmony Blend</span>
+                        <h3>Habib Mix Colors Zalat</h3>
+                        <p>سيمفونية لونية تعانق جمال الطبيعة</p>
+                        <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
+                    </div>
+                    <div class="card-actions">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, 'mix-colors', 'Habib Mix Colors Zalat', 'zalat', '../assets/images/zalat/zalat-mix-colors.jpeg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
+                        <a href="zalat.html?id=mix-colors" class="btn-details">عرض التفاصيل</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="img-wrapper">
+                        <div class="badge">PREMIUM</div>
+                        <img src="../assets/images/zalat/zalat-mix-colors_.jpg" alt="زلط ميكس حصري Habib Elite Mix Colors" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card-body">
+                        <span>Exclusive Blend</span>
+                        <h3>Habib Elite Mix Colors</h3>
+                        <p>توليفة حصرية لأصحاب الذوق الاستثنائي</p>
+                        <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
+                    </div>
+                    <div class="card-actions">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, 'mix-colors-2', 'Habib Elite Mix Colors', 'zalat', '../assets/images/zalat/zalat-mix-colors_.jpg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
+                        <a href="zalat.html?id=mix-colors-2" class="btn-details">عرض التفاصيل</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="img-wrapper">
+                        <div class="badge">SPECIAL</div>
+                        <img src="../assets/images/zalat/zalat-red-volcanic.jpeg" alt="زلط بركاني أحمر Habib Red Volcanic" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card-body">
+                        <span>Warm Elegance</span>
+                        <h3>Habib Red Volcanic Zalat</h3>
+                        <p>دفء وجاذبية تضفي طابعاً فريداً للاندسكيب</p>
+                        <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
+                    </div>
+                    <div class="card-actions">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, 'red-volcanic', 'Habib Red Volcanic Zalat', 'zalat', '../assets/images/zalat/zalat-red-volcanic.jpeg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
+                        <a href="zalat.html?id=red-volcanic" class="btn-details">عرض التفاصيل</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="img-wrapper">
+                        <div class="badge">BEST SELLER</div>
+                        <img src="../assets/images/zalat/zalat-white-marble-v1.jpeg" alt="زلط رخام أبيض Habib White Marble V1" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card-body">
+                        <span>Marble Core</span>
+                        <h3>Habib White Marble Zalat V1</h3>
+                        <p>بريق الرخام في صورته الطبيعية الساحرة</p>
+                        <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
+                    </div>
+                    <div class="card-actions">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, 'white-marble-v1', 'Habib White Marble Zalat V1', 'zalat', '../assets/images/zalat/zalat-white-marble-v1.jpeg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
+                        <a href="zalat.html?id=white-marble-v1" class="btn-details">عرض التفاصيل</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="img-wrapper">
+                        <div class="badge">LUXURY</div>
+                        <img src="../assets/images/zalat/zalat-white-marble-v2.jpeg" alt="زلط رخام أبيض Habib White Marble V2" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card-body">
+                        <span>Luxury Marble</span>
+                        <h3>Habib White Marble Zalat V2</h3>
+                        <p>انعكاس للفخامة المطلقة في كل زاوية</p>
+                        <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
+                    </div>
+                    <div class="card-actions">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, 'white-marble-v2', 'Habib White Marble Zalat V2', 'zalat', '../assets/images/zalat/zalat-white-marble-v2.jpeg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
+                        <a href="zalat.html?id=white-marble-v2" class="btn-details">عرض التفاصيل</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="img-wrapper">
+                        <div class="badge">ENGINEER'S CHOICE</div>
+                        <img src="../assets/images/zalat/stone-mica-grey.jpeg" alt="حجر مايكا رمادي Habib Mica Grey Stone" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card-body">
+                        <span>Premium Facades</span>
+                        <h3>Habib Stone Mica Grey</h3>
+                        <p>عراقة الملمس الحجري للواجهات الراقية</p>
+                        <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
+                    </div>
+                    <div class="card-actions">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, 'mica-grey', 'Habib Stone Mica Grey', 'zalat', '../assets/images/zalat/stone-mica-grey.jpeg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
+                        <a href="zalat.html?id=mica-grey" class="btn-details">عرض التفاصيل</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="img-wrapper">
+                        <div class="badge">PREMIUM</div>
+                        <img src="../assets/images/zalat/stone-mica-red.jpeg" alt="حجر مايكا أحمر Habib Mica Red Stone" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card-body">
+                        <span>Modern Classic</span>
+                        <h3>Habib Stone Mica Red</h3>
+                        <p>تألق التفاصيل الهندسية في المعمار الحديث</p>
+                        <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
+                    </div>
+                    <div class="card-actions">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, 'mica-red', 'Habib Stone Mica Red', 'zalat', '../assets/images/zalat/stone-mica-red.jpeg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
+                        <a href="zalat.html?id=mica-red" class="btn-details">عرض التفاصيل</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="spider-web-links" aria-label="أدلة هندسية مرتبطة">
+                <a href="../blog/01-luxury-roof-zalat-decor.html" class="spider-btn">
+                    <i class="fas fa-book-open" aria-hidden="true"></i> دليل تنسيق الرووف بالزلط الديكوري
+                </a>
+                <a href="../blog/09-stone-marble-zalat-supply-regions-egypt.html" class="spider-btn">
+                    <i class="fas fa-truck" aria-hidden="true"></i> خريطة توريد الزلط وتكلفة الشحن
+                </a>
             </div>
         </div>
-    </section>
-
-    <div class="container">
-        <div class="section-header">
-            <h2>مجموعة الزلط والأحجار النادرة</h2>
-        </div>
-
-        <div class="product-grid">
-
-            <div class="card">
-                <div class="img-wrapper">
-                    <div class="badge">BEST SELLER</div>
-                    <img src="../assets/images/zalat/white-zalat.jpg" alt="زلط أبيض Habib White Zalat" loading="lazy">
-                </div>
-                <div class="card-body">
-                    <span>Royal Collection</span>
-                    <h3>Habib White Zalat</h3>
-                    <p>إشراقة نقية تضيء مسارات قصركم بهدوء</p>
-                    <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
-                </div>
-                <div class="card-actions">
-                    <button type="button" class="btn-add-cart" onclick="quickAddToCart('white-zalat', 'Habib White Zalat', 'zalat', '../assets/images/zalat/white-zalat.jpg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
-                    <a href="zalat.html?id=white-zalat" class="btn-details">عرض التفاصيل</a>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="img-wrapper">
-                    <div class="badge">PREMIUM</div>
-                    <img src="../assets/images/zalat/zalat-asyuti-v2.jpeg" alt="زلط أسيوطي Habib Asyuti Zalat" loading="lazy">
-                </div>
-                <div class="card-body">
-                    <span>Heritage Line</span>
-                    <h3>Habib Asyuti Zalat V2</h3>
-                    <p>أصالة التاريخ في تصميم حدائقكم الخاصة</p>
-                    <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
-                </div>
-                <div class="card-actions">
-                    <button type="button" class="btn-add-cart" onclick="quickAddToCart('asyuti-v2', 'Habib Asyuti Zalat V2', 'zalat', '../assets/images/zalat/zalat-asyuti-v2.jpeg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
-                    <a href="zalat.html?id=asyuti-v2" class="btn-details">عرض التفاصيل</a>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="img-wrapper">
-                    <div class="badge">ENGINEER'S CHOICE</div>
-                    <img src="../assets/images/zalat/zalat-black-royal.jpg" alt="زلط أسود ملكي Habib Black Royal Zalat" loading="lazy">
-                </div>
-                <div class="card-body">
-                    <span>Majestic Series</span>
-                    <h3>Habib Black Royal Zalat</h3>
-                    <p>فخامة الغموض والتباين المعماري الراقي</p>
-                    <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
-                </div>
-                <div class="card-actions">
-                    <button type="button" class="btn-add-cart" onclick="quickAddToCart('black-royal', 'Habib Black Royal Zalat', 'zalat', '../assets/images/zalat/zalat-black-royal.jpg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
-                    <a href="zalat.html?id=black-royal" class="btn-details">عرض التفاصيل</a>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="img-wrapper">
-                    <div class="badge">HIGH QUALITY</div>
-                    <img src="../assets/images/zalat/zalat-black-volcanic.jpeg" alt="زلط بركاني أسود Habib Black Volcanic" loading="lazy">
-                </div>
-                <div class="card-body">
-                    <span>Nature Elite</span>
-                    <h3>Habib Black Volcanic Zalat</h3>
-                    <p>قوة الطبيعة تتجسد في مساحاتكم الخارجية</p>
-                    <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
-                </div>
-                <div class="card-actions">
-                    <button type="button" class="btn-add-cart" onclick="quickAddToCart('black-volcanic', 'Habib Black Volcanic Zalat', 'zalat', '../assets/images/zalat/zalat-black-volcanic.jpeg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
-                    <a href="zalat.html?id=black-volcanic" class="btn-details">عرض التفاصيل</a>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="img-wrapper">
-                    <div class="badge">BEST SELLER</div>
-                    <img src="../assets/images/zalat/zalat-light-gray.jpg" alt="زلط رمادي فاتح Habib Light Gray Zalat" loading="lazy">
-                </div>
-                <div class="card-body">
-                    <span>Serene Touch</span>
-                    <h3>Habib Light Gray Zalat</h3>
-                    <p>لمسة من السكينة والتوازن البصري</p>
-                    <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
-                </div>
-                <div class="card-actions">
-                    <button type="button" class="btn-add-cart" onclick="quickAddToCart('light-gray', 'Habib Light Gray Zalat', 'zalat', '../assets/images/zalat/zalat-light-gray.jpg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
-                    <a href="zalat.html?id=light-gray" class="btn-details">عرض التفاصيل</a>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="img-wrapper">
-                    <div class="badge">ENGINEER'S CHOICE</div>
-                    <img src="../assets/images/zalat/zalat-mix-colors.jpeg" alt="زلط ميكس ألوان Habib Mix Colors Zalat" loading="lazy">
-                </div>
-                <div class="card-body">
-                    <span>Harmony Blend</span>
-                    <h3>Habib Mix Colors Zalat</h3>
-                    <p>سيمفونية لونية تعانق جمال الطبيعة</p>
-                    <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
-                </div>
-                <div class="card-actions">
-                    <button type="button" class="btn-add-cart" onclick="quickAddToCart('mix-colors', 'Habib Mix Colors Zalat', 'zalat', '../assets/images/zalat/zalat-mix-colors.jpeg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
-                    <a href="zalat.html?id=mix-colors" class="btn-details">عرض التفاصيل</a>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="img-wrapper">
-                    <div class="badge">PREMIUM</div>
-                    <img src="../assets/images/zalat/zalat-mix-colors_.jpg" alt="زلط ميكس حصري Habib Elite Mix Colors" loading="lazy">
-                </div>
-                <div class="card-body">
-                    <span>Exclusive Blend</span>
-                    <h3>Habib Elite Mix Colors</h3>
-                    <p>توليفة حصرية لأصحاب الذوق الاستثنائي</p>
-                    <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
-                </div>
-                <div class="card-actions">
-                    <button type="button" class="btn-add-cart" onclick="quickAddToCart('mix-colors-2', 'Habib Elite Mix Colors', 'zalat', '../assets/images/zalat/zalat-mix-colors_.jpg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
-                    <a href="zalat.html?id=mix-colors-2" class="btn-details">عرض التفاصيل</a>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="img-wrapper">
-                    <div class="badge">SPECIAL</div>
-                    <img src="../assets/images/zalat/zalat-red-volcanic.jpeg" alt="زلط بركاني أحمر Habib Red Volcanic" loading="lazy">
-                </div>
-                <div class="card-body">
-                    <span>Warm Elegance</span>
-                    <h3>Habib Red Volcanic Zalat</h3>
-                    <p>دفء وجاذبية تضفي طابعاً فريداً للاندسكيب</p>
-                    <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
-                </div>
-                <div class="card-actions">
-                    <button type="button" class="btn-add-cart" onclick="quickAddToCart('red-volcanic', 'Habib Red Volcanic Zalat', 'zalat', '../assets/images/zalat/zalat-red-volcanic.jpeg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
-                    <a href="zalat.html?id=red-volcanic" class="btn-details">عرض التفاصيل</a>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="img-wrapper">
-                    <div class="badge">BEST SELLER</div>
-                    <img src="../assets/images/zalat/zalat-white-marble-v1.jpeg" alt="زلط رخام أبيض Habib White Marble V1" loading="lazy">
-                </div>
-                <div class="card-body">
-                    <span>Marble Core</span>
-                    <h3>Habib White Marble Zalat V1</h3>
-                    <p>بريق الرخام في صورته الطبيعية الساحرة</p>
-                    <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
-                </div>
-                <div class="card-actions">
-                    <button type="button" class="btn-add-cart" onclick="quickAddToCart('white-marble-v1', 'Habib White Marble Zalat V1', 'zalat', '../assets/images/zalat/zalat-white-marble-v1.jpeg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
-                    <a href="zalat.html?id=white-marble-v1" class="btn-details">عرض التفاصيل</a>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="img-wrapper">
-                    <div class="badge">LUXURY</div>
-                    <img src="../assets/images/zalat/zalat-white-marble-v2.jpeg" alt="زلط رخام أبيض Habib White Marble V2" loading="lazy">
-                </div>
-                <div class="card-body">
-                    <span>Luxury Marble</span>
-                    <h3>Habib White Marble Zalat V2</h3>
-                    <p>انعكاس للفخامة المطلقة في كل زاوية</p>
-                    <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
-                </div>
-                <div class="card-actions">
-                    <button type="button" class="btn-add-cart" onclick="quickAddToCart('white-marble-v2', 'Habib White Marble Zalat V2', 'zalat', '../assets/images/zalat/zalat-white-marble-v2.jpeg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
-                    <a href="zalat.html?id=white-marble-v2" class="btn-details">عرض التفاصيل</a>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="img-wrapper">
-                    <div class="badge">ENGINEER'S CHOICE</div>
-                    <img src="../assets/images/zalat/stone-mica-grey.jpeg" alt="حجر مايكا رمادي Habib Mica Grey Stone" loading="lazy">
-                </div>
-                <div class="card-body">
-                    <span>Premium Facades</span>
-                    <h3>Habib Stone Mica Grey</h3>
-                    <p>عراقة الملمس الحجري للواجهات الراقية</p>
-                    <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
-                </div>
-                <div class="card-actions">
-                    <button type="button" class="btn-add-cart" onclick="quickAddToCart('mica-grey', 'Habib Stone Mica Grey', 'zalat', '../assets/images/zalat/stone-mica-grey.jpeg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
-                    <a href="zalat.html?id=mica-grey" class="btn-details">عرض التفاصيل</a>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="img-wrapper">
-                    <div class="badge">PREMIUM</div>
-                    <img src="../assets/images/zalat/stone-mica-red.jpeg" alt="حجر مايكا أحمر Habib Mica Red Stone" loading="lazy">
-                </div>
-                <div class="card-body">
-                    <span>Modern Classic</span>
-                    <h3>Habib Stone Mica Red</h3>
-                    <p>تألق التفاصيل الهندسية في المعمار الحديث</p>
-                    <div class="price-note">السعر يحدد بدقة عند المعاينة الفنية</div>
-                </div>
-                <div class="card-actions">
-                    <button type="button" class="btn-add-cart" onclick="quickAddToCart('mica-red', 'Habib Stone Mica Red', 'zalat', '../assets/images/zalat/stone-mica-red.jpeg')"><i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة</button>
-                    <a href="zalat.html?id=mica-red" class="btn-details">عرض التفاصيل</a>
-                </div>
-            </div>
-
-        </div>
-    </div>
+    </main>
 
     <div id="smartGlassSlider">
         <a href="grass-gallery.html" class="smart-glass-item">
-            <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_150,q_auto:eco,f_auto/v1775700146/grass-50mm.jpg_jksw1m.jpg" alt="معرض النجيل" width="50" height="50" loading="lazy">
+            <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_150,q_auto:eco,f_auto/v1775700146/grass-50mm.jpg_jksw1m.jpg" alt="معرض النجيل" width="50" height="50" loading="lazy" decoding="async">
             <span>معرض النجيل</span>
         </a>
         <a href="marble.html" class="smart-glass-item">
-            <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_150,q_auto:eco,f_auto/v1775732441/habib-landscape-boutique-luxury-wall-cladding-villa.jpg_xtxuid.jpg" alt="معرض الرخام" width="50" height="50" loading="lazy">
+            <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_150,q_auto:eco,f_auto/v1775732441/habib-landscape-boutique-luxury-wall-cladding-villa.jpg_xtxuid.jpg" alt="معرض الرخام" width="50" height="50" loading="lazy" decoding="async">
             <span>معرض الرخام</span>
         </a>
         <a href="trees.html" class="smart-glass-item">
-            <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_150,q_auto:eco,f_auto/v1775785894/Banana_Palmo_idrc9m.jpg" alt="معرض الأشجار" width="50" height="50" loading="lazy">
+            <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_150,q_auto:eco,f_auto/v1775785894/Banana_Palmo_idrc9m.jpg" alt="معرض الأشجار" width="50" height="50" loading="lazy" decoding="async">
             <span>معرض الأشجار</span>
         </a>
     </div>
 
-    <a href="https://wa.me/201505543649" class="expert-btn" target="_blank" rel="noopener" aria-label="تواصل معنا عبر الواتساب للاستشارة والمقايسة">
+    <a href="https://wa.me/201505543649" class="expert-btn" target="_blank" rel="noopener noreferrer" aria-label="تواصل معنا عبر الواتساب للاستشارة والمقايسة">
         <i class="fab fa-whatsapp" style="font-size: 1.6rem;" aria-hidden="true"></i>
         <span>استشارة هندسية ومقايسة مجانية</span>
     </a>
 
-    <div class="catalog-float-btn" onclick="openCatalog()">
+    <button type="button" class="catalog-float-btn" onclick="safeOpenCatalog()" aria-label="شاهد تنفيذاتنا في الزلط">
         <i class="fas fa-camera" aria-hidden="true"></i> شاهد تنفيذاتنا في الزلط
-    </div>
+    </button>
 
-    <div id="catalogLightbox" class="catalog-lightbox" onclick="closeCatalog(event)">
-        <button class="close-btn" onclick="closeCatalog(event)" aria-label="إغلاق المعرض">&times;</button>
-        <div class="slider-container">
-            <button class="nav-arrow nav-left" onclick="prevCatalogImage()" aria-label="الصورة السابقة"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
-            <img id="catalogMainImage" src="" alt="تنفيذ زلط Habib Store" loading="lazy">
-            <button class="nav-arrow nav-right" onclick="nextCatalogImage()" aria-label="الصورة التالية"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+    <div id="catalogLightbox" class="catalog-lightbox" role="dialog" aria-modal="true" aria-label="معرض تنفيذات الزلط" onclick="if (typeof closeCatalog === 'function') closeCatalog(event);">
+        <button type="button" id="catalogCloseBtn" class="close-btn" onclick="event.stopPropagation(); if (typeof closeCatalog === 'function') closeCatalog(event);" aria-label="إغلاق المعرض">&times;</button>
+        <div class="slider-container" onclick="event.stopPropagation();">
+            <button type="button" class="nav-arrow nav-left" onclick="event.stopPropagation(); if (typeof prevCatalogImage === 'function') prevCatalogImage();" aria-label="الصورة السابقة"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+            <img id="catalogMainImage" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="تنفيذ زلط Habib Store" loading="lazy" decoding="async">
+            <button type="button" class="nav-arrow nav-right" onclick="event.stopPropagation(); if (typeof nextCatalogImage === 'function') nextCatalogImage();" aria-label="الصورة التالية"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
         </div>
-        <div id="catalogDescription"></div>
-        <a id="orderDesignBtn" href="javascript:void(0)" onclick="orderCurrentDesign()" class="order-design-btn" rel="noopener">
+        <div id="catalogDescription" onclick="event.stopPropagation();"></div>
+        <button type="button" id="orderDesignBtn" class="order-design-btn" onclick="event.stopPropagation(); if (typeof orderCurrentDesign === 'function') orderCurrentDesign();">
             أريد تنفيذ هذا التصميم <i class="fab fa-whatsapp" style="font-size: 1.3rem;" aria-hidden="true"></i>
-        </a>
+        </button>
     </div>
 
     <footer>
         <p class="footer-brand">HABIB STORE</p>
+        <p style="margin: 6px 0 18px; font-size: 0.95rem;">
+            <i class="fas fa-map-marker-alt" style="color: var(--gold);" aria-hidden="true"></i> شارع 105، المعادي، القاهرة، مصر
+            &nbsp;|&nbsp;
+            <a href="tel:+201505543649" dir="ltr" style="color: inherit; text-decoration: none; font-weight: 700;">+20 150 554 3649</a>
+        </p>
 
         <div class="footer-grid">
             <div class="footer-group">
@@ -459,15 +619,97 @@
     </footer>
 
     <script>
-        document.addEventListener('DOMContentLoaded', function () {
+        function updateCartCount() {
             if (typeof updateGlobalCartCount === 'function') {
                 updateGlobalCartCount();
+                return;
+            }
+            try {
+                let cart = JSON.parse(localStorage.getItem('cart')) || [];
+                let count = cart.reduce((total, item) => total + (item.quantity || 1), 0);
+                const badge = document.getElementById('cartCount');
+                if (badge) badge.textContent = count;
+            } catch (e) {
+                console.error("Cart empty or error reading it.", e);
+            }
+        }
+
+        function safeAddToCart(btn, id, title, category, imgPath) {
+            if (typeof quickAddToCart !== 'function') {
+                alert('جاري تحميل قائمة المقايسة — برجاء المحاولة بعد ثانية أو التواصل عبر واتساب.');
+                return;
+            }
+            quickAddToCart(id, title, category, imgPath);
+            updateCartCount();
+
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({
+                event: 'zalat_add_to_quote',
+                product_id: id,
+                product_name: title
+            });
+
+            if (btn) {
+                if (btn._resetTimer) clearTimeout(btn._resetTimer);
+                btn.classList.add('added');
+                btn.innerHTML = '<i class="fas fa-check-circle" aria-hidden="true"></i> تمت الإضافة للمقايسة';
+                btn._resetTimer = setTimeout(() => {
+                    btn.classList.remove('added');
+                    btn.innerHTML = '<i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة';
+                }, 2200);
+            }
+        }
+
+        function safeOpenCatalog() {
+            if (typeof openCatalog !== 'function') {
+                alert('جاري تحميل معرض الصور — برجاء المحاولة بعد لحظة.');
+                return;
+            }
+            openCatalog();
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({
+                event: 'zalat_catalog_open',
+                cta_location: 'floating_button'
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', updateCartCount);
+        window.addEventListener('storage', updateCartCount);
+        window.addEventListener('pageshow', updateCartCount);
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                const lb = document.getElementById('catalogLightbox');
+                const closeBtn = document.getElementById('catalogCloseBtn');
+                if (lb && lb.classList.contains('active') && closeBtn) {
+                    closeBtn.click();
+                }
             }
         });
 
-        window.addEventListener('storage', function () {
-            if (typeof updateGlobalCartCount === 'function') {
-                updateGlobalCartCount();
+        setTimeout(() => {
+            const glassSlider = document.getElementById('smartGlassSlider');
+            if (glassSlider) glassSlider.classList.add('visible');
+        }, window.innerWidth <= 768 ? 8000 : 5000);
+
+        document.addEventListener('click', function(event) {
+            const waTarget = event.target.closest('a[href*="wa.me"]');
+            if (waTarget) {
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({
+                    event: 'zalat_whatsapp_conversion',
+                    cta_location: 'whatsapp_click',
+                    link_url: waTarget.href
+                });
+            }
+            const telTarget = event.target.closest('a[href^="tel:"]');
+            if (telTarget) {
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({
+                    event: 'zalat_phone_click',
+                    cta_location: 'phone_call_click',
+                    link_url: telTarget.href
+                });
             }
         });
     </script>
