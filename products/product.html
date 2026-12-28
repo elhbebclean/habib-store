@@ -1,6 +1,11 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
+    <!-- Initialize dataLayer before lazy-loaded GTM so zero early clicks are lost -->
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    </script>
+
     <!-- Microsoft Clarity -->
     <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
@@ -33,132 +38,265 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Habib Store | تفاصيل ومواصفات النجيل الصناعي الفاخر. جودة احترافية للقصور والفلل، ملمس طبيعي، وتصريف مياه متقدم بإشراف هندسي.">
-    <meta name="robots" content="index, follow">
+    <meta name="description" content="Habib Store | تفاصيل ومواصفات النجيل الصناعي الفاخر. جودة أوروبية وتركية للقصور والفلل، ملمس طبيعي، وتصريف مياه متقدم بإشراف هندسي.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="author" content="Habib Store">
     <title>المواصفات الهندسية وتفاصيل النجيل الصناعي | Habib Store</title>
-    
+
+    <!-- Open Graph / Twitter Sharing Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_EG">
+    <meta property="og:site_name" content="Habib Store">
+    <meta property="og:title" content="المواصفات الهندسية وتفاصيل النجيل الصناعي | Habib Store">
+    <meta property="og:description" content="تفاصيل ومواصفات 7 موديلات نجيل صناعي أوروبي وتركي من Habib Store مع إشراف هندسي وتوريد وتركيب خلال 48 ساعة.">
+    <meta property="og:url" content="https://habib-landscape-boutique.com/products/product.html">
+    <meta property="og:image" content="https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto:eco,f_auto,e_contrast:10,e_brightness:5/v1775700146/grass-50mm.jpg_jksw1m.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="المواصفات الهندسية وتفاصيل النجيل الصناعي | Habib Store">
+    <meta name="twitter:description" content="تفاصيل ومواصفات 7 موديلات نجيل صناعي أوروبي وتركي من Habib Store بإشراف هندسي كامل.">
+    <meta name="twitter:image" content="https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto:eco,f_auto,e_contrast:10,e_brightness:5/v1775700146/grass-50mm.jpg_jksw1m.jpg">
+
     <!-- Updated Favicon from Cloudinary -->
     <link rel="icon" href="https://res.cloudinary.com/dwa0e5sup/image/upload/c_pad,w_192,h_192,f_auto/v1775695027/My%20Brand/Habib_Landscape_Boutique_lfd7am.png" type="image/png" sizes="192x192">
     <link rel="apple-touch-icon" href="https://res.cloudinary.com/dwa0e5sup/image/upload/c_pad,w_192,h_192,f_auto/v1775695027/My%20Brand/Habib_Landscape_Boutique_lfd7am.png">
+    <link rel="manifest" href="/manifest.json">
 
     <link rel="canonical" href="https://habib-landscape-boutique.com/products/product.html">
     <link rel="alternate" hreflang="ar-EG" href="https://habib-landscape-boutique.com/products/product.html">
     <link rel="alternate" hreflang="x-default" href="https://habib-landscape-boutique.com/products/product.html">
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="../style.css">
-    
+
     <script src="../main.js" defer></script>
 
+    <!-- Schema 1: BreadcrumbList -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "الرئيسية",
+          "item": "https://habib-landscape-boutique.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "معرض النجيل الصناعي",
+          "item": "https://habib-landscape-boutique.com/products/grass-gallery.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "المواصفات الهندسية وتفاصيل النجيل الصناعي",
+          "item": "https://habib-landscape-boutique.com/products/product.html"
+        }
+      ]
+    }
+    </script>
+
+    <!-- Schema 2: LocalBusiness -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "@id": "https://habib-landscape-boutique.com/#organization",
+      "name": "Habib Landscape Boutique - Habib Store",
+      "telephone": "+201505543649",
+      "url": "https://habib-landscape-boutique.com/",
+      "hasMap": "https://share.google/k9eOYEl5qNgi0W3uW",
+      "image": "https://res.cloudinary.com/dwa0e5sup/image/upload/v1775695027/My%20Brand/Habib_Landscape_Boutique_lfd7am.png",
+      "sameAs": [
+        "https://www.facebook.com/61559076547205/",
+        "https://share.google/k9eOYEl5qNgi0W3uW"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "شارع 105",
+        "addressLocality": "المعادي",
+        "addressRegion": "القاهرة",
+        "postalCode": "11728",
+        "addressCountry": "EG"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 29.9628,
+        "longitude": 31.2590
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Cairo" },
+        { "@type": "Neighborhood", "name": "Mivida" },
+        { "@type": "Neighborhood", "name": "Palm Hills" },
+        { "@type": "City", "name": "Sheikh Zayed" },
+        { "@type": "AdministrativeArea", "name": "North Coast Egypt" }
+      ]
+    }
+    </script>
+
+    <!-- Schema 3: WebPage (خالٍ من أخطاء Product عند عدم عرض سعر ثابت لكل موديل — يتحدث ديناميكياً بالـ JS) -->
     <script type="application/ld+json" id="productSchema">
     {
-      "@context": "https://schema.org/",
-      "@type": "Product",
-      "name": "Habib Premium Landscape Turf",
-      "description": "نجيل صناعي فاخر للقصور والفلل بضمان وتصريف متقدم وإشراف هندسي كامل من Habib Store.",
-      "brand": { "@type": "Brand", "name": "Habib Store" },
-      "url": "https://habib-landscape-boutique.com/",
-      "telephone": "+201505543649"
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Habib Anatolian Nature (50mm) | المواصفات الهندسية وتفاصيل النجيل الصناعي",
+      "description": "تفاصيل ومواصفات النجيل الصناعي الفاخر من Habib Store. جودة أوروبية وتركية للقصور والفلل، ملمس طبيعي، وتصريف مياه متقدم بإشراف هندسي.",
+      "url": "https://habib-landscape-boutique.com/products/product.html",
+      "inLanguage": "ar-EG",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto:eco,f_auto,e_contrast:10,e_brightness:5/v1775700146/grass-50mm.jpg_jksw1m.jpg"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Habib Landscape Boutique",
+        "url": "https://habib-landscape-boutique.com/"
+      },
+      "publisher": {
+        "@id": "https://habib-landscape-boutique.com/#organization"
+      }
     }
     </script>
 
     <style>
         :root { --royal-green: #1a3c34; --gold: #c5a059; --soft-gray: #f8fafa; }
+        * { box-sizing: border-box; }
         body { font-family: 'Cairo', sans-serif; background-color: var(--soft-gray); margin: 0; color: #333; line-height: 1.8; overflow-x: hidden; }
-        
+
+        .skip-link { position: absolute; top: -100px; right: 16px; background: var(--royal-green); color: #fff; padding: 10px 16px; border-radius: 6px; z-index: 2000; text-decoration: none; font-weight: 700; }
+        .skip-link:focus { top: 12px; }
+
         .cart-float { position: fixed; top: 20px; left: 20px; background: white; color: var(--royal-green); width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 5px 15px rgba(0,0,0,0.1); text-decoration: none; z-index: 1000; font-size: 1.2rem; transition: 0.3s; border: 1px solid rgba(197, 160, 89, 0.3); }
         .cart-float:hover { transform: scale(1.1); color: var(--gold); border-color: var(--gold); }
         .cart-badge { position: absolute; top: -5px; right: -5px; background: var(--gold); color: white; font-size: 0.75rem; width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
 
-        .product-wrapper { max-width: 1200px; margin: 80px auto; padding: 0 20px; display: flex; flex-wrap: wrap; gap: 60px; align-items: flex-start; }
-        .image-section { flex: 1.1; min-width: 350px; position: sticky; top: 40px; }
-        
-        .main-display { width: 100%; border-radius: 25px; overflow: hidden; box-shadow: 0 25px 50px rgba(0,0,0,0.1); background: #fff; border: 1px solid rgba(0,0,0,0.05); padding: 15px; box-sizing: border-box; position: relative; }
-        .main-display img { width: 100%; height: auto; max-height: 550px; object-fit: cover; display: block; transition: transform 0.6s ease; border-radius: 15px; }
+        .model-tabs-wrapper { max-width: 1200px; margin: 28px auto 0; padding: 0 20px; }
+        .model-tabs { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+        .model-tab { text-decoration: none; background: white; color: var(--royal-green); border: 1px solid rgba(26, 60, 52, 0.16); padding: 7px 15px; border-radius: 25px; font-size: 0.88rem; font-weight: 700; transition: 0.25s; white-space: nowrap; }
+        .model-tab:hover { border-color: var(--gold); color: var(--gold); }
+        .model-tab.active { background: var(--royal-green); color: #fff; border-color: var(--gold); }
+
+        .product-wrapper { max-width: 1200px; margin: 40px auto 60px; padding: 0 20px; display: flex; flex-wrap: wrap; gap: 50px; align-items: flex-start; }
+        .image-section { flex: 1.1 1 340px; min-width: 0; max-width: 100%; position: sticky; top: 40px; }
+
+        .main-display { width: 100%; border-radius: 25px; overflow: hidden; box-shadow: 0 25px 50px rgba(0,0,0,0.1); background: #fff; border: 1px solid rgba(0,0,0,0.05); padding: 15px; position: relative; }
+        .main-display img { width: 100%; height: auto; aspect-ratio: 4 / 3; max-height: 550px; object-fit: cover; display: block; transition: transform 0.6s ease; border-radius: 15px; background: #eef2ef; }
         .main-display:hover img { transform: scale(1.02); }
 
-        .content-section { flex: 1; min-width: 320px; padding-top: 10px; }
-        .brand-tag { color: var(--gold); font-size: 0.9rem; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; display: block; margin-bottom: 8px; }
-        
-        .phone-trust { display: inline-flex; align-items: center; gap: 8px; background: rgba(26, 60, 52, 0.08); padding: 6px 15px; border-radius: 20px; font-weight: bold; color: var(--royal-green); margin-bottom: 15px; font-size: 0.9rem; border: 1px solid rgba(26, 60, 52, 0.1); direction: ltr; }
-        
-        .content-section h1 { font-size: clamp(2rem, 4vw, 2.8rem); color: var(--royal-green); font-weight: 800; margin: 0 0 20px 0; line-height: 1.2; }
-        .luxury-line { width: 80px; height: 4px; background: var(--gold); margin-bottom: 25px; border-radius: 5px; }
-        
-        .description-text { font-size: 1.15rem; color: #444; margin-bottom: 30px; text-align: justify; font-weight: 500; line-height: 1.9; }
-        
-        .trust-badge { background: linear-gradient(135deg, rgba(26, 60, 52, 0.05) 0%, rgba(197, 160, 89, 0.1) 100%); border-right: 4px solid var(--gold); padding: 25px; border-radius: 12px; margin-bottom: 30px; position: relative; box-shadow: 0 10px 20px rgba(0,0,0,0.02); }
-        .trust-badge h4 { color: var(--royal-green); margin: 0 0 10px 0; font-size: 1.2rem; font-weight: 800; display: flex; align-items: center; gap: 10px; }
-        .trust-badge p { margin: 0; font-size: 1.05rem; color: #555; font-weight: 600; line-height: 1.6; }
-        
-        .speed-badge { display: inline-flex; align-items: center; gap: 8px; background: #fff; border: 1px solid var(--gold); padding: 10px 18px; border-radius: 8px; color: var(--royal-green); font-weight: 800; font-size: 0.95rem; margin-bottom: 40px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        .thumb-strip { display: flex; gap: 10px; margin-top: 14px; justify-content: center; flex-wrap: wrap; }
+        .thumb-btn { border: 2px solid transparent; padding: 3px; border-radius: 12px; background: #fff; cursor: pointer; box-shadow: 0 4px 10px rgba(0,0,0,0.06); transition: 0.25s; }
+        .thumb-btn:hover { border-color: rgba(197, 160, 89, 0.55); }
+        .thumb-btn.active { border-color: var(--gold); transform: translateY(-2px); }
+        .thumb-btn img { width: 76px; height: 60px; object-fit: cover; border-radius: 8px; display: block; }
 
-        .specs-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; margin-bottom: 40px; }
+        .content-section { flex: 1 1 320px; min-width: 0; max-width: 100%; padding-top: 10px; }
+        .brand-tag { color: var(--gold); font-size: 0.9rem; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; display: block; margin-bottom: 8px; }
+
+        .phone-trust { display: inline-flex; align-items: center; gap: 8px; background: rgba(26, 60, 52, 0.08); padding: 6px 15px; border-radius: 20px; font-weight: bold; color: var(--royal-green); margin-bottom: 15px; font-size: 0.9rem; border: 1px solid rgba(26, 60, 52, 0.1); direction: ltr; text-decoration: none; transition: 0.25s; }
+        .phone-trust:hover { background: var(--royal-green); color: #fff; }
+
+        .content-section h1 { font-size: clamp(1.9rem, 4vw, 2.7rem); color: var(--royal-green); font-weight: 800; margin: 0 0 20px 0; line-height: 1.2; }
+        .luxury-line { width: 80px; height: 4px; background: var(--gold); margin-bottom: 25px; border-radius: 5px; }
+
+        .description-text { font-size: 1.12rem; color: #444; margin-bottom: 30px; text-align: justify; font-weight: 500; line-height: 1.9; }
+
+        .trust-badge { background: linear-gradient(135deg, rgba(26, 60, 52, 0.05) 0%, rgba(197, 160, 89, 0.1) 100%); border-right: 4px solid var(--gold); padding: 25px; border-radius: 12px; margin-bottom: 30px; position: relative; box-shadow: 0 10px 20px rgba(0,0,0,0.02); }
+        .trust-badge h2 { color: var(--royal-green); margin: 0 0 10px 0; font-size: 1.2rem; font-weight: 800; display: flex; align-items: center; gap: 10px; }
+        .trust-badge p { margin: 0; font-size: 1.02rem; color: #555; font-weight: 600; line-height: 1.65; }
+
+        .speed-badge { display: inline-flex; align-items: center; gap: 8px; background: #fff; border: 1px solid var(--gold); padding: 10px 18px; border-radius: 8px; color: var(--royal-green); font-weight: 800; font-size: 0.95rem; margin-bottom: 35px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+
+        .specs-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; margin-bottom: 35px; }
         .spec-item { background: white; padding: 15px; border-radius: 12px; border: 1px solid rgba(0,0,0,0.05); display: flex; align-items: center; gap: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.02); }
-        .spec-item i { color: var(--gold); font-size: 1.4rem; }
-        .spec-item div { display: flex; flex-direction: column; }
+        .spec-item i { color: var(--gold); font-size: 1.4rem; flex-shrink: 0; }
+        .spec-item div { display: flex; flex-direction: column; min-width: 0; }
         .spec-item span.title { font-size: 0.8rem; color: #777; font-weight: 700; text-transform: uppercase; }
         .spec-item span.value { font-size: 1rem; color: var(--royal-green); font-weight: 800; }
 
-        .cta-box { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; margin-top: 40px; margin-bottom: 60px;}
-        .add-to-cart-btn { background: var(--royal-green); color: white; border: none; padding: 16px 35px; border-radius: 30px; font-size: 1.15rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 10px; transition: 0.4s; box-shadow: 0 10px 20px rgba(26, 60, 52, 0.2); font-family: inherit; }
+        .cta-box { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-top: 30px; margin-bottom: 30px; }
+        .add-to-cart-btn { background: var(--royal-green); color: white; border: none; padding: 16px 32px; border-radius: 30px; font-size: 1.1rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 10px; transition: 0.35s; box-shadow: 0 10px 20px rgba(26, 60, 52, 0.2); font-family: inherit; }
         .add-to-cart-btn:hover { background: var(--gold); transform: translateY(-3px); box-shadow: 0 15px 25px rgba(197, 160, 89, 0.3); color: var(--royal-green); }
 
-        .back-gallery { text-decoration: none; color: #777; font-size: 1rem; font-weight: 600; transition: 0.3s; display: flex; align-items: center; gap: 10px; }
+        .back-gallery { text-decoration: none; color: #555; font-size: 1rem; font-weight: 700; transition: 0.3s; display: inline-flex; align-items: center; gap: 8px; }
         .back-gallery:hover { color: var(--royal-green); }
 
-        .expert-btn { position: fixed; bottom: 40px; right: 40px; background: #25d366; color: white; padding: 18px 35px; border-radius: 60px; text-decoration: none; box-shadow: 0 15px 35px rgba(37, 211, 102, 0.3); z-index: 1000; font-weight: 800; display: flex; align-items: center; gap: 15px; transition: 0.4s; }
+        .expert-btn { position: fixed; bottom: 28px; right: 28px; background: #25d366; color: white; padding: 15px 28px; border-radius: 60px; text-decoration: none; box-shadow: 0 15px 35px rgba(37, 211, 102, 0.3); z-index: 1000; font-weight: 800; display: flex; align-items: center; gap: 12px; transition: 0.35s; }
         .expert-btn:hover { transform: scale(1.05); }
 
-        @media (max-width: 768px) { 
-            .expert-btn { bottom: 20px; right: 20px; padding: 15px 25px; font-size: 0.9rem; } 
-            .expert-btn span { display: none; } 
-            .product-wrapper { margin: 40px auto; } 
-            .cta-box { flex-direction: column; align-items: stretch; } 
-            .add-to-cart-btn { justify-content: center; } 
+        .site-footer { text-align: center; background: white; border-top: 2px solid var(--gold); padding: 28px 20px 36px; color: #555; font-size: 0.92rem; }
+        .site-footer .footer-brand { font-size: 1.25rem; font-weight: 800; color: var(--royal-green); margin-bottom: 8px; }
+        .footer-links { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; margin: 12px 0; }
+        .footer-links a { color: var(--royal-green); text-decoration: none; font-weight: 700; }
+        .footer-links a:hover { color: var(--gold); }
+
+        @media (max-width: 768px) {
+            .cart-float { top: 14px; left: 14px; width: 46px; height: 46px; }
+            .model-tabs-wrapper { margin-top: 72px; padding: 0 14px; }
+            .expert-btn { bottom: 18px; right: 18px; padding: 14px 17px; font-size: 0.9rem; border-radius: 50%; }
+            .expert-btn span { display: none; }
+            .product-wrapper { margin: 24px auto 40px; padding: 0 16px; gap: 28px; }
+            .cta-box { flex-direction: column; align-items: stretch; }
+            .add-to-cart-btn { justify-content: center; }
+            .back-gallery { justify-content: center; }
             .specs-grid { grid-template-columns: 1fr; }
             .image-section { position: relative; top: 0; }
+            .site-footer { padding-bottom: 92px; }
         }
     </style>
 </head>
 <body>
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NT75WPGT"
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-    
+
+    <a class="skip-link" href="#main-content">تخطي إلى المحتوى</a>
+
     <a href="../cart.html" class="cart-float" aria-label="قائمة المقايسة">
         <i class="fas fa-clipboard-list"></i>
         <span class="cart-badge" id="cartCount">0</span>
     </a>
 
-    <div class="product-wrapper">
+    <!-- شريط تنقل سريع بين موديلات النجيل الصناعي الـ 7 -->
+    <nav class="model-tabs-wrapper" aria-label="تشكيلة موديلات النجيل الصناعي">
+        <div class="model-tabs" id="modelTabs"></div>
+    </nav>
+
+    <main class="product-wrapper" id="main-content">
         <div class="image-section">
             <div class="main-display">
-                <img id="productImage" src="" fetchpriority="high" alt="Habib Luxury Collection">
+                <img id="productImage" width="800" height="600" src="https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto:eco,f_auto,e_contrast:10,e_brightness:5/v1775700146/grass-50mm.jpg_jksw1m.jpg" fetchpriority="high" decoding="async" alt="Habib Anatolian Nature (50mm) - نجيل صناعي من Habib Store">
             </div>
+            <div class="thumb-strip" id="productThumbs" aria-label="صور إضافية للموديل"></div>
         </div>
 
         <div class="content-section">
             <span class="brand-tag">Habib Store | Premium Selection</span>
-            <div class="phone-trust"><i class="fas fa-phone-alt"></i> +20 150 554 3649</div>
-            
-            <h1 id="productTitle">جاري تحميل الفخامة...</h1>
+            <a href="tel:+201505543649" class="phone-trust" aria-label="اتصل بمهندس حبيب على رقم 01505543649">
+                <i class="fas fa-phone-alt"></i> +20 150 554 3649
+            </a>
+
+            <h1 id="productTitle">Habib Anatolian Nature (50mm)</h1>
             <div class="luxury-line"></div>
-            
-            <p class="description-text" id="productDescription"></p>
+
+            <p class="description-text" id="productDescription"><strong>التميز المعماري:</strong> الرفاهية الملكية للقصور والفلل. يمنحك ملمس طبيعي يضاهي العشب الحقيقي مع كثافة فائقة تضمن العزل الحراري والصوتي التام للمساحات الواسعة.</p>
 
             <div class="specs-grid" id="productSpecs"></div>
 
             <div class="trust-badge">
-                <h4><i class="fas fa-hard-hat"></i> الإشراف الهندسي الملكي</h4>
+                <h2><i class="fas fa-hard-hat"></i> الإشراف الهندسي الملكي</h2>
                 <p>في Habib Store، يتم رفع المقاسات بالليزر ودراسة مناسيب الصرف بعناية، لضمان <strong>عزل تام ومظهر طبيعي بلا فواصل مرئية</strong> تليق بمستوى القصور.</p>
             </div>
-            
+
             <div class="speed-badge">
                 <i class="fas fa-stopwatch"></i> معاينة VIP وتوريد وتركيب هندسي خلال 48 ساعة
             </div>
 
             <div class="cta-box">
-                <button id="addToCartBtn" class="add-to-cart-btn">
+                <button id="addToCartBtn" type="button" class="add-to-cart-btn">
                     <i class="fas fa-plus-circle"></i> أضف للمقايسة الهندسية
                 </button>
 
@@ -167,17 +305,35 @@
                 </a>
             </div>
         </div>
-    </div>
+    </main>
 
-    <a id="whatsappBtn" href="https://wa.me/201505543649" class="expert-btn" target="_blank" rel="noopener" aria-label="تواصل معنا للاستشارة">
+    <footer class="site-footer">
+        <div class="footer-brand">HABIB STORE</div>
+        <p style="margin: 4px 0;">
+            <i class="fas fa-map-marker-alt" style="color: var(--gold);"></i> شارع 105، المعادي، القاهرة، مصر
+            &nbsp;|&nbsp;
+            <a href="tel:+201505543649" dir="ltr" style="color: inherit; text-decoration: none; font-weight: 700;">+20 150 554 3649</a>
+        </p>
+        <nav class="footer-links" aria-label="روابط المتجر والسياسات">
+            <a href="https://habib-landscape-boutique.com/">الرئيسية</a>
+            <a href="https://habib-landscape-boutique.com/products/grass-gallery.html">معرض النجيل الصناعي</a>
+            <a href="https://habib-landscape-boutique.com/marble.html">متجر الرخام والأحجار</a>
+            <a href="https://habib-landscape-boutique.com/gravel.html">متجر الزلط الديكوري</a>
+            <a href="https://habib-landscape-boutique.com/refund.html">سياسة الاسترجاع والاستبدال</a>
+        </nav>
+        <p style="margin: 8px 0 0; font-size: 0.85rem;">&copy; 2026 جميع الحقوق محفوظة لشركة حبيب لاندسكيب بوتيك.</p>
+    </footer>
+
+    <a id="whatsappBtn" href="https://wa.me/201505543649" class="expert-btn" target="_blank" rel="noopener noreferrer" aria-label="تواصل معنا للاستشارة عبر واتساب">
         <i class="fab fa-whatsapp" style="font-size: 1.6rem;"></i>
         <span>استشارة مهندس حبيب للقصور والفلل</span>
     </a>
 
     <script>
         const nageelData = {
-            'emerald': { 
-                title: 'Habib Emerald Special (VIP)', 
+            'emerald': {
+                label: 'Emerald (VIP)',
+                title: 'Habib Emerald Special (VIP)',
                 desc: 'جوهرة التشكيلة، نجيل الزمرد الفاخر بملمس حريري ولون أخضر حيوي فريد، مصمم للباحثين عن التميز المعماري في أرقى الفلل والقصور بمصر.',
                 specs: [
                     { icon: 'fa-gem', title: 'الإصدار', value: 'إصدار الزمرد الحصري' },
@@ -189,8 +345,9 @@
                     'https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto:eco,f_auto/v1775828245/Habib_Emerald_fzsejd.jpg'
                 ]
             },
-            '50': { 
-                title: 'Habib Anatolian Nature (50mm)', 
+            '50': {
+                label: '50mm أوروبي',
+                title: 'Habib Anatolian Nature (50mm)',
                 desc: 'الرفاهية الملكية للقصور والفلل. يمنحك ملمس طبيعي يضاهي العشب الحقيقي مع كثافة فائقة تضمن العزل الحراري والصوتي التام للمساحات الواسعة.',
                 specs: [
                     { icon: 'fa-globe-europe', title: 'المنشأ', value: 'أوروبي معتمد (VIP)' },
@@ -204,8 +361,9 @@
                     'https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto:eco,f_auto/v1775822184/Habib_Bosphorus_Green_50mm_vp0f4p.jpg'
                 ]
             },
-            '40-24': { 
-                title: 'Habib Bosphorus Green (40mm)', 
+            '40-24': {
+                label: '40mm أوروبي',
+                title: 'Habib Bosphorus Green (40mm)',
                 desc: 'صُمم خصيصاً ليحتفظ برونقه الملكي في ممرات الحدائق الفاخرة وحول حمامات السباحة. لون غني ومقاومة شديدة للاستخدام المستمر.',
                 specs: [
                     { icon: 'fa-globe-europe', title: 'المنشأ', value: 'أوروبي فاخر' },
@@ -218,8 +376,9 @@
                     'https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto:eco,f_auto/v1775821960/grass-40mm-natural-24_ljrbin.jpg'
                 ]
             },
-            '30-18': { 
-                title: 'Habib Natural Soft (30mm)', 
+            '30-18': {
+                label: '30mm أوروبي',
+                title: 'Habib Natural Soft (30mm)',
                 desc: 'التوازن الهندسي المثالي بين النعومة الفائقة وقوة التحمل. الاختيار الأول لجلسات الرووف والمساحات العائلية الخاصة للحصول على مظهر طبيعي مريح.',
                 specs: [
                     { icon: 'fa-globe-europe', title: 'المنشأ', value: 'أوروبي' },
@@ -233,8 +392,23 @@
                     'https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto:eco,f_auto/v1775821960/grass-30mm-natural-24_shruzu.jpg'
                 ]
             },
-            '11': { 
-                title: 'Habib Contract Pro (11mm)', 
+            'turkey-20': {
+                label: '20mm تركي',
+                title: 'Habib Turkish Premium (20mm)',
+                desc: 'نجيل تركي فاخر بمظهر طبيعي وسعر ذكي، مناسب للاستخدام اليومي في الرووف والجلسات والمساحات المتوسطة، مع مقاومة ممتازة للشمس وثبات لون طويل المدى.',
+                specs: [
+                    { icon: 'fa-globe', title: 'المنشأ', value: 'تركي فاخر' },
+                    { icon: 'fa-leaf', title: 'المظهر', value: 'طبيعي ومريح' },
+                    { icon: 'fa-sun', title: 'حماية UV', value: 'مقاومة عالية للشمس' },
+                    { icon: 'fa-home', title: 'الاستخدام', value: 'رووف وجلسات' }
+                ],
+                images: [
+                    'https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto:eco,f_auto/v1775849160/nagel_habib_turky_lsx54o.jpg'
+                ]
+            },
+            '11': {
+                label: '11mm عملي',
+                title: 'Habib Contract Pro (11mm)',
                 desc: 'الأداء العملي الفائق للمساحات العامة والمدارس والممرات الجانبية. يتميز بكثافة غرز عالية جداً لضمان الثبات تحت ضغط الحركة المرورية الكثيفة.',
                 specs: [
                     { icon: 'fa-bolt', title: 'التحمل', value: 'مرور كثيف (Heavy Duty)' },
@@ -247,8 +421,9 @@
                     'https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto:eco,f_auto/v1775828246/nageel-11mm_c4lq7h.jpg'
                 ]
             },
-            '6': { 
-                title: 'Habib Eco Green (6mm)', 
+            '6': {
+                label: '6mm اقتصادي',
+                title: 'Habib Eco Green (6mm)',
                 desc: 'حلول اقتصادية بلمسة معمارية ذكية. مخصص لتجليد الحوائط الديكورية والممرات الجانبية ليضفي روح الطبيعة على كل زاوية.',
                 specs: [
                     { icon: 'fa-check-circle', title: 'النوع', value: 'ديكوري ذكي' },
@@ -261,82 +436,219 @@
                     'https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto:eco,f_auto/v1775821960/grass-6_mm-natural_a4kf7g.jpg',
                     'https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto:eco,f_auto/v1775822229/grass-6mm.jpg_xvh3u9.jpg'
                 ]
-            },
-            'turkey-20': { 
-                title: 'Habib Turkish Premium (20mm)', 
-                desc: 'نجيل تركي فاخر بمظهر طبيعي وسعر ذكي، مناسب للاستخدام اليومي في الرووف والجلسات والمساحات المتوسطة، مع مقاومة ممتازة للشمس وثبات لون طويل المدى.',
-                specs: [
-                    { icon: 'fa-globe', title: 'المنشأ', value: 'تركي فاخر' },
-                    { icon: 'fa-leaf', title: 'المظهر', value: 'طبيعي ومريح' },
-                    { icon: 'fa-sun', title: 'حماية UV', value: 'مقاومة عالية للشمس' },
-                    { icon: 'fa-home', title: 'الاستخدام', value: 'رووف وجلسات' }
-                ],
-                images: [
-                    'https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto:eco,f_auto/v1775849160/nagel_habib_turky_lsx54o.jpg'
-                ]
             }
         };
 
+        const DEFAULT_FALLBACK_IMG = nageelData['50'].images[0];
         const urlParams = new URLSearchParams(window.location.search);
-        let productId = urlParams.get('id') || '50'; 
-        
-        if (productId === '6' && window.location.href.includes('turkey')) {
-            productId = 'turkey-20';
-        }
-        
-        const product = nageelData[productId] || nageelData['50'];
+        let requestedId = urlParams.get('id') || '50';
 
-        if (product) {
-            document.getElementById('productTitle').innerText = product.title;
-            document.getElementById('productDescription').innerHTML = `<strong>التميز المعماري:</strong> ${product.desc}`;
-            
-            const whatsappBtn = document.getElementById('whatsappBtn');
-            if(whatsappBtn) {
-                whatsappBtn.href = `https://wa.me/201505543649?text=${encodeURIComponent('مرحباً مهندس حبيب، أريد الاستفسار عن مواصفات وتوريد موديل: ' + product.title)}`;
+        if (requestedId === '6' && window.location.href.includes('turkey')) {
+            requestedId = 'turkey-20';
+        }
+
+        const productId = Object.prototype.hasOwnProperty.call(nageelData, requestedId) ? requestedId : '50';
+        const product = nageelData[productId];
+
+        // تبويبات التنقل بين الـ 7 موديلات
+        const modelTabs = document.getElementById('modelTabs');
+        if (modelTabs) {
+            Object.keys(nageelData).forEach(function(key) {
+                const a = document.createElement('a');
+                a.href = 'product.html?id=' + encodeURIComponent(key);
+                a.className = 'model-tab' + (key === productId ? ' active' : '');
+                if (key === productId) a.setAttribute('aria-current', 'page');
+                a.textContent = nageelData[key].label;
+                modelTabs.appendChild(a);
+            });
+        }
+
+        // تحديث العنوان والوصف ووسوم الميتا والسكيما ديناميكياً
+        const pageTitle = product.title + ' | المواصفات الهندسية | Habib Store';
+        document.title = pageTitle;
+
+        const descMeta = document.querySelector('meta[name="description"]');
+        if (descMeta) descMeta.setAttribute('content', product.desc);
+
+        const ogTitle = document.querySelector('meta[property="og:title"]');
+        const ogDesc = document.querySelector('meta[property="og:description"]');
+        const ogImg = document.querySelector('meta[property="og:image"]');
+        const twTitle = document.querySelector('meta[name="twitter:title"]');
+        const twDesc = document.querySelector('meta[name="twitter:description"]');
+        const twImg = document.querySelector('meta[name="twitter:image"]');
+        if (ogTitle) ogTitle.setAttribute('content', pageTitle);
+        if (ogDesc) ogDesc.setAttribute('content', product.desc);
+        if (ogImg) ogImg.setAttribute('content', product.images[0]);
+        if (twTitle) twTitle.setAttribute('content', pageTitle);
+        if (twDesc) twDesc.setAttribute('content', product.desc);
+        if (twImg) twImg.setAttribute('content', product.images[0]);
+
+        const schemaEl = document.getElementById('productSchema');
+        if (schemaEl) {
+            schemaEl.textContent = JSON.stringify({
+                '@context': 'https://schema.org',
+                '@type': 'WebPage',
+                'name': pageTitle,
+                'description': product.desc,
+                'url': 'https://habib-landscape-boutique.com/products/product.html',
+                'inLanguage': 'ar-EG',
+                'primaryImageOfPage': {
+                    '@type': 'ImageObject',
+                    'url': product.images[0]
+                },
+                'isPartOf': {
+                    '@type': 'WebSite',
+                    'name': 'Habib Landscape Boutique',
+                    'url': 'https://habib-landscape-boutique.com/'
+                },
+                'publisher': {
+                    '@id': 'https://habib-landscape-boutique.com/#organization'
+                }
+            });
+        }
+
+        // تحديث المحتوى الرئيسي
+        document.getElementById('productTitle').textContent = product.title;
+
+        const descEl = document.getElementById('productDescription');
+        descEl.textContent = '';
+        const strong = document.createElement('strong');
+        strong.textContent = 'التميز المعماري: ';
+        descEl.appendChild(strong);
+        descEl.appendChild(document.createTextNode(product.desc));
+
+        const whatsappBtn = document.getElementById('whatsappBtn');
+        if (whatsappBtn) {
+            whatsappBtn.href = 'https://wa.me/201505543649?text=' + encodeURIComponent('مرحباً مهندس حبيب، أريد الاستفسار عن مواصفات وتوريد موديل: ' + product.title);
+        }
+
+        // بناء شبكة المواصفات بأمان
+        const specsContainer = document.getElementById('productSpecs');
+        specsContainer.textContent = '';
+        product.specs.forEach(function(spec) {
+            const item = document.createElement('div');
+            item.className = 'spec-item';
+
+            const icon = document.createElement('i');
+            icon.className = 'fas ' + spec.icon;
+            icon.setAttribute('aria-hidden', 'true');
+
+            const textWrap = document.createElement('div');
+            const t = document.createElement('span');
+            t.className = 'title';
+            t.textContent = spec.title;
+
+            const v = document.createElement('span');
+            v.className = 'value';
+            v.textContent = spec.value;
+
+            textWrap.appendChild(t);
+            textWrap.appendChild(v);
+            item.appendChild(icon);
+            item.appendChild(textWrap);
+            specsContainer.appendChild(item);
+        });
+
+        // الصورة الرئيسية + مصغّرات الصور الإضافية لكل موديل
+        const mainImg = document.getElementById('productImage');
+        mainImg.onerror = function() {
+            this.onerror = null;
+            this.src = DEFAULT_FALLBACK_IMG;
+        };
+        mainImg.src = product.images[0];
+        mainImg.alt = product.title + ' - نجيل صناعي من Habib Store';
+
+        const thumbsContainer = document.getElementById('productThumbs');
+        if (thumbsContainer && product.images.length > 1) {
+            product.images.forEach(function(imgUrl, idx) {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'thumb-btn' + (idx === 0 ? ' active' : '');
+                btn.setAttribute('aria-label', 'عرض صورة ' + (idx + 1) + ' لموديل ' + product.title);
+                btn.setAttribute('aria-current', idx === 0 ? 'true' : 'false');
+
+                const thumbImg = document.createElement('img');
+                thumbImg.src = imgUrl;
+                thumbImg.alt = product.title + ' - صورة ' + (idx + 1);
+                thumbImg.loading = 'lazy';
+                thumbImg.decoding = 'async';
+
+                btn.appendChild(thumbImg);
+                btn.addEventListener('click', function() {
+                    mainImg.src = imgUrl;
+                    mainImg.alt = product.title + ' - صورة ' + (idx + 1) + ' - Habib Store';
+                    thumbsContainer.querySelectorAll('.thumb-btn').forEach(function(b) {
+                        b.classList.remove('active');
+                        b.setAttribute('aria-current', 'false');
+                    });
+                    btn.classList.add('active');
+                    btn.setAttribute('aria-current', 'true');
+                });
+
+                thumbsContainer.appendChild(btn);
+            });
+        }
+
+        // زر الإضافة للمقايسة الهندسية مع حماية عند تأخر main.js وتنبيه مضبوط
+        let cartBtnTimer = null;
+        document.getElementById('addToCartBtn').addEventListener('click', function() {
+            if (typeof quickAddToCart !== 'function') {
+                alert('جاري تحميل قائمة المقايسة — برجاء المحاولة بعد ثانية أو التواصل عبر واتساب أسفل الشاشة.');
+                return;
             }
-            
-            const specsContainer = document.getElementById('productSpecs');
-            specsContainer.innerHTML = ''; 
-            product.specs.forEach(spec => {
-                specsContainer.innerHTML += `
-                    <div class="spec-item">
-                        <i class="fas ${spec.icon}"></i>
-                        <div>
-                            <span class="title">${spec.title}</span>
-                            <span class="value">${spec.value}</span>
-                        </div>
-                    </div>
-                `;
+
+            quickAddToCart(productId, product.title, 'nageel', product.images[0]);
+
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({
+                event: 'grass_add_to_quote',
+                product_id: productId,
+                product_name: product.title
             });
 
-            const mainImg = document.getElementById('productImage');
-            mainImg.src = product.images[0];
-        }
-
-        document.getElementById('addToCartBtn').addEventListener('click', function() {
-            if(!product) return;
-            
-            if (typeof quickAddToCart === 'function') {
-                quickAddToCart(productId, product.title, 'nageel', product.images[0]);
-            }
-            
-            let btn = this;
-            let originalText = btn.innerHTML;
+            const btn = this;
+            if (cartBtnTimer) clearTimeout(cartBtnTimer);
             btn.innerHTML = '<i class="fas fa-check-circle"></i> تمت الإضافة للمقايسة الهندسية';
             btn.style.background = '#25d366';
             btn.style.color = 'white';
             btn.style.boxShadow = '0 10px 20px rgba(37, 211, 102, 0.3)';
-            
-            setTimeout(() => {
-                btn.innerHTML = originalText;
+
+            cartBtnTimer = setTimeout(function() {
+                btn.innerHTML = '<i class="fas fa-plus-circle"></i> أضف للمقايسة الهندسية';
                 btn.style.background = '';
                 btn.style.color = '';
                 btn.style.boxShadow = '';
             }, 2500);
         });
 
+        // تتبع نقرات الواتساب والاتصال
+        document.addEventListener('click', function(event) {
+            const waTarget = event.target.closest('a[href*="wa.me"]');
+            if (waTarget) {
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({
+                    event: 'grass_whatsapp_conversion',
+                    cta_location: 'whatsapp_click',
+                    product_id: productId,
+                    product_name: product.title,
+                    link_url: waTarget.href
+                });
+            }
+            const telTarget = event.target.closest('a[href^="tel:"]');
+            if (telTarget) {
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({
+                    event: 'grass_whatsapp_conversion',
+                    cta_location: 'phone_call_click',
+                    product_id: productId,
+                    product_name: product.title,
+                    link_url: telTarget.href
+                });
+            }
+        });
+
         window.addEventListener('load', function() {
-            if(typeof updateGlobalCartCount === 'function') {
+            if (typeof updateGlobalCartCount === 'function') {
                 updateGlobalCartCount();
             }
         });
