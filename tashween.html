@@ -60,7 +60,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 
-    <!-- Unified @graph JSON-LD Schema (Clean, Zero Fake Prices or Ratings) -->
+    <!-- Unified @graph JSON-LD Schema -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -657,29 +657,6 @@
         table.seo-table tbody tr:nth-child(even) { background: #f8faf9; }
         table.seo-table tbody tr:hover { background: #fdf9ef; }
 
-        /* Editorial Guide Grid */
-        .guide-article {
-            background: var(--surface);
-            border-radius: 14px;
-            padding: 30px 24px;
-            border: 1px solid var(--border);
-            margin-bottom: 42px;
-        }
-        .guide-article h2 {
-            font-family: 'Amiri', serif;
-            color: var(--green);
-            font-size: 1.7rem;
-            margin-top: 0;
-        }
-        .guide-article h3 {
-            color: var(--green);
-            font-size: 1.15rem;
-            margin: 22px 0 8px;
-        }
-        .guide-article p { color: #363f3c; margin: 0 0 12px; font-size: 0.98rem; }
-        .guide-list { margin: 0 0 12px; padding-right: 22px; color: #363f3c; }
-        .guide-list li { margin-bottom: 7px; }
-
         /* Workflow 4 Steps */
         .steps-grid {
             display: grid;
@@ -908,7 +885,7 @@
             .hero-cta-group { flex-direction: column; }
             .cta-btn-wa, .cta-btn-call { width: 100%; }
             .sales-hero-box { padding: 28px 16px; }
-            .panel-box, .guide-article, .calculator-box, .faq-section { padding: 22px 16px; }
+            .panel-box, .calculator-box, .faq-section { padding: 22px 16px; }
         }
     </style>
 </head>
@@ -927,30 +904,30 @@
         <a href="https://habib-landscape-boutique.com/marble.html"><i class="fas fa-gem"></i> متجر الرخام</a>
         <a href="https://habib-landscape-boutique.com/blog/"><i class="fas fa-book-open"></i> المدونة الهندسية</a>
         <a href="#tashween-form-box"><i class="fas fa-calculator"></i> اطلب تسعير</a>
-        <a href="tel:01505543649" class="header-call-btn"><i class="fas fa-phone-alt"></i> 01505543649</a>
+        <a href="tel:01505543649" class="header-call-btn" data-cta="header_call"><i class="fas fa-phone-alt"></i> 01505543649</a>
     </nav>
 </header>
 
 <main class="container" id="main-content">
 
-    <!-- مسار التنقل (Breadcrumb) -->
+    <!-- مسار التنقل -->
     <nav class="breadcrumb" aria-label="مسار الصفحة">
         <a href="https://habib-landscape-boutique.com/">الرئيسية</a>
         <span>/</span>
         <span aria-current="page">تشوين ورفع مواد بناء وتنزيل ردش بالقاهرة</span>
     </nav>
 
-    <!-- البانر الرئيسي (H1 واحد فقط غني بالكلمة الأساسية) -->
+    <!-- البانر الرئيسي -->
     <section class="sales-hero-box">
         <span class="sales-badge"><i class="fas fa-hard-hat"></i> تنفيذ وعمالة وونش فقط — بدون بيع خامات</span>
         <h1>تشوين ورفع مواد بناء وتنزيل ردش (رتش) في القاهرة والتجمع الخامس</h1>
         <p>نوفر عمالة تشوين مدربة وأوناش رفع مواد بناء للأدوار العليا (رمل، أسمنت، طوب، جبس، سيراميك، بورسلين، ورخام)، وتعبئة وتنزيل وترحيل الردش ومخلفات التكسير والهدم داخل المعادي، البساتين، المقطم، القاهرة الجديدة، والشروق.</p>
 
         <div class="hero-cta-group">
-            <a href="https://wa.me/201505543649?text=مرحباً%20حبيب%20لاندسكيب،%20أريد%20تسعير%20خدمة%20تشوين%20/%20تنزيل%20ردش%20(تنفيذ%20فقط)." class="cta-btn-wa" target="_blank" rel="noopener">
+            <a href="https://wa.me/201505543649?text=مرحباً%20حبيب%20لاندسكيب،%20أريد%20تسعير%20خدمة%20تشوين%20/%20تنزيل%20ردش%20(تنفيذ%20فقط)." class="cta-btn-wa" data-cta="hero_wa" target="_blank" rel="noopener noreferrer">
                 <i class="fab fa-whatsapp"></i> احجز عمالة أو ونش الآن (واتساب)
             </a>
-            <a href="tel:01505543649" class="cta-btn-call">
+            <a href="tel:01505543649" class="cta-btn-call" data-cta="hero_call">
                 <i class="fas fa-phone-alt"></i> اتصل مباشرة: 01505543649
             </a>
         </div>
@@ -967,7 +944,7 @@
         </a>
     </section>
 
-    <!-- تنقل سريع داخل الصفحة (يساعد المستخدم وعناكب البحث) -->
+    <!-- تنقل سريع -->
     <nav class="quick-toc" aria-label="أقسام الصفحة">
         <a href="#services">الخدمات المتاحة</a>
         <a href="#comparison">عمالة أم ونش؟</a>
@@ -989,7 +966,6 @@
             <!-- خدمة 1 -->
             <article class="product-card" id="sand-cement-lifting">
                 <div class="img-container">
-                    <!-- استبدل الـ SVG لاحقاً بصورة WebP على Cloudinary مع width="640" height="360" loading="lazy" -->
                     <svg viewBox="0 0 640 360" role="img" aria-label="تشوين ورفع رمل وأسمنت وجبس وطوب للأدوار العليا">
                         <defs>
                             <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
@@ -1014,8 +990,8 @@
                     <span>تشوين رمل</span><span>رفع أسمنت</span><span>تشوين طوب وجبس</span>
                 </div>
                 <div class="card-actions">
-                    <a href="https://wa.me/201505543649?text=طلب%20تشوين%20ورفع%20رمل%20وأسمنت%20وطوب%20(تنفيذ%20فقط)." class="btn-order" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> اطلب واتساب</a>
-                    <a href="tel:01505543649" class="btn-card-call"><i class="fas fa-phone-alt"></i> اتصال</a>
+                    <a href="https://wa.me/201505543649?text=طلب%20تشوين%20ورفع%20رمل%20وأسمنت%20وطوب%20(تنفيذ%20فقط)." class="btn-order" data-cta="card1_wa" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> اطلب واتساب</a>
+                    <a href="tel:01505543649" class="btn-card-call" data-cta="card1_call"><i class="fas fa-phone-alt"></i> اتصال</a>
                 </div>
             </article>
 
@@ -1043,8 +1019,8 @@
                     <span>تنزيل ردش</span><span>تعبئة رتش</span><span>رفع مخلفات هدم</span>
                 </div>
                 <div class="card-actions">
-                    <a href="https://wa.me/201505543649?text=طلب%20تعبئة%20وتنزيل%20ردش%20(رتش)%20ومخلفات%20تكسير." class="btn-order" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> اطلب واتساب</a>
-                    <a href="tel:01505543649" class="btn-card-call"><i class="fas fa-phone-alt"></i> اتصال</a>
+                    <a href="https://wa.me/201505543649?text=طلب%20تعبئة%20وتنزيل%20ردش%20(رتش)%20ومخلفات%20تكسير." class="btn-order" data-cta="card2_wa" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> اطلب واتساب</a>
+                    <a href="tel:01505543649" class="btn-card-call" data-cta="card2_call"><i class="fas fa-phone-alt"></i> اتصال</a>
                 </div>
             </article>
 
@@ -1073,8 +1049,8 @@
                     <span>ونش تشوين</span><span>ونش رفع رمل</span><span>أدوار عليا</span>
                 </div>
                 <div class="card-actions">
-                    <a href="https://wa.me/201505543649?text=طلب%20ونش%20تشوين%20ورفع%20للأدوار%20العليا." class="btn-order" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> اطلب واتساب</a>
-                    <a href="tel:01505543649" class="btn-card-call"><i class="fas fa-phone-alt"></i> اتصال</a>
+                    <a href="https://wa.me/201505543649?text=طلب%20ونش%20تشوين%20ورفع%20للأدوار%20العليا." class="btn-order" data-cta="card3_wa" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> اطلب واتساب</a>
+                    <a href="tel:01505543649" class="btn-card-call" data-cta="card3_call"><i class="fas fa-phone-alt"></i> اتصال</a>
                 </div>
             </article>
 
@@ -1104,4 +1080,357 @@
                     <span>تشوين سيراميك</span><span>رفع بورسلين</span><span>رفع رخام</span>
                 </div>
                 <div class="card-actions">
-                    <a href="
+                    <a href="https://wa.me/201505543649?text=طلب%20رفع%20سيراميك%20وبورسلين%20ورخام%20(تنفيذ%20فقط)." class="btn-order" data-cta="card4_wa" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> اطلب واتساب</a>
+                    <a href="tel:01505543649" class="btn-card-call" data-cta="card4_call"><i class="fas fa-phone-alt"></i> اتصال</a>
+                </div>
+            </article>
+
+            <!-- خدمة 5 -->
+            <article class="product-card" id="truck-unloading">
+                <div class="img-container">
+                    <svg viewBox="0 0 640 360" role="img" aria-label="عمالة تحميل وتنزيل وتفريغ عربيات الخامات">
+                        <defs>
+                            <linearGradient id="g5" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#173830"/>
+                                <stop offset="100%" stop-color="#0d201c"/>
+                            </linearGradient>
+                        </defs>
+                        <rect width="640" height="360" fill="url(#g5)"/>
+                        <rect x="26" y="24" width="588" height="312" rx="16" fill="none" stroke="#c5a059" stroke-width="2" stroke-dasharray="8 8" opacity="0.75"/>
+                        <rect x="235" y="88" width="110" height="54" rx="6" fill="#c5a059" opacity="0.9"/>
+                        <rect x="345" y="102" width="55" height="40" rx="6" fill="#ffffff" opacity="0.9"/>
+                        <circle cx="272" cy="148" r="14" fill="#0f2620" stroke="#c5a059" stroke-width="4"/>
+                        <circle cx="372" cy="148" r="14" fill="#0f2620" stroke="#c5a059" stroke-width="4"/>
+                        <text x="320" y="218" text-anchor="middle" fill="#ffffff" font-family="Cairo, sans-serif" font-size="29" font-weight="800">تفريغ وتحميل عربيات الخامات</text>
+                        <text x="320" y="262" text-anchor="middle" fill="#c5a059" font-family="Cairo, sans-serif" font-size="20" font-weight="700">تعتيق • نقل من البوابة • ترتيب</text>
+                    </svg>
+                </div>
+                <h3>عمالة تحميل وتنزيل وتفريغ عربيات</h3>
+                <p>تعتيق وتفريغ سيارات النقل والربع نقل والنقل الثقيل أمام العقار أو بوابة الكمبوند، ونقل الخامات لمكان التخزين بسرعة لتقليل وقت انتظار العربية.</p>
+                <div class="card-tags">
+                    <span>تفريغ عربيات</span><span>عمالة تعتيق</span><span>تحميل وتنزيل</span>
+                </div>
+                <div class="card-actions">
+                    <a href="https://wa.me/201505543649?text=طلب%20عمالة%20تفريغ%20وتحميل%20عربية%20خامات." class="btn-order" data-cta="card5_wa" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> اطلب واتساب</a>
+                    <a href="tel:01505543649" class="btn-card-call" data-cta="card5_call"><i class="fas fa-phone-alt"></i> اتصال</a>
+                </div>
+            </article>
+
+            <!-- خدمة 6 -->
+            <article class="product-card" id="compound-prep">
+                <div class="img-container">
+                    <svg viewBox="0 0 640 360" role="img" aria-label="تجهيز الشقق والكمبوندات وتنظيم المداخل">
+                        <defs>
+                            <linearGradient id="g6" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#1e463d"/>
+                                <stop offset="100%" stop-color="#0f2620"/>
+                            </linearGradient>
+                        </defs>
+                        <rect width="640" height="360" fill="url(#g6)"/>
+                        <rect x="26" y="24" width="588" height="312" rx="16" fill="none" stroke="#c5a059" stroke-width="2" stroke-dasharray="8 8" opacity="0.75"/>
+                        <path d="M270 144 L270 92 L320 66 L370 92 L370 144 Z" fill="none" stroke="#c5a059" stroke-width="6" stroke-linejoin="round"/>
+                        <rect x="306" y="110" width="28" height="34" fill="#ffffff" opacity="0.9"/>
+                        <text x="320" y="218" text-anchor="middle" fill="#ffffff" font-family="Cairo, sans-serif" font-size="29" font-weight="800">تشوين الشقق والكمبوندات</text>
+                        <text x="320" y="262" text-anchor="middle" fill="#c5a059" font-family="Cairo, sans-serif" font-size="20" font-weight="700">التزام بالمواعيد ونظافة مسار النقل</text>
+                    </svg>
+                </div>
+                <h3>تجهيز الشقق والكمبوندات وتنظيم المداخل</h3>
+                <p>تنفيذ أعمال التشوين وتنزيل الرتش وفق تصاريح ومواعيد إدارة الكمبوند مع الحفاظ على نظافة المصعد والسلالم بعد الانتهاء.</p>
+                <div class="card-tags">
+                    <span>كمبوندات</span><span>تصاريح دخول</span><span>نظافة المسار</span>
+                </div>
+                <div class="card-actions">
+                    <a href="https://wa.me/201505543649?text=طلب%20تشوين%20أو%20تنزيل%20ردش%20داخل%20كمبوند." class="btn-order" data-cta="card6_wa" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> اطلب واتساب</a>
+                    <a href="tel:01505543649" class="btn-card-call" data-cta="card6_call"><i class="fas fa-phone-alt"></i> اتصال</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- جدول مقارنة -->
+    <section class="panel-box" id="comparison">
+        <div class="sec-header">
+            <h2>متى تختار عمالة التشوين اليدوية ومتى تختار الونش؟</h2>
+            <p>مقارنة سريعة تساعدك تحدد الأسلوب الأسرع والأوفر لموقعك قبل إرسال طلب التسعير.</p>
+        </div>
+        <div class="table-wrap">
+            <table class="seo-table">
+                <thead>
+                    <tr>
+                        <th>عامل المقارنة</th>
+                        <th>عمالة تشوين يدوية</th>
+                        <th>ونش تشوين + عمالة</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>الارتفاع / الدور</strong></td>
+                        <td>الأدوار الأرضية حتى الثالث (أو مع وجود أسانسير خدمة مسموح)</td>
+                        <td>الأدوار المرتفعة (الرابع فأعلى) بدون مصعد خامات</td>
+                    </tr>
+                    <tr>
+                        <td><strong>الكمية</strong></td>
+                        <td>كميات متوسطة أو شكاير ردش محدودة</td>
+                        <td>كميات كبيرة من الرمل والأسمنت والطوب أو ردش تكسير شقة كاملة</td>
+                    </tr>
+                    <tr>
+                        <td><strong>المدخل والسلم</strong></td>
+                        <td>سلالم واسعة تتحمل الحركة دون إعاقة</td>
+                        <td>سلالم ضيقة أو مداخل رخامية متشطبة تريد حمايتها</td>
+                    </tr>
+                    <tr>
+                        <td><strong>سرعة الإنجاز</strong></td>
+                        <td>مناسبة للأعمال اليومية والمنظمة</td>
+                        <td>الأسرع لإنجاز الكميات الكبيرة في نفس اليوم</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- خطوات التنفيذ -->
+    <section class="panel-box" id="how-it-works">
+        <div class="sec-header">
+            <h2>كيف نحسب التكلفة وننفذ الشغل في 4 خطوات واضحة</h2>
+            <p>بدون مفاجآت في السعر — التسعير يتم قبل نزول الفريق بناءً على تفاصيل موقعك.</p>
+        </div>
+        <ol class="steps-grid">
+            <li class="step-card">
+                <span class="step-num">1</span>
+                <h3>أرسل بيانات الموقع</h3>
+                <p>املأ النموذج بالأسفل أو ابعتلنا صور الكمية على واتساب (المنطقة، الدور، المصعد أو الونش).</p>
+            </li>
+            <li class="step-card">
+                <span class="step-num">2</span>
+                <h3>تسعير فوري واضح</h3>
+                <p>نحدد لك عدد العمال المطلوب أو الونش والتكلفة المتوقعة للرفع أو لتعبئة وتنزيل الردش.</p>
+            </li>
+            <li class="step-card">
+                <span class="step-num">3</span>
+                <h3>تأكيد الموعد والتصاريح</h3>
+                <p>نتفق على وقت الوصول ومواعيد العمل المسموح بها في العمارة أو إدارة الكمبوند.</p>
+            </li>
+            <li class="step-card">
+                <span class="step-num">4</span>
+                <h3>تنفيذ وترتيب المسار</h3>
+                <p>رفع الخامات أو إنزال الردش مع الحفاظ على المداخل وتنظيم مكان التشوين داخل الوحدة.</p>
+            </li>
+        </ol>
+    </section>
+
+    <!-- نموذج التسعير السريع (واتساب) -->
+    <section class="calculator-box" id="tashween-form-box">
+        <div class="sec-header">
+            <h2>احصل على تسعير فوري عبر واتساب</h2>
+            <p>اختر تفاصيل موقعك وسيتم تجهيز رسالة واتساب واضحة للرد عليك بأسرع وقت (تنفيذ فقط بدون بيع خامات).</p>
+        </div>
+        <form id="tashweenForm" onsubmit="sendTashweenWhatsApp(event)">
+            <div class="form-grid">
+                <div>
+                    <label for="twArea">1. المنطقة / الحي</label>
+                    <input type="text" id="twArea" required placeholder="مثال: المعادي، البساتين، التجمع الخامس">
+                </div>
+                <div>
+                    <label for="twFloor">2. رقم الدور</label>
+                    <input type="text" id="twFloor" required placeholder="مثال: الدور الرابع">
+                </div>
+                <div>
+                    <label for="twAccess">3. طريقة الرفع / الأسانسير</label>
+                    <select id="twAccess">
+                        <option value="أسانسير خامات مسموح">أسانسير خامات مسموح</option>
+                        <option value="بدون أسانسير - عمالة يدوية">بدون أسانسير - عمالة يدوية</option>
+                        <option value="مطلوب ونش تشوين">مطلوب ونش تشوين</option>
+                        <option value="غير متأكد - أحتاج ترشيح">غير متأكد - أحتاج ترشيح</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="twService">4. نوع الخدمة</label>
+                    <select id="twService">
+                        <option value="تشوين ورفع رمل وأسمنت وطوب">تشوين ورفع رمل وأسمنت وطوب</option>
+                        <option value="تعبئة وتنزيل ردش (رتش) ومخلفات تكسير">تعبئة وتنزيل ردش (رتش) ومخلفات تكسير</option>
+                        <option value="رفع سيراميك وبورسلين ورخام">رفع سيراميك وبورسلين ورخام</option>
+                        <option value="تفريغ وتحميل عربية خامات">تفريغ وتحميل عربية خامات</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="twQty">5. الكمية التقريبية</label>
+                    <input type="text" id="twQty" placeholder="مثال: 60 شكارة رمل / 40 شكارة ردش / نقلة">
+                </div>
+            </div>
+            <div style="text-align:center;">
+                <button type="submit" class="btn-submit-wa" data-cta="form_submit_wa">
+                    <i class="fab fa-whatsapp"></i> إرسال التفاصيل وطلب السعر الآن
+                </button>
+            </div>
+        </form>
+    </section>
+
+    <!-- المناطق المخدومة -->
+    <section class="panel-box" id="areas">
+        <div class="sec-header">
+            <h2>نطاق التغطية في القاهرة والقاهرة الجديدة</h2>
+            <p>تحرك سريع لفرق العمالة وأوناش التشوين داخل المناطق القريبة والمخدومة بشكل يومي.</p>
+        </div>
+        <div class="areas-grid">
+            <div class="area-card">
+                <h3>جنوب القاهرة والمعادي</h3>
+                <p>المعادي، المعادي الجديدة، زهراء المعادي، حدائق المعادي، البساتين، وطرة.</p>
+            </div>
+            <div class="area-card">
+                <h3>المقطم والقطامية</h3>
+                <p>الهضبة العليا والوسطى، الأسمرات، والقطامية (شقق وفيلات ومشاريع تشطيب).</p>
+            </div>
+            <div class="area-card">
+                <h3>القاهرة الجديدة</h3>
+                <p>التجمع الخامس، التجمع الأول، التجمع الثالث، وكمبوندات القاهرة الجديدة.</p>
+            </div>
+            <div class="area-card">
+                <h3>شرق القاهرة</h3>
+                <p>مدينة نصر، مصر الجديدة، مدينة الشروق، ومدينتي (بحسب تصاريح الدخول).</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- بانر ختامي -->
+    <section class="closing-cta-box">
+        <h2>محتاج ترفع خامات أو تنزل ردش النهاردة أو بكرة؟</h2>
+        <p>ابعت المنطقة والدور وصورة للكمية على واتساب وهنرد عليك فوراً بعدد العمال أو الونش المناسب وتكلفة التنفيذ.</p>
+        <div class="hero-cta-group" style="margin-bottom:0;">
+            <a href="https://wa.me/201505543649?text=مرحباً%20حبيب%20لاندسكيب،%20أحتاج%20حجز%20فريق%20تشوين%20أو%20تنزيل%20ردش." class="cta-btn-wa" data-cta="closing_wa" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-whatsapp"></i> تواصل عبر واتساب الآن
+            </a>
+            <a href="tel:01505543649" class="cta-btn-call" data-cta="closing_call">
+                <i class="fas fa-phone-alt"></i> اتصال: 01505543649
+            </a>
+        </div>
+    </section>
+
+    <!-- ربط داخلي -->
+    <section class="spider-web-section" aria-label="خدمات ومنتجات ذات صلة">
+        <a href="https://habib-landscape-boutique.com/gravel.html" class="spider-card">
+            <h3>متجر الزلط الديكوري</h3>
+            <p>تصفح الزلط الأبيض والملون والبازلت للحدائق والأحواض والرووف.</p>
+        </a>
+        <a href="https://habib-landscape-boutique.com/marble.html" class="spider-card">
+            <h3>متجر الرخام والأحجار</h3>
+            <p>توريد رخام وكسر رخام ومستلزمات تشطيبات الواجهات والحدائق.</p>
+        </a>
+        <a href="https://habib-landscape-boutique.com/blog/12-colored-pebbles-landscaping-guide.html" class="spider-card">
+            <h3>دليل وأسعار زلط الديكور</h3>
+            <p>تعرف على المقاسات ومعدلات الاستهلاك لكل متر مربع مع حاسبة الكميات.</p>
+        </a>
+    </section>
+
+    <!-- الأسئلة الشائعة -->
+    <section class="faq-section" id="faq">
+        <div class="sec-header">
+            <h2>الأسئلة الشائعة حول التشوين وتنزيل الردش</h2>
+            <p>إجابات مختصرة على أكثر الأسئلة تكراراً قبل الاتفاق والتنفيذ.</p>
+        </div>
+
+        <details class="faq-item">
+            <summary>هل خدمة التشوين تشمل بيع الرمل أو الأسمنت أو الطوب؟</summary>
+            <p>لا، الخدمة مخصصة للتنفيذ والعمالة والونش فقط: رفع وتشوين الخامات التي يوفرها العميل، وتعبئة وتنزيل وترحيل مخلفات التكسير والردش (الرتش).</p>
+        </details>
+        <details class="faq-item">
+            <summary>ما الفرق بين الردش والرتش ومخلفات التكسير؟</summary>
+            <p>جميعها مصطلحات متداولة في السوق المصري لنفس المعنى، وهو ناتج هدم وتكسير الحوائط والطوب والأرضيات القديمة والسيراميك والحمامات والمطابخ قبل بدء التشطيب الجديد.</p>
+        </details>
+        <details class="faq-item">
+            <summary>كيف يتم تحديد تكلفة التشوين أو تنزيل الردش؟</summary>
+            <p>تُحدد التكلفة حسب 5 عوامل واضحة: المنطقة، رقم الدور، توفر أسانسير مسموح باستخدامه للخامات أو الحاجة إلى ونش تشوين، نوع الخدمة (رفع خامات أم تعبئة وتنزيل ردش وترحيل)، والكمية التقريبية بعدد الشكاير أو الكراتين أو النقلات.</p>
+        </details>
+        <details class="faq-item">
+            <summary>متى أختار ونش التشوين بدلاً من العمالة اليدوية؟</summary>
+            <p>يُفضّل الونش في الأدوار المرتفعة بدون مصعد خدمة مسموح به، وعند وجود كميات كبيرة من الرمل والأسمنت والطوب أو الردش، أو عندما يكون السلم ضيقاً وتريد إنجاز العمل بسرعة مع الحفاظ على تشطيب المداخل.</p>
+        </details>
+        <details class="faq-item">
+            <summary>هل يمكن رفع السيراميك والبورسلين والرخام بدون كسر؟</summary>
+            <p>نعم، يتم تخصيص عمالة مناولة حذرة لرفع كراتين السيراميك والبورسلين وقطع الرخام وترتيبها رأسياً أو فوق سطح مستوٍ داخل الشقة بعيداً عن مناطق التكسير أو الممرات المزدحمة.</p>
+        </details>
+        <details class="faq-item">
+            <summary>هل تعملون داخل الكمبوندات في التجمع الخامس والقاهرة الجديدة والشروق؟</summary>
+            <p>نعم، ننفذ أعمال التشوين وتنزيل الرتش داخل الكمبوندات بشرط استخراج تصريح دخول العمال والمعدات ومراعاة مواعيد العمل الرسمية المسموح بها من إدارة الكمبوند.</p>
+        </details>
+        <details class="faq-item">
+            <summary>هل توفرون تعبئة الردش في شكاير أم يجب تجهيزها قبل حضور الفريق؟</summary>
+            <p>ننفذ الخيارين حسب الاتفاق المسبق: يمكن للفريق تجميع وتعبئة الردش داخل شكاير ثم إنزاله وترحيله، أو إنزال شكاير معبأة وجاهزة بالفعل من داخل الوحدة.</p>
+        </details>
+        <details class="faq-item">
+            <summary>كم تستغرق عملية رفع الخامات أو تنزيل الردش وهل يشترط الحجز المسبق؟</summary>
+            <p>تختلف المدة حسب الكمية والدور وطريقة الرفع، وغالباً تنتهي الشقة القياسية في نفس اليوم عند وضوح التفاصيل. يُنصح بإرسال المنطقة والدور وصور الكمية عبر واتساب قبل الموعد بوقت مناسب لتنسيق عدد العمال أو الونش.</p>
+        </details>
+    </section>
+
+</main>
+
+<!-- الشريط السفلي الثابت -->
+<div class="floating-action-bar">
+    <a href="https://wa.me/201505543649?text=مرحباً%20حبيب%20لاندسكيب،%20أريد%20الاستفسار%20عن%20تشوين%20أو%20تنزيل%20ردش." class="float-bar-btn float-wa" data-cta="sticky_wa" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i> واتساب
+    </a>
+    <a href="tel:01505543649" class="float-bar-btn float-call" data-cta="sticky_call">
+        <i class="fas fa-phone-alt"></i> اتصال
+    </a>
+</div>
+
+<footer>
+    <div class="footer-brand">HABIB LANDSCAPE BOUTIQUE</div>
+    <div class="footer-links">
+        <a href="https://habib-landscape-boutique.com/">الرئيسية</a>
+        <a href="https://habib-landscape-boutique.com/gravel.html">الزلط الديكوري</a>
+        <a href="https://habib-landscape-boutique.com/marble.html">الرخام والأحجار</a>
+        <a href="https://habib-landscape-boutique.com/blog/">المدونة</a>
+    </div>
+    <p>شارع 105، المعادي، القاهرة — هاتف وواتساب: <a href="tel:01505543649" style="color:var(--green); font-weight:800; text-decoration:none;">01505543649</a></p>
+    <p>&copy; 2026 Habib Landscape Boutique. جميع الحقوق محفوظة.</p>
+</footer>
+
+<script>
+    function sendTashweenWhatsApp(e) {
+        e.preventDefault();
+        const area = document.getElementById('twArea').value.trim();
+        const floor = document.getElementById('twFloor').value.trim();
+        const access = document.getElementById('twAccess').value;
+        const service = document.getElementById('twService').value;
+        const qty = document.getElementById('twQty').value.trim() || 'غير محددة بعد';
+
+        const msg = `مرحباً حبيب لاندسكيب، أريد تسعير خدمة تشوين (تنفيذ فقط):\n- المنطقة: ${area}\n- الدور: ${floor}\n- طريقة الرفع: ${access}\n- نوع الخدمة: ${service}\n- الكمية التقريبية: ${qty}`;
+        const waUrl = `https://wa.me/201505543649?text=${encodeURIComponent(msg)}`;
+
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+            event: 'tashween_form_submit',
+            tashween_area: area,
+            tashween_service: service,
+            tashween_access: access
+        });
+
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+    }
+
+    document.addEventListener('click', function(event) {
+        const waTarget = event.target.closest('a[href*="wa.me"]');
+        if (waTarget) {
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({
+                event: 'tashween_whatsapp_conversion',
+                cta_location: waTarget.getAttribute('data-cta') || 'tashween_wa_link',
+                link_url: waTarget.href
+            });
+        }
+        const telTarget = event.target.closest('a[href^="tel:"]');
+        if (telTarget) {
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({
+                event: 'tashween_phone_click',
+                cta_location: telTarget.getAttribute('data-cta') || 'tashween_phone_link',
+                link_url: telTarget.href
+            });
+        }
+    });
+</script>
+
+</body>
+</html>
