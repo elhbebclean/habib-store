@@ -1,6 +1,11 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
+    <!-- Initialize dataLayer before lazy-loaded GTM so zero early clicks are lost -->
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    </script>
+
     <!-- Microsoft Clarity -->
     <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
@@ -34,43 +39,57 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Habib Store | جداريات النخبة الديكورية وتوريد الرخام الفاخر وكسر الرخام وميكا الواجهات للفلل والقصور في مصر. توريد وتركيب بإشراف هندسي بأسعار المحاجر.">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="author" content="Habib Store">
     <title>أسعار وتوريد الرخام وواجهات القصور 2026 | Habib Store</title>
-    
+
     <!-- Updated Favicon from Cloudinary -->
     <link rel="icon" href="https://res.cloudinary.com/dwa0e5sup/image/upload/c_pad,w_192,h_192,f_auto/v1775695027/My%20Brand/Habib_Landscape_Boutique_lfd7am.png" type="image/png" sizes="192x192">
     <link rel="apple-touch-icon" href="https://res.cloudinary.com/dwa0e5sup/image/upload/c_pad,w_192,h_192,f_auto/v1775695027/My%20Brand/Habib_Landscape_Boutique_lfd7am.png">
+    <link rel="manifest" href="/manifest.json">
 
     <link rel="preconnect" href="https://res.cloudinary.com" crossorigin>
     <link rel="dns-prefetch" href="https://res.cloudinary.com">
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Preload Hero Poster for faster LCP -->
+    <link rel="preload" as="image" href="https://res.cloudinary.com/dwa0e5sup/video/upload/w_1200,q_auto,f_auto,e_accelerate:-20,c_fill,g_center,e_vignette,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_100,o_80/fl_layer_apply,g_south_east,x_20,y_20/v1775693481/habib-outdoor-luxury-vibes_grcz5f.jpg" fetchpriority="high">
 
     <link rel="canonical" href="https://habib-landscape-boutique.com/products/marble.html">
     <link rel="alternate" hreflang="ar-EG" href="https://habib-landscape-boutique.com/products/marble.html">
     <link rel="alternate" hreflang="x-default" href="https://habib-landscape-boutique.com/products/marble.html">
 
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_EG">
+    <meta property="og:site_name" content="Habib Store">
     <meta property="og:title" content="Habib Store | جداريات النخبة الديكورية والرخام الفاخر">
     <meta property="og:description" content="لوحة فنية تنبض بالحياة على جدرانك، مصممة بعناية هندسية لتخطف الأنظار من النظرة الأولى بأفضل الأسعار في مصر.">
     <meta property="og:image" content="https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto,f_auto,w_600/v1775695027/My%20Brand/Habib_Landscape_Boutique_lfd7am.png">
     <meta property="og:url" content="https://habib-landscape-boutique.com/products/marble.html">
-    <meta property="og:type" content="website">
-    
-    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Habib Store | جداريات النخبة الديكورية والرخام الفاخر">
+    <meta name="twitter:description" content="توريد وتركيب الرخام الطبيعي والحجر الهاشمي ومايكا الواجهات للفلل والقصور بإشراف هندسي كامل.">
+    <meta name="twitter:image" content="https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto,f_auto,w_600/v1775695027/My%20Brand/Habib_Landscape_Boutique_lfd7am.png">
+
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" as="style" crossorigin onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"></noscript>
-    
+
     <link rel="stylesheet" href="../style.css">
     <script src="../main.js" defer></script>
-    
-    <!-- Advanced Multi-Schemas & Google Merchant Center Integration -->
+
+    <!-- Structured Data Graph (harmonized @id, accurate prices/visible text alignment) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
         {
           "@type": "HomeAndConstructionBusiness",
+          "@id": "https://habib-landscape-boutique.com/#organization",
           "name": "Habib Store",
           "image": "https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto,f_auto,w_600/v1775695027/My%20Brand/Habib_Landscape_Boutique_lfd7am.png",
-          "@id": "https://habib-landscape-boutique.com/",
           "url": "https://habib-landscape-boutique.com/",
           "telephone": "+201505543649",
           "address": {
@@ -86,42 +105,50 @@
             "latitude": 29.9628,
             "longitude": 31.2590
           },
+          "areaServed": [
+            { "@type": "City", "name": "Cairo" },
+            { "@type": "City", "name": "Giza" },
+            { "@type": "Neighborhood", "name": "New Cairo" },
+            { "@type": "City", "name": "Sheikh Zayed" }
+          ],
           "description": "جداريات النخبة الديكورية وتوريد الرخام الفاخر وكسر الرخام وميكا الواجهات للفلل والقصور.",
           "priceRange": "$$$$"
         },
         {
           "@type": "BreadcrumbList",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://habib-landscape-boutique.com/index.html" },
-            { "@type": "ListItem", "position": 2, "name": "معرض الرخام وواجهات الفلل", "item": "https://habib-landscape-boutique.com/products/marble.html" }
-          ]
-        },
-        {
-          "@type": "ItemList",
-          "itemListElement": [
             {
               "@type": "ListItem",
               "position": 1,
-              "item": {
-                "@type": "Product",
-                "name": "جدارية الإمبريال الكلاسيكية",
-                "image": "https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732441/habib-landscape-boutique-luxury-wall-cladding-villa.jpg_xtxuid.jpg",
-                "description": "لمسة إمبريالية تُضفي عمقاً وهيبة على واجهات القصور بتصميم هندسي دقيق.",
-                "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "priceCurrency": "EGP", "price": "350" }
-              }
+              "name": "الرئيسية",
+              "item": "https://habib-landscape-boutique.com/index.html"
             },
             {
               "@type": "ListItem",
               "position": 2,
-              "item": {
-                "@type": "Product",
-                "name": "تصميم المداخل الملكية",
-                "image": "https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732414/habib-landscape-boutique-royal-villa-entrance-flooring.jpg_mpu58y.jpg",
-                "description": "تأسيس هندسي يعكس هيبة المكان من أول خطوة بالرخام الفاخر.",
-                "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "priceCurrency": "EGP", "price": "350" }
-              }
+              "name": "معرض الرخام وواجهات الفلل",
+              "item": "https://habib-landscape-boutique.com/products/marble.html"
             }
           ]
+        },
+        {
+          "@type": "WebPage",
+          "name": "أسعار وتوريد الرخام وواجهات القصور 2026 | Habib Store",
+          "description": "Habib Store | جداريات النخبة الديكورية وتوريد الرخام الفاخر وكسر الرخام وميكا الواجهات للفلل والقصور في مصر. توريد وتركيب بإشراف هندسي بأسعار المحاجر.",
+          "url": "https://habib-landscape-boutique.com/products/marble.html",
+          "inLanguage": "ar-EG",
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732441/habib-landscape-boutique-luxury-wall-cladding-villa.jpg_xtxuid.jpg"
+          },
+          "isPartOf": {
+            "@type": "WebSite",
+            "name": "Habib Landscape Boutique",
+            "url": "https://habib-landscape-boutique.com/"
+          },
+          "publisher": {
+            "@id": "https://habib-landscape-boutique.com/#organization"
+          }
         },
         {
           "@type": "FAQPage",
@@ -131,7 +158,7 @@
               "name": "أيهما أفضل لعزل الحرارة في واجهات الفلل: الحجر الهاشمي أم الرخام؟",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "الحجر الهاشمي يتفوق في العزل الحراري بسبب مساميته وسماكته. ومع ذلك، يمكن للرخام تقديم عزل ممتاز إذا تم تركيبه بالطريقة الميكانيكية التي تترك فراغاً هوائياً عازلاً خلف الألواح، وهو ما ننفذه باحترافية في حبيب ستور."
+                "text": "الحجر الهاشمي (تحديداً الهيصم) يتفوق في العزل الحراري بسبب مساميته وسماكته. ومع ذلك، يمكن للرخام تقديم عزل ممتاز جداً إذا تم تركيبه بالطريقة الميكانيكية التي تترك فراغاً هوائياً عازلاً خلف الألواح، وهو ما ننفذه باحترافية وأمان في حبيب ستور."
               }
             },
             {
@@ -139,7 +166,7 @@
               "name": "هل يمكن دمج الحجر الهاشمي مع الرخام في واجهة واحدة؟",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "نعم، وهذا هو الاتجاه الأكثر فخامة حالياً! يتم استخدام الحجر الهاشمي ككسوة أساسية للواجهة، ويُستخدم الرخام الطبيعي (أو حجر المايكا) لتطعيم الأعمدة، مداخل البوابات، وحول النوافذ لخلق تباين بصري رائع."
+                "text": "نعم، وهذا هو الاتجاه الأكثر فخامة حالياً! يتم استخدام الحجر الهاشمي ككسوة أساسية للواجهة لمتانته، ويُستخدم الرخام الطبيعي (أو حجر المايكا) لتطعيم الأعمدة، مداخل البوابات، وحول النوافذ لخلق تباين بصري رائع يبرز تفاصيل الفيلا."
               }
             }
           ]
@@ -150,29 +177,37 @@
 
     <style>
         :root { --royal-green: #1a3c34; --gold: #c5a059; --soft-bg: #f8f9fa; }
-        body { font-family: 'Cairo', sans-serif; background-color: var(--soft-bg); margin: 0; padding: 0; color: #333; scroll-behavior: smooth; overflow-x: hidden; }
-        
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Cairo', sans-serif; background-color: var(--soft-bg); margin: 0; padding: 0; color: #333; overflow-x: hidden; }
+        img, video { max-width: 100%; }
+
+        .skip-link { position: absolute; top: -100px; right: 16px; background: var(--royal-green); color: #fff; padding: 10px 16px; border-radius: 6px; z-index: 2000; text-decoration: none; font-weight: 700; }
+        .skip-link:focus { top: 12px; }
+
         .urgency-bar { background: var(--gold); color: var(--royal-green); text-align: center; padding: 12px 15px; font-weight: 800; font-size: 0.95rem; position: relative; z-index: 1001; display: flex; justify-content: center; align-items: center; gap: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
         .urgency-bar i { color: var(--royal-green); font-size: 1.1rem; }
-        
+
         .cart-float { position: fixed; top: 70px; left: 20px; background: white; color: var(--royal-green); width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 5px 15px rgba(0,0,0,0.15); text-decoration: none; z-index: 1000; font-size: 1.2rem; transition: 0.3s; border: 1px solid rgba(197, 160, 89, 0.5); }
         .cart-float:hover { transform: scale(1.1) rotate(5deg); color: var(--gold); border-color: var(--gold); }
         .cart-badge { position: absolute; top: -5px; right: -5px; background: var(--gold); color: #1a3c34; font-size: 0.75rem; width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
 
-        .hero-banner { position: relative; width: 100%; min-height: 550px; overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 20px; box-sizing: border-box; background: var(--royal-green); }
+        .hero-banner { position: relative; width: 100%; min-height: 550px; overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 20px; background: var(--royal-green); }
         .hero-video { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; filter: brightness(0.65) contrast(1.1); }
         .hero-content { position: relative; z-index: 2; text-align: center; color: white; max-width: 900px; width: 100%; margin-bottom: 40px; animation: fadeInUp 1.2s ease-out; }
         @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
-        
-        .lang-switch { position: absolute; top: 20px; right: 20px; z-index: 1001; background: rgba(26, 60, 52, 0.8); backdrop-filter: blur(5px); border: 1px solid var(--gold); border-radius: 30px; padding: 5px 15px; color: white; text-decoration: none; font-weight: bold; font-size: 0.9rem; transition: 0.3s; display: flex; align-items: center; gap: 8px; }
-        .lang-switch:hover { background: var(--gold); color: var(--royal-green); }
 
-        .hero-content h1 { font-size: clamp(2rem, 5vw, 3.8rem); font-weight: 800; margin: 0 0 15px 0; text-shadow: 0 5px 20px rgba(0,0,0,0.6); letter-spacing: 1px; }
-        .hero-content p { font-size: clamp(1.1rem, 3vw, 1.5rem); opacity: 0.95; font-weight: 300; margin-top: 10px; line-height: 1.6; text-shadow: 0 2px 10px rgba(0,0,0,0.6); }
+        .hero-phone { display: inline-flex; align-items: center; gap: 10px; background: rgba(26, 60, 52, 0.85); color: #fff; text-decoration: none; padding: 8px 25px; border-radius: 50px; border: 1px solid var(--gold); font-weight: bold; font-size: 1.1rem; margin-bottom: 20px; backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); direction: ltr; transition: 0.3s; }
+        .hero-phone:hover { background: var(--gold); color: var(--royal-green); }
+        .hero-phone i { color: var(--gold); }
+        .hero-phone:hover i { color: var(--royal-green); }
+
+        .hero-content h1 { font-size: clamp(2rem, 5vw, 3.8rem); font-weight: 800; margin: 0 0 15px 0; text-shadow: 0 5px 20px rgba(0,0,0,0.6); letter-spacing: 0.5px; }
+        .hero-content p { font-size: clamp(1.1rem, 3vw, 1.5rem); opacity: 0.95; font-weight: 400; margin-top: 10px; line-height: 1.6; text-shadow: 0 2px 10px rgba(0,0,0,0.6); }
 
         .container { max-width: 1300px; margin: 0 auto 60px; padding: 0 25px; }
 
-        .trust-badges { display: flex; justify-content: space-around; flex-wrap: wrap; gap: 20px; padding: 35px 20px; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); max-width: 1050px; margin: -60px auto 60px; position: relative; z-index: 10; border-radius: 20px; box-shadow: 0 20px 50px rgba(0,0,0,0.08); border: 1px solid rgba(197, 160, 89, 0.3); }
+        .trust-badges { display: flex; justify-content: space-around; flex-wrap: wrap; gap: 20px; padding: 35px 20px; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); max-width: 1050px; margin: -60px auto 60px; position: relative; z-index: 10; border-radius: 20px; box-shadow: 0 20px 50px rgba(0,0,0,0.08); border: 1px solid rgba(197, 160, 89, 0.3); }
         .trust-item { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px; flex: 1; min-width: 220px; transition: 0.3s; }
         .trust-item:hover { transform: translateY(-5px); }
         .trust-item i { font-size: 2.5rem; color: var(--gold); }
@@ -180,7 +215,7 @@
         .trust-item p { margin: 0; font-size: 0.85rem; color: #333; font-weight: 600; line-height: 1.5; }
 
         .section-header { text-align: center; margin-bottom: 60px; }
-        .section-header h2 { font-size: 2.6rem; color: var(--royal-green); font-weight: 800; position: relative; display: inline-block; padding-bottom: 15px; }
+        .section-header h2 { font-size: clamp(1.7rem, 3.5vw, 2.6rem); color: var(--royal-green); font-weight: 800; position: relative; display: inline-block; padding-bottom: 15px; margin: 0; }
         .section-header h2::after { content: ''; position: absolute; bottom: 0; left: 25%; width: 50%; height: 3px; background: var(--gold); border-radius: 10px; }
 
         .product-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; margin-bottom: 40px; }
@@ -188,32 +223,45 @@
 
         .card { background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.04); transition: 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275); border: 1px solid rgba(0,0,0,0.03); display: flex; flex-direction: column; position: relative; content-visibility: auto; contain-intrinsic-size: 400px; }
         .card:hover { transform: translateY(-12px); border-color: var(--gold); box-shadow: 0 30px 60px rgba(0,0,0,0.1); z-index: 2; }
-        
-        .badge { position: absolute; top: 12px; right: 12px; background: var(--gold); color: var(--royal-green); font-size: 0.65rem; padding: 5px 10px; border-radius: 4px; font-weight: 900; z-index: 5; text-transform: uppercase; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
-        .img-wrapper { width: 100%; aspect-ratio: 1/1; overflow: hidden; position: relative; background: #fff; padding: 10px; box-sizing: border-box; }
+
+        .badge { position: absolute; top: 12px; right: 12px; background: var(--royal-green); color: white; font-size: 0.65rem; padding: 5px 10px; border-radius: 4px; font-weight: 900; z-index: 5; text-transform: uppercase; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .img-wrapper { width: 100%; aspect-ratio: 1 / 1; overflow: hidden; position: relative; background: #fff; padding: 10px; }
         .img-wrapper img { width: 100%; height: 100%; object-fit: cover; border-radius: 15px; transition: transform 0.8s ease; }
         .card:hover .img-wrapper img { transform: scale(1.08); }
         .card-body { padding: 18px; text-align: center; flex-grow: 1; display: flex; flex-direction: column; justify-content: space-between; }
         .card-body span { color: var(--gold); font-size: 0.75rem; font-weight: 800; text-transform: uppercase; display: block; margin-bottom: 8px; letter-spacing: 1px; }
         .card-body h3 { margin: 0; font-size: 1.1rem; color: var(--royal-green); font-weight: 800; line-height: 1.4; }
         .card-body p { color: #444; font-size: 0.9rem; margin-top: 10px; line-height: 1.6; font-weight: 600; }
-        .price-note { color: #777; font-size: 0.8rem; margin-top: 12px; font-style: italic; font-weight: 400; }
+        .price-note { color: #666; font-size: 0.8rem; margin-top: 12px; font-style: italic; font-weight: 600; }
         .card-actions { padding: 10px 18px 18px; display: flex; flex-direction: column; gap: 10px; }
-        
+
         .btn-add-cart { background: var(--royal-green); color: white; border: none; padding: 14px; border-radius: 12px; cursor: pointer; font-family: inherit; font-weight: 700; transition: 0.3s; display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; font-size: 0.95rem; }
         .btn-add-cart:hover { background: var(--gold); color: var(--royal-green); transform: translateY(-2px); }
+        .btn-add-cart.added { background: #25d366; color: #fff; }
         .btn-details { text-align: center; color: var(--royal-green); font-size: 0.9rem; font-weight: 700; text-decoration: none; border: 2px solid var(--royal-green); padding: 12px; border-radius: 12px; transition: 0.3s; display: block; }
         .btn-details:hover { background: var(--royal-green); color: white; }
 
+        /* Calculator */
+        .calculator-box { background: #fff; padding: 30px; border-radius: 20px; border: 2px solid var(--gold); margin: 60px 0; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .calculator-box h2 { color: var(--royal-green); text-align: center; margin: 0 0 10px; font-size: 1.6rem; font-weight: 800; }
+        .calc-grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .calc-field { flex: 1; min-width: 220px; }
+        .calc-field label { display: block; font-weight: 700; margin-bottom: 6px; color: var(--royal-green); }
+        .calc-field input, .calc-field select { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; font-size: 1.05rem; font-family: inherit; background: #fff; color: #222; }
+        .calc-btn { background: var(--royal-green); color: white; padding: 15px 36px; border: none; border-radius: 40px; font-weight: 800; cursor: pointer; font-size: 1.05rem; font-family: inherit; transition: 0.3s; box-shadow: 0 10px 20px rgba(0,0,0,0.15); display: inline-flex; align-items: center; gap: 10px; }
+        .calc-btn:hover { background: var(--gold); color: var(--royal-green); transform: translateY(-2px); }
+        .calc-result { display: none; margin-top: 22px; padding: 18px 20px; background: rgba(26, 60, 52, 0.06); border: 1px solid rgba(197, 160, 89, 0.5); border-radius: 12px; text-align: center; color: var(--royal-green); font-weight: 700; line-height: 1.8; }
+        .calc-result a { display: inline-flex; align-items: center; gap: 8px; margin-top: 10px; background: #25d366; color: #fff; text-decoration: none; padding: 10px 22px; border-radius: 30px; font-weight: 800; }
+
         .stats-banner { background: linear-gradient(135deg, var(--royal-green) 0%, #112621 100%); color: white; padding: 50px 20px; border-radius: 20px; display: flex; justify-content: space-around; flex-wrap: wrap; gap: 30px; text-align: center; margin: 80px 0; box-shadow: 0 20px 40px rgba(26, 60, 52, 0.2); border: 1px solid rgba(197, 160, 89, 0.3); }
-        .stat-item h3 { color: var(--gold); font-size: 3rem; margin: 0 0 5px 0; font-weight: 900; }
-        .stat-item p { margin: 0; font-size: 1.2rem; font-weight: 400; opacity: 0.9; }
+        .stat-item h3 { color: var(--gold); font-size: 3rem; margin: 0 0 5px 0; font-weight: 900; line-height: 1.1; }
+        .stat-item p { margin: 0; font-size: 1.15rem; font-weight: 400; opacity: 0.92; }
 
         .mid-video-container { width: 100%; margin: 80px 0; border-radius: 20px; overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,0.15); position: relative; content-visibility: auto; contain-intrinsic-size: 800px 450px; }
         .mid-video-container video { width: 100%; display: block; filter: contrast(1.05); background: #eaeaea; }
 
         .how-it-works { margin: 100px 0; }
-        .steps-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 50px; }
+        .steps-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 30px; margin-top: 50px; }
         .step-card { background: white; padding: 45px 25px; border-radius: 20px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.03); border: 1px solid rgba(197, 160, 89, 0.1); position: relative; transition: 0.4s; }
         .step-card:hover { transform: translateY(-8px); border-color: var(--gold); box-shadow: 0 20px 40px rgba(0,0,0,0.08); }
         .step-number { position: absolute; top: -25px; right: 25px; background: var(--gold); color: var(--royal-green); width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; font-weight: 900; border: 4px solid var(--soft-bg); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
@@ -221,53 +269,64 @@
         .step-card h3 { color: var(--royal-green); font-size: 1.3rem; margin: 0 0 12px 0; font-weight: 800; }
         .step-card p { color: #444; font-size: 1rem; line-height: 1.7; margin: 0; font-weight: 500; }
 
-        /* Conversational FAQ & Spider Web Sections */
         .faq-section { background: #fff; padding: 40px; border-radius: 20px; margin: 60px 0; box-shadow: 0 5px 20px rgba(0,0,0,0.04); border-right: 4px solid var(--gold); }
-        .faq-section h2 { color: var(--royal-green); margin-bottom: 25px; font-size: 1.8rem; font-family: 'Amiri', serif;}
+        .faq-section h2 { color: var(--royal-green); margin: 0 0 25px; font-size: 1.8rem; font-weight: 800; }
         .faq-item { margin-bottom: 20px; padding-bottom: 15px; border-bottom: 1px solid #f0f0f0; }
-        .faq-item h4 { color: var(--royal-green); font-size: 1.2rem; margin-bottom: 10px; font-weight: 700; }
-        .faq-item p { color: #555; line-height: 1.6; margin: 0; }
+        .faq-item:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+        .faq-item h3 { color: var(--royal-green); font-size: 1.2rem; margin: 0 0 10px; font-weight: 700; }
+        .faq-item p { color: #555; line-height: 1.7; margin: 0; }
 
         .spider-web-links { display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; margin: 50px 0; }
-        .spider-btn { background: #fff; border: 2px solid var(--gold); color: var(--royal-green); padding: 12px 25px; border-radius: 30px; font-weight: bold; text-decoration: none; transition: 0.3s; display: inline-flex; align-items: center; gap: 8px; }
+        .spider-btn { background: #fff; border: 2px solid var(--gold); color: var(--royal-green); padding: 12px 25px; border-radius: 30px; font-weight: 700; text-decoration: none; transition: 0.3s; display: inline-flex; align-items: center; gap: 8px; }
         .spider-btn:hover { background: var(--gold); color: #fff; transform: translateY(-3px); box-shadow: 0 5px 15px rgba(197, 160, 89, 0.3); }
 
         .related-section { margin-top: 100px; padding-top: 50px; border-top: 1px solid rgba(0,0,0,0.05); }
-        .related-section h3 { color: var(--royal-green); text-align: center; font-weight: 800; font-size: 2.2rem; margin-bottom: 50px; }
+        .related-section h2 { color: var(--royal-green); text-align: center; font-weight: 800; font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0 0 50px; }
         .horizontal-slider { display: flex; gap: 25px; overflow-x: auto; padding: 10px 5px 30px 5px; scrollbar-width: none; }
         .horizontal-slider::-webkit-scrollbar { display: none; }
-        .glass-product-card { min-width: 300px; background: rgba(255, 255, 255, 0.9); border: 1px solid rgba(197, 160, 89, 0.2); border-radius: 20px; padding: 20px; text-decoration: none; text-align: center; transition: 0.4s; display: flex; flex-direction: column; }
+        .glass-product-card { min-width: 280px; background: rgba(255, 255, 255, 0.9); border: 1px solid rgba(197, 160, 89, 0.2); border-radius: 20px; padding: 20px; text-decoration: none; text-align: center; transition: 0.4s; display: flex; flex-direction: column; }
         .glass-product-card:hover { transform: translateY(-8px); border-color: var(--gold); background: #fff; box-shadow: 0 15px 30px rgba(0,0,0,0.08); }
-        .glass-product-card img { width: 100%; height: 180px; object-fit: cover; background: #fff; border-radius: 15px; margin-bottom: 18px; border: 1px solid #eee;}
-        .glass-product-card h4 { color: var(--royal-green); font-size: 1.2rem; margin: 0 0 10px 0; font-weight: 700; }
+        .glass-product-card img { width: 100%; height: 180px; object-fit: cover; background: #fff; border-radius: 15px; margin-bottom: 18px; border: 1px solid #eee; }
+        .glass-product-card h3 { color: var(--royal-green); font-size: 1.2rem; margin: 0 0 10px 0; font-weight: 700; }
         .glass-product-card p { color: #444; font-size: 0.95rem; margin: 0; line-height: 1.6; font-weight: 500; }
 
-        .expert-btn { position: fixed; bottom: 40px; right: 40px; background: #25d366; color: white; padding: 18px 35px; border-radius: 60px; text-decoration: none; box-shadow: 0 15px 35px rgba(37, 211, 102, 0.4); z-index: 1000; font-weight: 700; display: flex; align-items: center; gap: 15px; transition: 0.4s; animation: pulseBtn 2s infinite; }
-        @keyframes pulseBtn { 0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); } 70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); } 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); } }
-        .expert-btn:hover { transform: scale(1.05); background: #1ebe57; animation: none; }
-        
-        @media (max-width: 768px) { 
-            .expert-btn { bottom: 20px; right: 20px; padding: 15px 25px; animation: pulseBtnMobile 2s infinite; } 
-            @keyframes pulseBtnMobile { 0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); } 70% { box-shadow: 0 0 0 10px rgba(37, 211, 102, 0); } 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); } }
-            .expert-btn span { display: none; }
-            .hero-content h1 { font-size: 2.2rem; }
-            .catalog-float-btn { bottom: 75px !important; right: 20px !important; }
-            .trust-badges { margin-top: -30px; padding: 20px 10px; }
-            .stat-item h3 { font-size: 1.25rem; }
-            .urgency-bar { font-size: 0.85rem; padding: 10px; flex-direction: column; gap: 5px; }
-        }
+        .expert-btn { position: fixed; bottom: 40px; right: 40px; background: #25d366; color: white; padding: 18px 35px; border-radius: 60px; text-decoration: none; box-shadow: 0 15px 35px rgba(37, 211, 102, 0.4); z-index: 1000; font-weight: 700; display: flex; align-items: center; gap: 15px; transition: 0.3s; }
+        .expert-btn:hover { transform: scale(1.05); background: #1ebe57; }
 
-        #smartGlassSlider { position: fixed; bottom: 110px; left: 50%; transform: translate(-50%, 200%); background: rgba(255, 255, 255, 0.65); backdrop-filter: blur(15px); -webkit-backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.4); border-radius: 20px; padding: 10px 20px; display: flex; gap: 20px; z-index: 999; transition: 1s cubic-bezier(0.175, 0.885, 0.32, 1.275); box-shadow: 0 15px 35px rgba(0,0,0,0.15); width: max-content; }
+        .catalog-float-btn { position: fixed; bottom: 105px; right: 40px; background: var(--royal-green); color: white; padding: 12px 25px; border-radius: 50px; cursor: pointer; z-index: 1000; font-weight: 800; font-family: inherit; font-size: 1rem; line-height: 1.2; display: flex; align-items: center; gap: 10px; box-shadow: 0 10px 25px rgba(0,0,0,0.25); border: 1px solid var(--gold); transition: 0.3s; will-change: transform; }
+        .catalog-float-btn:hover { background: var(--gold); color: var(--royal-green); }
+
+        #smartGlassSlider { position: fixed; bottom: 110px; left: 50%; transform: translate(-50%, 200%); background: rgba(255, 255, 255, 0.65); backdrop-filter: blur(15px); -webkit-backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.4); border-radius: 20px; padding: 10px 20px; display: flex; gap: 20px; z-index: 999; transition: 1s cubic-bezier(0.175, 0.885, 0.32, 1.275); box-shadow: 0 15px 35px rgba(0,0,0,0.15); width: max-content; max-width: calc(100vw - 24px); }
         #smartGlassSlider.visible { transform: translate(-50%, 0); }
         .smart-glass-item { display: flex; flex-direction: column; align-items: center; text-decoration: none; transition: 0.3s; }
         .smart-glass-item:hover { transform: translateY(-5px); }
         .smart-glass-item img { width: 50px; height: 50px; object-fit: cover; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
         .smart-glass-item span { font-size: 0.75rem; color: var(--royal-green); font-weight: 800; margin-top: 5px; }
+
+        @media (max-width: 768px) {
+            .cart-float { top: 64px; left: 14px; width: 46px; height: 46px; }
+            .hero-banner { min-height: 450px; padding: 18px 14px; }
+            .hero-content h1 { font-size: 2rem; }
+            .hero-phone, .trust-badges, #smartGlassSlider { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+            #smartGlassSlider { background: rgba(255, 255, 255, 0.94); bottom: 138px; padding: 8px 14px; gap: 14px; }
+            .expert-btn { bottom: 20px; right: 20px; padding: 14px 17px; border-radius: 50%; }
+            .expert-btn span { display: none; }
+            .catalog-float-btn { bottom: 75px; right: 20px; font-size: 0.92rem; padding: 11px 18px; }
+            .card:hover, .step-card:hover, .glass-product-card:hover, .card:hover .img-wrapper img, .trust-item:hover, .smart-glass-item:hover { transform: none !important; box-shadow: inherit !important; }
+            .trust-badges { margin-top: -30px; padding: 20px 10px; }
+            .stat-item h3 { font-size: 2rem; }
+            .urgency-bar { font-size: 0.85rem; padding: 10px; flex-direction: column; gap: 5px; }
+            .faq-section { padding: 24px 18px; }
+            .calculator-box { padding: 22px 16px; }
+            .container { padding: 0 14px; }
+        }
     </style>
 </head>
 <body>
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NT75WPGT"
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+    <a class="skip-link" href="#main-content">تخطي إلى المحتوى</a>
 
     <div class="urgency-bar">
         <i class="fas fa-palette" aria-hidden="true"></i>
@@ -303,15 +362,22 @@
         <span class="cart-badge" id="cartCount">0</span>
     </a>
 
-    <main>
+    <main id="main-content">
         <section class="hero-banner">
-            <video class="hero-video" autoplay loop muted playsinline fetchpriority="high" poster="https://res.cloudinary.com/dwa0e5sup/video/upload/w_1200,q_auto,f_auto,e_accelerate:-20,c_fill,g_center,e_vignette,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_100,o_80/fl_layer_apply,g_south_east,x_20,y_20/v1775693481/habib-outdoor-luxury-vibes_grcz5f.jpg">
-                <source src="https://res.cloudinary.com/dwa0e5sup/video/upload/w_800,q_auto:eco,vc_auto,f_auto,e_accelerate:-20,c_fill,g_center,e_vignette,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_100,o_80/fl_layer_apply,g_south_east,x_20,y_20/v1775693481/habib-outdoor-luxury-vibes_grcz5f.mp4" type="video/mp4">
+            <video
+                id="heroVideo"
+                class="hero-video"
+                muted
+                loop
+                playsinline
+                preload="none"
+                poster="https://res.cloudinary.com/dwa0e5sup/video/upload/w_1200,q_auto,f_auto,e_accelerate:-20,c_fill,g_center,e_vignette,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_100,o_80/fl_layer_apply,g_south_east,x_20,y_20/v1775693481/habib-outdoor-luxury-vibes_grcz5f.jpg"
+                aria-hidden="true">
             </video>
             <div class="hero-content">
-                <div style="display: inline-flex; align-items: center; gap: 10px; background: rgba(26, 60, 52, 0.85); padding: 8px 25px; border-radius: 50px; border: 1px solid var(--gold); font-weight: bold; font-size: 1.1rem; margin-bottom: 20px; backdrop-filter: blur(5px);">
-                    <i class="fas fa-phone-alt" style="color: var(--gold);" aria-hidden="true"></i> 01505543649
-                </div>
+                <a href="tel:+201505543649" class="hero-phone" aria-label="اتصل على رقم 01505543649">
+                    <i class="fas fa-phone-alt" aria-hidden="true"></i> +20 150 554 3649
+                </a>
                 <h1>جداريات النخبة الديكورية والرخام</h1>
                 <p>لوحة فنية تنبض بالحياة على جدرانك، مصممة بعناية هندسية لتخطف الأنظار من النظرة الأولى.</p>
             </div>
@@ -341,11 +407,18 @@
             </div>
 
             <div class="product-grid">
-                
                 <div class="card">
                     <div class="img-wrapper">
-                        <div class="badge" style="background: var(--royal-green); color: white;">ELITE ART</div>
-                        <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732441/habib-landscape-boutique-luxury-wall-cladding-villa.jpg_xtxuid.jpg" alt="جدارية الإمبريال الكلاسيكية" width="400" height="400" loading="lazy">
+                        <div class="badge">ELITE ART</div>
+                        <img
+                            src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732441/habib-landscape-boutique-luxury-wall-cladding-villa.jpg_xtxuid.jpg"
+                            srcset="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732441/habib-landscape-boutique-luxury-wall-cladding-villa.jpg_xtxuid.jpg 270w, https://res.cloudinary.com/dwa0e5sup/image/upload/w_600,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732441/habib-landscape-boutique-luxury-wall-cladding-villa.jpg_xtxuid.jpg 600w"
+                            sizes="(max-width: 768px) 46vw, 390px"
+                            alt="جدارية الإمبريال الكلاسيكية"
+                            width="400"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
                     </div>
                     <div class="card-body">
                         <span>The Masterpiece</span>
@@ -354,7 +427,7 @@
                         <div class="price-note">المقايسة تتم فنياً بالموقع لضمان الدقة</div>
                     </div>
                     <div class="card-actions">
-                        <button type="button" class="btn-add-cart" onclick="quickAddToCart('40', 'جدارية الإمبريال الكلاسيكية', 'marble', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732441/habib-landscape-boutique-luxury-wall-cladding-villa.jpg_xtxuid.jpg')" aria-label="أضف للمقايسة">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, '40', 'جدارية الإمبريال الكلاسيكية', 'marble', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732441/habib-landscape-boutique-luxury-wall-cladding-villa.jpg_xtxuid.jpg')" aria-label="أضف جدارية الإمبريال الكلاسيكية للمقايسة">
                             <i class="fas fa-cart-plus" aria-hidden="true"></i> أضف للمقايسة
                         </button>
                         <a href="../marble.html" class="btn-details">متجر الرخام والأسعار</a>
@@ -363,8 +436,16 @@
 
                 <div class="card">
                     <div class="img-wrapper">
-                        <div class="badge" style="background: var(--royal-green); color: white;">ELITE ART</div>
-                        <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732414/habib-landscape-boutique-royal-villa-entrance-flooring.jpg_mpu58y.jpg" alt="تصميم المداخل الملكية" width="400" height="400" loading="lazy">
+                        <div class="badge">ELITE ART</div>
+                        <img
+                            src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732414/habib-landscape-boutique-royal-villa-entrance-flooring.jpg_mpu58y.jpg"
+                            srcset="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732414/habib-landscape-boutique-royal-villa-entrance-flooring.jpg_mpu58y.jpg 270w, https://res.cloudinary.com/dwa0e5sup/image/upload/w_600,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732414/habib-landscape-boutique-royal-villa-entrance-flooring.jpg_mpu58y.jpg 600w"
+                            sizes="(max-width: 768px) 46vw, 390px"
+                            alt="تصميم المداخل الملكية"
+                            width="400"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
                     </div>
                     <div class="card-body">
                         <span>The Masterpiece</span>
@@ -373,7 +454,7 @@
                         <div class="price-note">المقايسة تتم فنياً بالموقع لضمان الدقة</div>
                     </div>
                     <div class="card-actions">
-                        <button type="button" class="btn-add-cart" onclick="quickAddToCart('41', 'تصميم المداخل الملكية', 'marble', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732414/habib-landscape-boutique-royal-villa-entrance-flooring.jpg_mpu58y.jpg')" aria-label="أضف للمقايسة">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, '41', 'تصميم المداخل الملكية', 'marble', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732414/habib-landscape-boutique-royal-villa-entrance-flooring.jpg_mpu58y.jpg')" aria-label="أضف تصميم المداخل الملكية للمقايسة">
                             <i class="fas fa-cart-plus" aria-hidden="true"></i> أضف للمقايسة
                         </button>
                         <a href="../marble.html" class="btn-details">متجر الرخام والأسعار</a>
@@ -382,8 +463,16 @@
 
                 <div class="card">
                     <div class="img-wrapper">
-                        <div class="badge" style="background: var(--royal-green); color: white;">ELITE ART</div>
-                        <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732694/habib-landscape-boutique-decorative-outdoor-walls.jpg_cwwqq8.jpg" alt="جدارية الأوت دور" width="400" height="400" loading="lazy">
+                        <div class="badge">ELITE ART</div>
+                        <img
+                            src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732694/habib-landscape-boutique-decorative-outdoor-walls.jpg_cwwqq8.jpg"
+                            srcset="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732694/habib-landscape-boutique-decorative-outdoor-walls.jpg_cwwqq8.jpg 270w, https://res.cloudinary.com/dwa0e5sup/image/upload/w_600,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732694/habib-landscape-boutique-decorative-outdoor-walls.jpg_cwwqq8.jpg 600w"
+                            sizes="(max-width: 768px) 46vw, 390px"
+                            alt="جدارية الأوت دور الطبيعية"
+                            width="400"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
                     </div>
                     <div class="card-body">
                         <span>The Masterpiece</span>
@@ -392,7 +481,7 @@
                         <div class="price-note">المقايسة تتم فنياً بالموقع لضمان الدقة</div>
                     </div>
                     <div class="card-actions">
-                        <button type="button" class="btn-add-cart" onclick="quickAddToCart('42', 'جدارية الأوت دور', 'marble', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732694/habib-landscape-boutique-decorative-outdoor-walls.jpg_cwwqq8.jpg')" aria-label="أضف للمقايسة">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, '42', 'جدارية الأوت دور الطبيعية', 'marble', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732694/habib-landscape-boutique-decorative-outdoor-walls.jpg_cwwqq8.jpg')" aria-label="أضف جدارية الأوت دور الطبيعية للمقايسة">
                             <i class="fas fa-cart-plus" aria-hidden="true"></i> أضف للمقايسة
                         </button>
                         <a href="../marble.html" class="btn-details">متجر الأحجار الديكورية</a>
@@ -401,8 +490,16 @@
 
                 <div class="card">
                     <div class="img-wrapper">
-                        <div class="badge" style="background: var(--royal-green); color: white;">ELITE ART</div>
-                        <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732416/habib-boutique-red-mica-stone-wall-cladding.jpg_kr4uuk.jpg" alt="جدارية المايكا الدافئة" width="400" height="400" loading="lazy">
+                        <div class="badge">ELITE ART</div>
+                        <img
+                            src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732416/habib-boutique-red-mica-stone-wall-cladding.jpg_kr4uuk.jpg"
+                            srcset="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732416/habib-boutique-red-mica-stone-wall-cladding.jpg_kr4uuk.jpg 270w, https://res.cloudinary.com/dwa0e5sup/image/upload/w_600,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732416/habib-boutique-red-mica-stone-wall-cladding.jpg_kr4uuk.jpg 600w"
+                            sizes="(max-width: 768px) 46vw, 390px"
+                            alt="جدارية المايكا الدافئة"
+                            width="400"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
                     </div>
                     <div class="card-body">
                         <span>The Masterpiece</span>
@@ -411,7 +508,7 @@
                         <div class="price-note">المقايسة تتم فنياً بالموقع لضمان الدقة</div>
                     </div>
                     <div class="card-actions">
-                        <button type="button" class="btn-add-cart" onclick="quickAddToCart('43', 'جدارية المايكا الدافئة', 'marble', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732416/habib-boutique-red-mica-stone-wall-cladding.jpg_kr4uuk.jpg')" aria-label="أضف للمقايسة">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, '43', 'جدارية المايكا الدافئة', 'marble', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732416/habib-boutique-red-mica-stone-wall-cladding.jpg_kr4uuk.jpg')" aria-label="أضف جدارية المايكا الدافئة للمقايسة">
                             <i class="fas fa-cart-plus" aria-hidden="true"></i> أضف للمقايسة
                         </button>
                         <a href="../marble.html" class="btn-details">متجر الأحجار الديكورية</a>
@@ -420,8 +517,16 @@
 
                 <div class="card">
                     <div class="img-wrapper">
-                        <div class="badge" style="background: var(--royal-green); color: white;">ELITE ART</div>
-                        <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732444/habib-landscape-boutique-luxury-outdoor-pathway.jpg_tg3aho.jpg" alt="مسارات اللاندسكيب الفاخرة" width="400" height="400" loading="lazy">
+                        <div class="badge">ELITE ART</div>
+                        <img
+                            src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732444/habib-landscape-boutique-luxury-outdoor-pathway.jpg_tg3aho.jpg"
+                            srcset="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732444/habib-landscape-boutique-luxury-outdoor-pathway.jpg_tg3aho.jpg 270w, https://res.cloudinary.com/dwa0e5sup/image/upload/w_600,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732444/habib-landscape-boutique-luxury-outdoor-pathway.jpg_tg3aho.jpg 600w"
+                            sizes="(max-width: 768px) 46vw, 390px"
+                            alt="مسارات اللاندسكيب الفاخرة"
+                            width="400"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
                     </div>
                     <div class="card-body">
                         <span>The Masterpiece</span>
@@ -430,7 +535,7 @@
                         <div class="price-note">المقايسة تتم فنياً بالموقع لضمان الدقة</div>
                     </div>
                     <div class="card-actions">
-                        <button type="button" class="btn-add-cart" onclick="quickAddToCart('44', 'مسارات اللاندسكيب الفاخرة', 'marble', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732444/habib-landscape-boutique-luxury-outdoor-pathway.jpg_tg3aho.jpg')" aria-label="أضف للمقايسة">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, '44', 'مسارات اللاندسكيب الفاخرة', 'marble', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732444/habib-landscape-boutique-luxury-outdoor-pathway.jpg_tg3aho.jpg')" aria-label="أضف مسارات اللاندسكيب الفاخرة للمقايسة">
                             <i class="fas fa-cart-plus" aria-hidden="true"></i> أضف للمقايسة
                         </button>
                         <a href="../marble.html" class="btn-details">متجر الأحجار الديكورية</a>
@@ -439,8 +544,16 @@
 
                 <div class="card">
                     <div class="img-wrapper">
-                        <div class="badge" style="background: var(--royal-green); color: white;">ELITE ART</div>
-                        <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732443/habib-landscape-boutique-seamless-outdoor-flooring.jpg_nlerds.jpg" alt="الأرضيات الهندسية المفتوحة" width="400" height="400" loading="lazy">
+                        <div class="badge">ELITE ART</div>
+                        <img
+                            src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732443/habib-landscape-boutique-seamless-outdoor-flooring.jpg_nlerds.jpg"
+                            srcset="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732443/habib-landscape-boutique-seamless-outdoor-flooring.jpg_nlerds.jpg 270w, https://res.cloudinary.com/dwa0e5sup/image/upload/w_600,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732443/habib-landscape-boutique-seamless-outdoor-flooring.jpg_nlerds.jpg 600w"
+                            sizes="(max-width: 768px) 46vw, 390px"
+                            alt="الأرضيات الهندسية المفتوحة"
+                            width="400"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
                     </div>
                     <div class="card-body">
                         <span>The Masterpiece</span>
@@ -449,7 +562,7 @@
                         <div class="price-note">المقايسة تتم فنياً بالموقع لضمان الدقة</div>
                     </div>
                     <div class="card-actions">
-                        <button type="button" class="btn-add-cart" onclick="quickAddToCart('46', 'الأرضيات الهندسية المفتوحة', 'marble', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732443/habib-landscape-boutique-seamless-outdoor-flooring.jpg_nlerds.jpg')" aria-label="أضف للمقايسة">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, '46', 'الأرضيات الهندسية المفتوحة', 'marble', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732443/habib-landscape-boutique-seamless-outdoor-flooring.jpg_nlerds.jpg')" aria-label="أضف الأرضيات الهندسية المفتوحة للمقايسة">
                             <i class="fas fa-cart-plus" aria-hidden="true"></i> أضف للمقايسة
                         </button>
                         <a href="../marble.html" class="btn-details">متجر الرخام والأسعار</a>
@@ -458,8 +571,16 @@
 
                 <div class="card">
                     <div class="img-wrapper">
-                        <div class="badge" style="background: var(--royal-green); color: white;">ELITE ART</div>
-                        <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732445/habib-boutique-elegant-garden-stairs-stone.jpg_okvykf.jpg" alt="السلالم الديكورية الفاخرة" width="400" height="400" loading="lazy">
+                        <div class="badge">ELITE ART</div>
+                        <img
+                            src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732445/habib-boutique-elegant-garden-stairs-stone.jpg_okvykf.jpg"
+                            srcset="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732445/habib-boutique-elegant-garden-stairs-stone.jpg_okvykf.jpg 270w, https://res.cloudinary.com/dwa0e5sup/image/upload/w_600,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732445/habib-boutique-elegant-garden-stairs-stone.jpg_okvykf.jpg 600w"
+                            sizes="(max-width: 768px) 46vw, 390px"
+                            alt="السلالم الديكورية الفاخرة"
+                            width="400"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
                     </div>
                     <div class="card-body">
                         <span>The Masterpiece</span>
@@ -468,7 +589,7 @@
                         <div class="price-note">المقايسة تتم فنياً بالموقع لضمان الدقة</div>
                     </div>
                     <div class="card-actions">
-                        <button type="button" class="btn-add-cart" onclick="quickAddToCart('51', 'السلالم الديكورية الفاخرة', 'marble', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732445/habib-boutique-elegant-garden-stairs-stone.jpg_okvykf.jpg')" aria-label="أضف للمقايسة">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, '51', 'السلالم الديكورية الفاخرة', 'marble', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732445/habib-boutique-elegant-garden-stairs-stone.jpg_okvykf.jpg')" aria-label="أضف السلالم الديكورية الفاخرة للمقايسة">
                             <i class="fas fa-cart-plus" aria-hidden="true"></i> أضف للمقايسة
                         </button>
                         <a href="../marble.html" class="btn-details">متجر الأحجار الديكورية</a>
@@ -477,8 +598,16 @@
 
                 <div class="card">
                     <div class="img-wrapper">
-                        <div class="badge" style="background: var(--royal-green); color: white;">ELITE ART</div>
-                        <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732688/habib-boutique-premium-stone-facade-design.jpg_uw9isg.jpg" alt="واجهات الحجر الهاشمي الكلاسيكية" width="400" height="400" loading="lazy">
+                        <div class="badge">ELITE ART</div>
+                        <img
+                            src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732688/habib-boutique-premium-stone-facade-design.jpg_uw9isg.jpg"
+                            srcset="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732688/habib-boutique-premium-stone-facade-design.jpg_uw9isg.jpg 270w, https://res.cloudinary.com/dwa0e5sup/image/upload/w_600,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732688/habib-boutique-premium-stone-facade-design.jpg_uw9isg.jpg 600w"
+                            sizes="(max-width: 768px) 46vw, 390px"
+                            alt="واجهات الحجر الهاشمي الكلاسيكية"
+                            width="400"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
                     </div>
                     <div class="card-body">
                         <span>The Masterpiece</span>
@@ -487,7 +616,7 @@
                         <div class="price-note">المقايسة تتم فنياً بالموقع لضمان الدقة</div>
                     </div>
                     <div class="card-actions">
-                        <button type="button" class="btn-add-cart" onclick="quickAddToCart('52', 'واجهات الحجر الهاشمي الكلاسيكية', 'marble', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732688/habib-boutique-premium-stone-facade-design.jpg_uw9isg.jpg')" aria-label="أضف للمقايسة">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, '52', 'واجهات الحجر الهاشمي الكلاسيكية', 'marble', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732688/habib-boutique-premium-stone-facade-design.jpg_uw9isg.jpg')" aria-label="أضف واجهات الحجر الهاشمي الكلاسيكية للمقايسة">
                             <i class="fas fa-cart-plus" aria-hidden="true"></i> أضف للمقايسة
                         </button>
                         <a href="../marble.html" class="btn-details">متجر الأحجار والأسعار</a>
@@ -496,8 +625,16 @@
 
                 <div class="card">
                     <div class="img-wrapper">
-                        <div class="badge" style="background: var(--royal-green); color: white;">ELITE ART</div>
-                        <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732689/habib-landscape-boutique-modern-exterior-wall-stone.jpg_gxrsvd.jpg" alt="واجهات المودرن العصرية" width="400" height="400" loading="lazy">
+                        <div class="badge">ELITE ART</div>
+                        <img
+                            src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732689/habib-landscape-boutique-modern-exterior-wall-stone.jpg_gxrsvd.jpg"
+                            srcset="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732689/habib-landscape-boutique-modern-exterior-wall-stone.jpg_gxrsvd.jpg 270w, https://res.cloudinary.com/dwa0e5sup/image/upload/w_600,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732689/habib-landscape-boutique-modern-exterior-wall-stone.jpg_gxrsvd.jpg 600w"
+                            sizes="(max-width: 768px) 46vw, 390px"
+                            alt="واجهات المودرن العصرية"
+                            width="400"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
                     </div>
                     <div class="card-body">
                         <span>The Masterpiece</span>
@@ -506,7 +643,7 @@
                         <div class="price-note">المقايسة تتم فنياً بالموقع لضمان الدقة</div>
                     </div>
                     <div class="card-actions">
-                        <button type="button" class="btn-add-cart" onclick="quickAddToCart('53', 'واجهات المودرن العصرية', 'marble', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732689/habib-landscape-boutique-modern-exterior-wall-stone.jpg_gxrsvd.jpg')" aria-label="أضف للمقايسة">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, '53', 'واجهات المودرن العصرية', 'marble', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732689/habib-landscape-boutique-modern-exterior-wall-stone.jpg_gxrsvd.jpg')" aria-label="أضف واجهات المودرن العصرية للمقايسة">
                             <i class="fas fa-cart-plus" aria-hidden="true"></i> أضف للمقايسة
                         </button>
                         <a href="../marble.html" class="btn-details">متجر الأحجار والأسعار</a>
@@ -515,8 +652,16 @@
 
                 <div class="card">
                     <div class="img-wrapper">
-                        <div class="badge" style="background: var(--royal-green); color: white;">ELITE ART</div>
-                        <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732690/habib-boutique-sophisticated-stone-wall-texture.jpg_llbui2.jpg" alt="جدارية التيكستشر الديكورية" width="400" height="400" loading="lazy">
+                        <div class="badge">ELITE ART</div>
+                        <img
+                            src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732690/habib-boutique-sophisticated-stone-wall-texture.jpg_llbui2.jpg"
+                            srcset="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732690/habib-boutique-sophisticated-stone-wall-texture.jpg_llbui2.jpg 270w, https://res.cloudinary.com/dwa0e5sup/image/upload/w_600,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732690/habib-boutique-sophisticated-stone-wall-texture.jpg_llbui2.jpg 600w"
+                            sizes="(max-width: 768px) 46vw, 390px"
+                            alt="جدارية التيكستشر الديكورية"
+                            width="400"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
                     </div>
                     <div class="card-body">
                         <span>The Masterpiece</span>
@@ -525,7 +670,7 @@
                         <div class="price-note">المقايسة تتم فنياً بالموقع لضمان الدقة</div>
                     </div>
                     <div class="card-actions">
-                        <button type="button" class="btn-add-cart" onclick="quickAddToCart('54', 'جدارية التيكستشر الديكورية', 'marble', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732690/habib-boutique-sophisticated-stone-wall-texture.jpg_llbui2.jpg')" aria-label="أضف للمقايسة">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, '54', 'جدارية التيكستشر الديكورية', 'marble', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732690/habib-boutique-sophisticated-stone-wall-texture.jpg_llbui2.jpg')" aria-label="أضف جدارية التيكستشر الديكورية للمقايسة">
                             <i class="fas fa-cart-plus" aria-hidden="true"></i> أضف للمقايسة
                         </button>
                         <a href="../marble.html" class="btn-details">متجر الأحجار والأسعار</a>
@@ -534,8 +679,16 @@
 
                 <div class="card">
                     <div class="img-wrapper">
-                        <div class="badge" style="background: var(--royal-green); color: white;">ELITE ART</div>
-                        <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732694/habib-boutique-architectural-stone-elements.jpg_ejc9bd.jpg" alt="الأعمدة والعناصر المعمارية" width="400" height="400" loading="lazy">
+                        <div class="badge">ELITE ART</div>
+                        <img
+                            src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732694/habib-boutique-architectural-stone-elements.jpg_ejc9bd.jpg"
+                            srcset="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732694/habib-boutique-architectural-stone-elements.jpg_ejc9bd.jpg 270w, https://res.cloudinary.com/dwa0e5sup/image/upload/w_600,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732694/habib-boutique-architectural-stone-elements.jpg_ejc9bd.jpg 600w"
+                            sizes="(max-width: 768px) 46vw, 390px"
+                            alt="الأعمدة والعناصر المعمارية"
+                            width="400"
+                            height="400"
+                            loading="lazy"
+                            decoding="async">
                     </div>
                     <div class="card-body">
                         <span>The Masterpiece</span>
@@ -544,27 +697,26 @@
                         <div class="price-note">المقايسة تتم فنياً بالموقع لضمان الدقة</div>
                     </div>
                     <div class="card-actions">
-                        <button type="button" class="btn-add-cart" onclick="quickAddToCart('56', 'الأعمدة والعناصر المعمارية', 'marble', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732694/habib-boutique-architectural-stone-elements.jpg_ejc9bd.jpg')" aria-label="أضف للمقايسة">
+                        <button type="button" class="btn-add-cart" onclick="safeAddToCart(this, '56', 'الأعمدة والعناصر المعمارية', 'marble', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775732694/habib-boutique-architectural-stone-elements.jpg_ejc9bd.jpg')" aria-label="أضف الأعمدة والعناصر المعمارية للمقايسة">
                             <i class="fas fa-cart-plus" aria-hidden="true"></i> أضف للمقايسة
                         </button>
                         <a href="../marble.html" class="btn-details">متجر الرخام والأسعار</a>
                     </div>
                 </div>
-
             </div>
 
             <!-- حاسبة الرخام وتجليد الواجهات -->
-            <section class="calculator-box" style="background:#fff; padding:30px; border-radius:20px; border:2px solid var(--gold); margin:60px 0;">
-                <h3 style="color:var(--royal-green); text-align:center; margin-top:0;">حاسبة الرخام وتجليد الواجهات المبدئية</h3>
-                <p style="text-align:center; color:#555; font-size:1rem; margin-bottom:20px;">احسب التكلفة التقديرية لأعمال توريد وتركيب الرخام أو الحجر الهاشمي الخاص بواجهتك.</p>
-                <div style="display:flex; flex-wrap:wrap; gap:20px; justify-content:center;">
-                    <div style="flex:1; min-width:200px;">
-                        <label style="display:block; font-weight:bold; margin-bottom:5px; color:var(--royal-green);">مساحة الواجهة أو الجدار (متر مربع):</label>
-                        <input type="number" id="facadeArea" placeholder="مثلاً: 100" style="width:100%; padding:12px; border:1px solid #ccc; border-radius:8px; font-size:1.1rem; box-sizing:border-box;">
+            <section class="calculator-box" aria-labelledby="calcHeading">
+                <h2 id="calcHeading">حاسبة الرخام وتجليد الواجهات المبدئية</h2>
+                <p style="text-align:center; color:#555; font-size:1rem; margin:0 0 22px;">احسب التكلفة التقديرية لأعمال توريد وتركيب الرخام أو الحجر الهاشمي الخاص بواجهتك (تقدير مبدئي قبل المعاينة).</p>
+                <div class="calc-grid">
+                    <div class="calc-field">
+                        <label for="facadeArea">مساحة الواجهة أو الجدار (متر مربع):</label>
+                        <input type="number" id="facadeArea" min="1" step="any" inputmode="decimal" placeholder="مثلاً: 100">
                     </div>
-                    <div style="flex:1; min-width:200px;">
-                        <label style="display:block; font-weight:bold; margin-bottom:5px; color:var(--royal-green);">نوع الخامة المبدئي:</label>
-                        <select id="stoneType" style="width:100%; padding:12px; border:1px solid #ccc; border-radius:8px; font-size:1.1rem; box-sizing:border-box; background:#fff;">
+                    <div class="calc-field">
+                        <label for="stoneType">نوع الخامة المبدئي:</label>
+                        <select id="stoneType">
                             <option value="350">حجر هاشمي هيصم / كريمي (بدءاً من 350 ج/متر)</option>
                             <option value="380">رخام جلالة / تريستا (بدءاً من 380 ج/متر)</option>
                             <option value="400">حجر مايكا ديكوري (بدءاً من 400 ج/متر)</option>
@@ -573,39 +725,12 @@
                     </div>
                 </div>
                 <div style="text-align:center; margin-top:25px;">
-                    <button onclick="calculateStoneAndSend()" style="background:var(--royal-green); color:white; padding:15px 40px; border:none; border-radius:40px; font-weight:900; cursor:pointer; font-size:1.1rem; transition:0.3s; box-shadow:0 10px 20px rgba(0,0,0,0.15);">
-                        احسب التكلفة واطلب المعاينة عبر واتساب <i class="fab fa-whatsapp"></i>
+                    <button type="button" class="calc-btn" onclick="calculateStoneAndSend()">
+                        احسب التكلفة واطلب المعاينة عبر واتساب <i class="fab fa-whatsapp" aria-hidden="true"></i>
                     </button>
                 </div>
+                <div id="calcResult" class="calc-result" role="status" aria-live="polite"></div>
             </section>
-
-            <script>
-            function calculateStoneAndSend() {
-                const area = document.getElementById('facadeArea').value;
-                const priceSelect = document.getElementById('stoneType');
-                const pricePerMeter = priceSelect.value;
-                const stoneName = priceSelect.options[priceSelect.selectedIndex].text.split('(')[0].trim();
-                
-                if (!area || area <= 0) {
-                    alert("من فضلك أدخل مساحة صحيحة للواجهة بالمتر المربع.");
-                    return;
-                }
-
-                // حساب التكلفة (ملاحظة: التركيب في الرخام قد يحتاج هدر 10%)
-                const areaWithWaste = Math.ceil(area * 1.10); 
-                const total = areaWithWaste * pricePerMeter;
-
-                const message = `مرحباً حبيب ستور، لقد استخدمت حاسبة الواجهات من موقعكم وأريد طلب توريد وتركيب:
-- نوع الخامة المطلوبة: ${stoneName}
-- مساحة الواجهة: ${area} متر مربع
-- المساحة الشاملة للهدر التقريبي (10%): ${areaWithWaste} متر مربع
-- التكلفة التقديرية (بناءً على السعر المبدئي): ${total} جنيه
-أريد حجز معاينة هندسية دقيقة لتأكيد المقاسات وتحديد طريقة التركيب (ميكانيكي/مونة).`;
-                
-                const whatsappUrl = `https://api.whatsapp.com/send?phone=201505543649&text=${encodeURIComponent(message)}`;
-                window.open(whatsappUrl, '_blank');
-            }
-            </script>
 
             <div class="stats-banner">
                 <div class="stat-item">
@@ -623,34 +748,40 @@
             </div>
 
             <div class="mid-video-container">
-                <video autoplay loop muted playsinline preload="none" poster="https://res.cloudinary.com/dwa0e5sup/video/upload/w_1200,q_auto,f_auto,e_accelerate:-20,c_fill,g_center,e_vignette,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_100,o_80/fl_layer_apply,g_south_east,x_20,y_20/v1775693447/habib-landscape-luxury-design_qzbdi3.jpg">
-                    <source src="https://res.cloudinary.com/dwa0e5sup/video/upload/w_800,q_auto:eco,vc_auto,f_auto,e_accelerate:-20,c_fill,g_center,e_vignette,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_100,o_80/fl_layer_apply,g_south_east,x_20,y_20/v1775693447/habib-landscape-luxury-design_qzbdi3.mp4" type="video/mp4">
+                <video
+                    id="midVideo"
+                    muted
+                    loop
+                    playsinline
+                    preload="none"
+                    poster="https://res.cloudinary.com/dwa0e5sup/video/upload/w_1200,q_auto,f_auto,e_accelerate:-20,c_fill,g_center,e_vignette,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_100,o_80/fl_layer_apply,g_south_east,x_20,y_20/v1775693447/habib-landscape-luxury-design_qzbdi3.jpg"
+                    aria-hidden="true">
                 </video>
             </div>
 
-            <!-- Conversational FAQ Section for AI Search Grounding -->
+            <!-- Conversational FAQ Section -->
             <section class="faq-section">
                 <h2>أسئلة يطرحها عملاؤنا عن رخام وأحجار الواجهات</h2>
                 <div class="faq-item">
-                    <h4>أيهما أفضل لعزل الحرارة في واجهات الفلل: الحجر الهاشمي أم الرخام؟</h4>
+                    <h3>أيهما أفضل لعزل الحرارة في واجهات الفلل: الحجر الهاشمي أم الرخام؟</h3>
                     <p>الحجر الهاشمي (تحديداً الهيصم) يتفوق في العزل الحراري بسبب مساميته وسماكته. ومع ذلك، يمكن للرخام تقديم عزل ممتاز جداً إذا تم تركيبه بالطريقة الميكانيكية التي تترك فراغاً هوائياً عازلاً خلف الألواح، وهو ما ننفذه باحترافية وأمان في حبيب ستور.</p>
                 </div>
                 <div class="faq-item">
-                    <h4>هل يمكن دمج الحجر الهاشمي مع الرخام في واجهة واحدة؟</h4>
+                    <h3>هل يمكن دمج الحجر الهاشمي مع الرخام في واجهة واحدة؟</h3>
                     <p>نعم، وهذا هو الاتجاه الأكثر فخامة حالياً! يتم استخدام الحجر الهاشمي ككسوة أساسية للواجهة لمتانته، ويُستخدم الرخام الطبيعي (أو حجر المايكا) لتطعيم الأعمدة، مداخل البوابات، وحول النوافذ لخلق تباين بصري رائع يبرز تفاصيل الفيلا.</p>
                 </div>
             </section>
 
-            <!-- Spider Web Section: Internal Linking to Hub Content -->
-            <section class="spider-web-links">
+            <!-- Internal Linking to Hub Content -->
+            <section class="spider-web-links" aria-label="أدلة هندسية مرتبطة">
                 <a href="../blog/08-villa-walls-entrances-stone-marble-cladding.html" class="spider-btn">
-                    <i class="fas fa-book-open"></i> الدليل الشامل لتجليد أسوار ومداخل الفلل
+                    <i class="fas fa-book-open" aria-hidden="true"></i> الدليل الشامل لتجليد أسوار ومداخل الفلل
                 </a>
                 <a href="../blog/10-hashmi-stone-vs-marble-facades-comparison.html" class="spider-btn">
-                    <i class="fas fa-balance-scale"></i> مقارنة: الحجر الهاشمي أم الرخام الطبيعي؟
+                    <i class="fas fa-balance-scale" aria-hidden="true"></i> مقارنة: الحجر الهاشمي أم الرخام الطبيعي؟
                 </a>
                 <a href="../blog/07-waterfalls-indoor-stone-decor-marble.html" class="spider-btn">
-                    <i class="fas fa-water"></i> دمج الرخام في الشلالات والنوافير المنزلية
+                    <i class="fas fa-water" aria-hidden="true"></i> دمج الرخام في الشلالات والنوافير المنزلية
                 </a>
             </section>
 
@@ -681,52 +812,55 @@
             </div>
 
             <div class="related-section">
-                <h3>تكتمل اللوحة الفنية مع إضافاتنا الهندسية</h3>
-                <div class="horizontal-slider" id="relatedSlider">
-                    <!-- Cards will be injected here via JS -->
-                </div>
+                <h2>تكتمل اللوحة الفنية مع إضافاتنا الهندسية</h2>
+                <div class="horizontal-slider" id="relatedSlider"></div>
             </div>
-        </div> 
+        </div>
     </main>
-    
+
     <div id="smartGlassSlider">
         <a href="grass-gallery.html" class="smart-glass-item">
-            <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_150,q_auto,f_auto/v1775700146/grass-50mm.jpg_jksw1m.jpg" alt="معرض النجيل الملكي" width="50" height="50" loading="lazy">
+            <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_150,q_auto,f_auto/v1775700146/grass-50mm.jpg_jksw1m.jpg" alt="معرض النجيل الملكي" width="50" height="50" loading="lazy" decoding="async">
             <span>معرض النجيل</span>
         </a>
         <a href="white-marble.html" class="smart-glass-item">
-            <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_150,q_auto,f_auto/v1775785655/zalat-mix-colors_pptjvl.jpg" alt="معرض الزلط والديكور" width="50" height="50" loading="lazy">
+            <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_150,q_auto,f_auto/v1775785655/zalat-mix-colors_pptjvl.jpg" alt="معرض الزلط والديكور" width="50" height="50" loading="lazy" decoding="async">
             <span>معرض الزلط</span>
         </a>
         <a href="trees.html" class="smart-glass-item">
-            <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_150,q_auto,f_auto/v1775785894/Banana_Palmo_idrc9m.jpg" alt="معرض الأشجار والنخيل" width="50" height="50" loading="lazy">
+            <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_150,q_auto,f_auto/v1775785894/Banana_Palmo_idrc9m.jpg" alt="معرض الأشجار والنخيل" width="50" height="50" loading="lazy" decoding="async">
             <span>معرض الأشجار</span>
         </a>
     </div>
 
-    <div class="catalog-float-btn" onclick="openCatalog('marble')" style="position: fixed; bottom: 105px; right: 40px; background: var(--royal-green); color: white; padding: 12px 25px; border-radius: 50px; cursor: pointer; z-index: 1000; font-weight: 800; display: flex; align-items: center; gap: 10px; box-shadow: 0 10px 25px rgba(0,0,0,0.25); border: 1px solid var(--gold); transition: 0.3s; will-change: transform;">
+    <button type="button" class="catalog-float-btn" onclick="openCatalog('marble')">
         <i class="fas fa-camera" aria-hidden="true"></i> شاهد سابقة أعمالنا
-    </div>
+    </button>
 
-    <a href="https://wa.me/201505543649" target="_blank" rel="noopener" class="expert-btn" aria-label="تواصل معنا عبر الواتساب للاستشارة والمقايسة">
+    <a href="https://wa.me/201505543649" target="_blank" rel="noopener noreferrer" class="expert-btn" aria-label="تواصل معنا عبر الواتساب للاستشارة والمقايسة">
         <i class="fab fa-whatsapp" style="font-size: 1.6rem;" aria-hidden="true"></i>
         <span>استشارة هندسية ومقايسة مجانية</span>
     </a>
 
     <div id="catalogLightbox" class="catalog-lightbox" onclick="closeCatalog(event)">
-        <button class="close-btn" onclick="closeCatalog(event)" aria-label="إغلاق المعرض">&times;</button>
+        <button type="button" class="close-btn" onclick="closeCatalog(event)" aria-label="إغلاق المعرض">&times;</button>
         <div class="slider-container">
-            <button class="nav-arrow nav-left" onclick="prevCatalogImage(); event.stopPropagation();" aria-label="الصورة السابقة للعمل"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
-            <img id="catalogMainImage" src="" alt="سابقة أعمال Habib Store" width="800" height="600" loading="lazy">
-            <button class="nav-arrow nav-right" onclick="nextCatalogImage(); event.stopPropagation();" aria-label="الصورة التالية للعمل"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+            <button type="button" class="nav-arrow nav-left" onclick="prevCatalogImage(); event.stopPropagation();" aria-label="الصورة السابقة للعمل"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+            <img id="catalogMainImage" src="" alt="سابقة أعمال Habib Store" width="800" height="600" loading="lazy" decoding="async">
+            <button type="button" class="nav-arrow nav-right" onclick="nextCatalogImage(); event.stopPropagation();" aria-label="الصورة التالية للعمل"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
         </div>
-        <button class="order-design-btn" onclick="orderCurrentDesign(); event.stopPropagation();">
+        <button type="button" class="order-design-btn" onclick="orderCurrentDesign(); event.stopPropagation();">
             أريد تنفيذ هذه اللوحة <i class="fab fa-whatsapp" style="font-size: 1.3rem;" aria-hidden="true"></i>
         </button>
     </div>
 
     <footer>
         <p class="footer-brand">HABIB STORE</p>
+        <p style="margin: 6px 0 18px; font-size: 0.95rem;">
+            <i class="fas fa-map-marker-alt" style="color: var(--gold);" aria-hidden="true"></i> شارع 105، المعادي، القاهرة، مصر
+            &nbsp;|&nbsp;
+            <a href="tel:+201505543649" dir="ltr" style="color: inherit; text-decoration: none; font-weight: 700;">+20 150 554 3649</a>
+        </p>
 
         <div class="footer-grid">
             <div class="footer-group">
@@ -753,11 +887,91 @@
                 let cart = JSON.parse(localStorage.getItem('cart')) || [];
                 let count = cart.reduce((total, item) => total + (item.quantity || 1), 0);
                 const badge = document.getElementById('cartCount');
-                if(badge) badge.textContent = count;
-            } catch(e) { console.error("Cart Error", e); }
+                if (badge) badge.textContent = count;
+            } catch (e) {
+                console.error("Cart Error", e);
+            }
         }
         updateCartCount();
         window.addEventListener('storage', updateCartCount);
+        window.addEventListener('pageshow', updateCartCount);
+
+        function safeAddToCart(btn, id, name, category, imgUrl) {
+            if (typeof quickAddToCart !== 'function') {
+                alert('جاري تحميل قائمة المقايسة — برجاء المحاولة بعد ثانية أو التواصل عبر واتساب.');
+                return;
+            }
+            quickAddToCart(id, name, category, imgUrl);
+
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({
+                event: 'marble_add_to_quote',
+                product_id: id,
+                product_name: name
+            });
+
+            if (btn) {
+                if (btn._resetTimer) clearTimeout(btn._resetTimer);
+                btn.classList.add('added');
+                btn.innerHTML = '<i class="fas fa-check-circle" aria-hidden="true"></i> تمت الإضافة للمقايسة';
+                btn._resetTimer = setTimeout(function() {
+                    btn.classList.remove('added');
+                    btn.innerHTML = '<i class="fas fa-cart-plus" aria-hidden="true"></i> أضف للمقايسة';
+                }, 2200);
+            }
+        }
+
+        function calculateStoneAndSend() {
+            const areaRaw = parseFloat(document.getElementById('facadeArea').value);
+            const priceSelect = document.getElementById('stoneType');
+            const pricePerMeter = parseFloat(priceSelect.value);
+            const stoneName = priceSelect.options[priceSelect.selectedIndex].text.split('(')[0].trim();
+
+            if (!Number.isFinite(areaRaw) || areaRaw <= 0) {
+                alert("من فضلك أدخل مساحة صحيحة للواجهة بالمتر المربع.");
+                return;
+            }
+
+            // Round to 6 decimals before ceil to avoid IEEE-754 float errors (e.g. 100 * 1.10 = 110.00000000000001)
+            const areaWithWaste = Math.ceil(Number((areaRaw * 1.10).toFixed(6)));
+            const total = Math.round(areaWithWaste * pricePerMeter);
+            const formattedTotal = total.toLocaleString('en-US');
+
+            const message = `مرحباً حبيب ستور، لقد استخدمت حاسبة الواجهات من موقعكم وأريد طلب توريد وتركيب:
+- نوع الخامة المطلوبة: ${stoneName}
+- مساحة الواجهة: ${areaRaw} متر مربع
+- المساحة الشاملة للهدر التقريبي (10%): ${areaWithWaste} متر مربع
+- التكلفة التقديرية (بناءً على السعر المبدئي): ${formattedTotal} جنيه
+أريد حجز معاينة هندسية دقيقة لتأكيد المقاسات وتحديد طريقة التركيب (ميكانيكي/مونة).`;
+
+            const whatsappUrl = `https://wa.me/201505543649?text=${encodeURIComponent(message)}`;
+
+            const resultBox = document.getElementById('calcResult');
+            if (resultBox) {
+                resultBox.textContent = '';
+                const summary = document.createElement('div');
+                summary.textContent = `المساحة شاملة الهدر التقريبي (10%): ${areaWithWaste} م² | التكلفة المبدئية: ${formattedTotal} جنيه (${stoneName})`;
+                const link = document.createElement('a');
+                link.href = whatsappUrl;
+                link.target = '_blank';
+                link.rel = 'noopener noreferrer';
+                link.innerHTML = '<i class="fab fa-whatsapp" aria-hidden="true"></i> إرسال المقايسة عبر واتساب';
+                resultBox.appendChild(summary);
+                resultBox.appendChild(link);
+                resultBox.style.display = 'block';
+            }
+
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({
+                event: 'marble_calculator_submit',
+                material_name: stoneName,
+                area_sqm: areaRaw,
+                area_with_waste: areaWithWaste,
+                estimated_total_egp: total
+            });
+
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        }
 
         const complements = [
             { name: "معرض وتوريد النجيل الملكي", img: "https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto/v1775700336/grass-40mm.jpg_bokwik.jpg", link: "grass-gallery.html", desc: "نجيل صناعي بكثافة عالية جداً للفلل والقصور." },
@@ -766,22 +980,84 @@
         ];
 
         const slider = document.getElementById('relatedSlider');
-        if(slider) {
-            complements.forEach(item => {
-                slider.innerHTML += `
-                    <a href="${item.link}" class="glass-product-card" aria-label="رابط إلى ${item.name}">
-                        <img src="${item.img}" alt="صورة ${item.name}" loading="lazy" width="280" height="160">
-                        <h4>${item.name}</h4>
-                        <p>${item.desc}</p>
-                    </a>
-                `;
-            });
+        if (slider) {
+            slider.innerHTML = complements.map(item => `
+                <a href="${item.link}" class="glass-product-card" aria-label="رابط إلى ${item.name}">
+                    <img src="${item.img}" alt="صورة ${item.name}" loading="lazy" decoding="async" width="280" height="160">
+                    <h3>${item.name}</h3>
+                    <p>${item.desc}</p>
+                </a>
+            `).join('');
         }
 
-        setTimeout(() => {
+        function revealSmartSlider() {
             const smartSlider = document.getElementById('smartGlassSlider');
-            if(smartSlider) smartSlider.classList.add('visible');
-        }, 5000);
+            if (smartSlider) smartSlider.classList.add('visible');
+        }
+
+        window.addEventListener('load', function() {
+            setTimeout(revealSmartSlider, window.innerWidth <= 768 ? 8000 : 5000);
+        });
+
+        function loadVideoSource(videoElement, sourceUrl) {
+            if (!videoElement || videoElement.dataset.loaded === 'true') return;
+            const source = document.createElement('source');
+            source.src = sourceUrl;
+            source.type = 'video/mp4';
+            videoElement.appendChild(source);
+            videoElement.dataset.loaded = 'true';
+            videoElement.load();
+            const playPromise = videoElement.play();
+            if (playPromise !== undefined) playPromise.catch(() => {});
+        }
+
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                loadVideoSource(
+                    document.getElementById('heroVideo'),
+                    'https://res.cloudinary.com/dwa0e5sup/video/upload/w_800,q_auto:eco,vc_auto,f_auto,e_accelerate:-20,c_fill,g_center,e_vignette,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_100,o_80/fl_layer_apply,g_south_east,x_20,y_20/v1775693481/habib-outdoor-luxury-vibes_grcz5f.mp4'
+                );
+            }, 1200);
+
+            const midVid = document.getElementById('midVideo');
+            if (!midVid) return;
+            const midUrl = 'https://res.cloudinary.com/dwa0e5sup/video/upload/w_800,q_auto:eco,vc_auto,f_auto,e_accelerate:-20,c_fill,g_center,e_vignette,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_100,o_80/fl_layer_apply,g_south_east,x_20,y_20/v1775693447/habib-landscape-luxury-design_qzbdi3.mp4';
+
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver((entries, obs) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            loadVideoSource(midVid, midUrl);
+                            obs.unobserve(midVid);
+                        }
+                    });
+                }, { rootMargin: '250px 0px' });
+                observer.observe(midVid);
+            } else {
+                setTimeout(() => loadVideoSource(midVid, midUrl), 3500);
+            }
+        });
+
+        document.addEventListener('click', function(event) {
+            const waTarget = event.target.closest('a[href*="wa.me"]');
+            if (waTarget) {
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({
+                    event: 'marble_whatsapp_conversion',
+                    cta_location: 'whatsapp_click',
+                    link_url: waTarget.href
+                });
+            }
+            const telTarget = event.target.closest('a[href^="tel:"]');
+            if (telTarget) {
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({
+                    event: 'marble_whatsapp_conversion',
+                    cta_location: 'phone_call_click',
+                    link_url: telTarget.href
+                });
+            }
+        });
     </script>
 </body>
 </html>
