@@ -1,6 +1,11 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
+    <!-- Initialize dataLayer before lazy-loaded GTM so zero early clicks are lost -->
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    </script>
+
     <!-- Microsoft Clarity -->
     <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
@@ -34,12 +39,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Habib Store | Premium artificial grass supply and installation for villas and estates in Cairo, New Cairo, and Sheikh Zayed using European-grade materials.">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="author" content="Habib Store">
     <title>Luxury Artificial Grass in Cairo | Habib Store</title>
 
     <!-- Updated Favicon from Cloudinary -->
     <link rel="icon" href="https://res.cloudinary.com/dwa0e5sup/image/upload/c_pad,w_192,h_192,f_auto/v1775695027/My%20Brand/Habib_Landscape_Boutique_lfd7am.png" type="image/png" sizes="192x192">
     <link rel="apple-touch-icon" href="https://res.cloudinary.com/dwa0e5sup/image/upload/c_pad,w_192,h_192,f_auto/v1775695027/My%20Brand/Habib_Landscape_Boutique_lfd7am.png">
+    <link rel="manifest" href="/manifest.json">
 
     <link rel="preconnect" href="https://res.cloudinary.com" crossorigin>
     <link rel="dns-prefetch" href="https://res.cloudinary.com">
@@ -53,10 +60,17 @@
     <link rel="alternate" hreflang="en-EG" href="https://habib-landscape-boutique.com/products/gallery-en.html">
     <link rel="alternate" hreflang="x-default" href="https://habib-landscape-boutique.com/products/gallery-en.html">
 
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_EG">
+    <meta property="og:site_name" content="Habib Store">
     <meta property="og:title" content="Habib Store | Luxury Artificial Grass in Cairo">
     <meta property="og:description" content="Premium supply and installation for villas and gardens. We design nature to reflect the privacy of your private world.">
     <meta property="og:image" content="https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto:eco,f_auto,w_600/v1775695027/My%20Brand/Habib_Landscape_Boutique_lfd7am.png">
     <meta property="og:url" content="https://habib-landscape-boutique.com/products/gallery-en.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Habib Store | Luxury Artificial Grass in Cairo">
+    <meta name="twitter:description" content="Premium artificial grass supply and installation for villas and estates in Cairo, New Cairo, and Sheikh Zayed.">
+    <meta name="twitter:image" content="https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto:eco,f_auto,w_600/v1775695027/My%20Brand/Habib_Landscape_Boutique_lfd7am.png">
 
     <link rel="preload" href="../style.css" as="style">
     <link rel="stylesheet" href="../style.css">
@@ -66,15 +80,43 @@
 
     <script src="../main.js" defer></script>
 
+    <!-- Schema 1: BreadcrumbList -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://habib-landscape-boutique.com/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Luxury Artificial Grass Gallery",
+          "item": "https://habib-landscape-boutique.com/products/gallery-en.html"
+        }
+      ]
+    }
+    </script>
+
+    <!-- Schema 2: HomeAndConstructionBusiness (harmonized @id across the site) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "HomeAndConstructionBusiness",
+      "@id": "https://habib-landscape-boutique.com/#organization",
       "name": "Habib Store",
       "image": "https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto:eco,f_auto,w_600/v1775695027/My%20Brand/Habib_Landscape_Boutique_lfd7am.png",
-      "@id": "https://habib-landscape-boutique.com/",
       "url": "https://habib-landscape-boutique.com/",
+      "hasMap": "https://share.google/k9eOYEl5qNgi0W3uW",
       "telephone": "+201505543649",
+      "sameAs": [
+        "https://www.facebook.com/61559076547205/",
+        "https://share.google/k9eOYEl5qNgi0W3uW"
+      ],
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Street 105",
@@ -88,8 +130,40 @@
         "latitude": 29.9628,
         "longitude": 31.2590
       },
+      "areaServed": [
+        { "@type": "City", "name": "Cairo" },
+        { "@type": "Neighborhood", "name": "New Cairo" },
+        { "@type": "City", "name": "Sheikh Zayed" },
+        { "@type": "Neighborhood", "name": "Mivida" },
+        { "@type": "Neighborhood", "name": "Palm Hills" },
+        { "@type": "AdministrativeArea", "name": "North Coast Egypt" }
+      ],
       "description": "Luxury artificial grass for villas and estates in Cairo. Supply and installation with engineering supervision.",
       "priceRange": "$$$$"
+    }
+    </script>
+
+    <!-- Schema 3: WebPage -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Luxury Artificial Grass in Cairo | Habib Store",
+      "description": "Habib Store | Premium artificial grass supply and installation for villas and estates in Cairo, New Cairo, and Sheikh Zayed using European-grade materials.",
+      "url": "https://habib-landscape-boutique.com/products/gallery-en.html",
+      "inLanguage": "en-EG",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto:eco,f_auto,w_600/v1775695027/My%20Brand/Habib_Landscape_Boutique_lfd7am.png"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Habib Landscape Boutique",
+        "url": "https://habib-landscape-boutique.com/"
+      },
+      "publisher": {
+        "@id": "https://habib-landscape-boutique.com/#organization"
+      }
     }
     </script>
 
@@ -570,6 +644,7 @@
             cursor: pointer;
             text-decoration: none;
             font-weight: 700;
+            font-family: inherit;
             transition: 0.3s;
             display: flex;
             align-items: center;
@@ -700,12 +775,12 @@
             contain-intrinsic-size: 900px 380px;
         }
 
-        .related-section h3 {
+        .related-section h2 {
             color: var(--royal-green);
             text-align: center;
             font-weight: 800;
             font-size: 2.2rem;
-            margin-bottom: 50px;
+            margin: 0 0 50px;
         }
 
         .horizontal-slider {
@@ -750,7 +825,7 @@
             border: 1px solid #eee;
         }
 
-        .glass-product-card h4 {
+        .glass-product-card h3 {
             color: var(--royal-green);
             font-size: 1.2rem;
             margin: 0 0 10px 0;
@@ -805,6 +880,7 @@
             transition: 1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
             box-shadow: 0 15px 35px rgba(0,0,0,0.15);
             width: max-content;
+            max-width: calc(100vw - 24px);
         }
 
         #smartGlassSlider.visible {
@@ -857,7 +933,10 @@
             }
 
             #smartGlassSlider {
-                background: rgba(255,255,255,0.92);
+                background: rgba(255,255,255,0.94);
+                bottom: 138px;
+                padding: 8px 14px;
+                gap: 14px;
             }
 
             .card:hover,
@@ -927,7 +1006,7 @@
         <a href="https://habib-landscape-boutique.com/index.html" class="logo">HABIB STORE</a>
         <div class="header-actions">
             <a href="grass-gallery.html" class="lang-switch" aria-label="Switch to Arabic page" title="Arabic">
-                <i class="fas fa-globe"></i> AR
+                <i class="fas fa-globe" aria-hidden="true"></i> AR
             </a>
             <div class="header-premium-text">Premium Selection</div>
         </div>
@@ -964,7 +1043,6 @@
                 playsinline
                 preload="none"
                 poster="https://res.cloudinary.com/dwa0e5sup/video/upload/w_1200,q_auto:eco,f_auto,e_accelerate:-25,e_brightness:5,e_contrast:10/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_100,o_80/fl_layer_apply,g_north_east,x_20,y_20/v1775693440/decorative-white-pebbles-finish_nc4acd.jpg"
-                aria-label="Artificial grass before-and-after showcase video"
                 aria-hidden="true">
             </video>
 
@@ -974,16 +1052,16 @@
                 <p>Premium supply and installation for villas and estates. We design nature to reflect the privacy of your private world.</p>
 
                 <ul class="hero-features">
-                    <li><i class="fas fa-check-circle"></i> Extended engineering warranty</li>
-                    <li><i class="fas fa-check-circle"></i> Installation within 48 hours</li>
-                    <li><i class="fas fa-check-circle"></i> European-grade UV-resistant materials</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Extended engineering warranty</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Installation within 48 hours</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> European-grade UV-resistant materials</li>
                 </ul>
 
                 <div class="hero-ctas">
-                    <a href="https://wa.me/201505543649?text=Hello,%20I%20would%20like%20to%20book%20a%20free%20site%20inspection%20for%20my%20villa%20or%20garden." target="_blank" rel="noopener" class="hero-btn-primary">
+                    <a href="https://wa.me/201505543649?text=Hello,%20I%20would%20like%20to%20book%20a%20free%20site%20inspection%20for%20my%20villa%20or%20garden." target="_blank" rel="noopener noreferrer" class="hero-btn-primary">
                         <i class="fas fa-calendar-check" aria-hidden="true"></i> Book Free Inspection
                     </a>
-                    <a href="https://wa.me/201505543649?text=Hello,%20I%20have%20an%20inquiry%20about%20artificial%20grass%20supply%20and%20installation." target="_blank" rel="noopener" class="hero-btn-secondary">
+                    <a href="https://wa.me/201505543649?text=Hello,%20I%20have%20an%20inquiry%20about%20artificial%20grass%20supply%20and%20installation." target="_blank" rel="noopener noreferrer" class="hero-btn-secondary">
                         <i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp Inquiry
                     </a>
                 </div>
@@ -1003,7 +1081,7 @@
                 <div class="stat-item">
                     <h3>100%</h3>
                     <p>Client satisfaction with execution quality</p>
-                    <div class="stars-container">
+                    <div class="stars-container" aria-hidden="true">
                         <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
                     </div>
                 </div>
@@ -1019,6 +1097,8 @@
                         <div class="badge" style="background: var(--royal-green); color: white;">ENGINEER'S CHOICE</div>
                         <img
                             src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700146/grass-50mm.jpg_jksw1m.jpg"
+                            srcset="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700146/grass-50mm.jpg_jksw1m.jpg 270w, https://res.cloudinary.com/dwa0e5sup/image/upload/w_600,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700146/grass-50mm.jpg_jksw1m.jpg 600w"
+                            sizes="(max-width: 768px) 46vw, 390px"
                             alt="Luxury villa featuring 50mm artificial grass by Habib Store"
                             width="400"
                             height="400"
@@ -1030,14 +1110,14 @@
                         <h3>Habib Anatolian Nature (50mm)</h3>
                         <p>Royal-grade luxury for villas and estates, with a natural feel and exceptional density that enhances comfort and insulation.</p>
                         <div class="desc-bullets">
-                            <div><i class="fas fa-home"></i> Best for: Villas – Gardens – Rooftops – Estates</div>
-                            <div><i class="fas fa-clock"></i> Installation time: 1 to 3 days</div>
+                            <div><i class="fas fa-home" aria-hidden="true"></i> Best for: Villas – Gardens – Rooftops – Estates</div>
+                            <div><i class="fas fa-clock" aria-hidden="true"></i> Installation time: 1 to 3 days</div>
                         </div>
                     </div>
                     <div class="card-actions">
-                        <a href="#" onclick="quickAddToCart('grass-50', 'Habib Anatolian Nature (50mm)', 'grass', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700146/grass-50mm.jpg_jksw1m.jpg'); return false;" class="btn-add-cart" aria-label="Add 50mm grass to quotation list">
+                        <button type="button" onclick="quickAddToCart('grass-50', 'Habib Anatolian Nature (50mm)', 'grass', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700146/grass-50mm.jpg_jksw1m.jpg');" class="btn-add-cart" data-product-id="grass-50" data-product-name="Habib Anatolian Nature (50mm)" aria-label="Add 50mm grass to quotation list">
                             <i class="fas fa-cart-plus" aria-hidden="true"></i> Add to Quotation List
-                        </a>
+                        </button>
                         <a href="product.html?id=50" class="btn-details" aria-label="View 50mm grass details">Engineering Specifications</a>
                     </div>
                 </div>
@@ -1047,6 +1127,8 @@
                         <div class="badge">BEST SELLER</div>
                         <img
                             src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700336/grass-40mm.jpg_bokwik.jpg"
+                            srcset="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700336/grass-40mm.jpg_bokwik.jpg 270w, https://res.cloudinary.com/dwa0e5sup/image/upload/w_600,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700336/grass-40mm.jpg_bokwik.jpg 600w"
+                            sizes="(max-width: 768px) 46vw, 390px"
                             alt="Estate landscaping with Habib Bosphorus 40mm grass"
                             width="400"
                             height="400"
@@ -1058,14 +1140,14 @@
                         <h3>Habib Bosphorus Green (40mm)</h3>
                         <p>A rich, fade-resistant tone designed for elegant and continuous use in spacious gardens.</p>
                         <div class="desc-bullets">
-                            <div><i class="fas fa-home"></i> Best for: Villas – Gardens – Rooftops – Estates</div>
-                            <div><i class="fas fa-clock"></i> Installation time: 1 to 3 days</div>
+                            <div><i class="fas fa-home" aria-hidden="true"></i> Best for: Villas – Gardens – Rooftops – Estates</div>
+                            <div><i class="fas fa-clock" aria-hidden="true"></i> Installation time: 1 to 3 days</div>
                         </div>
                     </div>
                     <div class="card-actions">
-                        <a href="#" onclick="quickAddToCart('grass-40', 'Habib Bosphorus Green (40mm)', 'grass', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700336/grass-40mm.jpg_bokwik.jpg'); return false;" class="btn-add-cart" aria-label="Add 40mm grass to quotation list">
+                        <button type="button" onclick="quickAddToCart('grass-40', 'Habib Bosphorus Green (40mm)', 'grass', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700336/grass-40mm.jpg_bokwik.jpg');" class="btn-add-cart" data-product-id="grass-40" data-product-name="Habib Bosphorus Green (40mm)" aria-label="Add 40mm grass to quotation list">
                             <i class="fas fa-cart-plus" aria-hidden="true"></i> Add to Quotation List
-                        </a>
+                        </button>
                         <a href="product.html?id=40-24" class="btn-details" aria-label="View 40mm grass details">Engineering Specifications</a>
                     </div>
                 </div>
@@ -1075,6 +1157,8 @@
                         <div class="badge">LUXURY</div>
                         <img
                             src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700294/grass-30mm.jpg_g8cczk.jpg"
+                            srcset="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700294/grass-30mm.jpg_g8cczk.jpg 270w, https://res.cloudinary.com/dwa0e5sup/image/upload/w_600,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700294/grass-30mm.jpg_g8cczk.jpg 600w"
+                            sizes="(max-width: 768px) 46vw, 390px"
                             alt="Luxury rooftop garden designed with Habib 30mm grass"
                             width="400"
                             height="400"
@@ -1086,14 +1170,14 @@
                         <h3>Habib Natural Soft (30mm)</h3>
                         <p>The perfect balance between softness and durability, making it a top choice for villa rooftops and private seating areas.</p>
                         <div class="desc-bullets">
-                            <div><i class="fas fa-home"></i> Best for: Villas – Gardens – Rooftops – Estates</div>
-                            <div><i class="fas fa-clock"></i> Installation time: 1 to 3 days</div>
+                            <div><i class="fas fa-home" aria-hidden="true"></i> Best for: Villas – Gardens – Rooftops – Estates</div>
+                            <div><i class="fas fa-clock" aria-hidden="true"></i> Installation time: 1 to 3 days</div>
                         </div>
                     </div>
                     <div class="card-actions">
-                        <a href="#" onclick="quickAddToCart('grass-30', 'Habib Natural Soft (30mm)', 'grass', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700294/grass-30mm.jpg_g8cczk.jpg'); return false;" class="btn-add-cart" aria-label="Add 30mm grass to quotation list">
+                        <button type="button" onclick="quickAddToCart('grass-30', 'Habib Natural Soft (30mm)', 'grass', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700294/grass-30mm.jpg_g8cczk.jpg');" class="btn-add-cart" data-product-id="grass-30" data-product-name="Habib Natural Soft (30mm)" aria-label="Add 30mm grass to quotation list">
                             <i class="fas fa-cart-plus" aria-hidden="true"></i> Add to Quotation List
-                        </a>
+                        </button>
                         <a href="product.html?id=30-18" class="btn-details" aria-label="View 30mm grass details">Engineering Specifications</a>
                     </div>
                 </div>
@@ -1107,7 +1191,6 @@
                     playsinline
                     preload="none"
                     poster="https://res.cloudinary.com/dwa0e5sup/video/upload/w_1200,q_auto:eco,f_auto,e_accelerate:-20,c_fill,g_center,e_vignette,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_100,o_80/fl_layer_apply,g_south_east,x_20,y_20/v1775693447/habib-landscape-luxury-design_qzbdi3.jpg"
-                    aria-label="Artificial grass and landscape project showcase video"
                     aria-hidden="true">
                 </video>
             </div>
@@ -1118,6 +1201,8 @@
                         <div class="badge">PRACTICAL</div>
                         <img
                             src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700311/grass-11mm.jpg_i6fcam.jpg"
+                            srcset="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700311/grass-11mm.jpg_i6fcam.jpg 270w, https://res.cloudinary.com/dwa0e5sup/image/upload/w_600,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700311/grass-11mm.jpg_i6fcam.jpg 600w"
+                            sizes="(max-width: 768px) 46vw, 390px"
                             alt="Wall cladding and pathways with Habib 11mm grass"
                             width="400"
                             height="400"
@@ -1129,14 +1214,14 @@
                         <h3>Habib Practical Green (11mm)</h3>
                         <p>Practical and refined engineered solutions for decorative walls and side pathways.</p>
                         <div class="desc-bullets">
-                            <div><i class="fas fa-home"></i> Best for: Pathways – Schools – Decorative Walls</div>
-                            <div><i class="fas fa-clock"></i> Installation time: 1 to 3 days</div>
+                            <div><i class="fas fa-home" aria-hidden="true"></i> Best for: Pathways – Schools – Decorative Walls</div>
+                            <div><i class="fas fa-clock" aria-hidden="true"></i> Installation time: 1 to 3 days</div>
                         </div>
                     </div>
                     <div class="card-actions">
-                        <a href="#" onclick="quickAddToCart('grass-11', 'Habib Practical Green (11mm)', 'grass', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700311/grass-11mm.jpg_i6fcam.jpg'); return false;" class="btn-add-cart" aria-label="Add 11mm grass to quotation list">
+                        <button type="button" onclick="quickAddToCart('grass-11', 'Habib Practical Green (11mm)', 'grass', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700311/grass-11mm.jpg_i6fcam.jpg');" class="btn-add-cart" data-product-id="grass-11" data-product-name="Habib Practical Green (11mm)" aria-label="Add 11mm grass to quotation list">
                             <i class="fas fa-cart-plus" aria-hidden="true"></i> Add to Quotation List
-                        </a>
+                        </button>
                         <a href="product.html?id=11" class="btn-details" aria-label="View 11mm grass details">Engineering Specifications</a>
                     </div>
                 </div>
@@ -1146,6 +1231,8 @@
                         <div class="badge">SMART</div>
                         <img
                             src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700325/grass-6mm.jpg_zvt4du.jpg"
+                            srcset="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700325/grass-6mm.jpg_zvt4du.jpg 270w, https://res.cloudinary.com/dwa0e5sup/image/upload/w_600,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700325/grass-6mm.jpg_zvt4du.jpg 600w"
+                            sizes="(max-width: 768px) 46vw, 390px"
                             alt="Decorative 6mm turf from Habib Store"
                             width="400"
                             height="400"
@@ -1157,14 +1244,14 @@
                         <h3>Habib Eco Green (6mm)</h3>
                         <p>A smart and economical option for wall coverings and complementary landscape accents.</p>
                         <div class="desc-bullets">
-                            <div><i class="fas fa-home"></i> Best for: Walls – Side Paths – Showrooms</div>
-                            <div><i class="fas fa-clock"></i> Installation time: 1 to 3 days</div>
+                            <div><i class="fas fa-home" aria-hidden="true"></i> Best for: Walls – Side Paths – Showrooms</div>
+                            <div><i class="fas fa-clock" aria-hidden="true"></i> Installation time: 1 to 3 days</div>
                         </div>
                     </div>
                     <div class="card-actions">
-                        <a href="#" onclick="quickAddToCart('grass-6', 'Habib Eco Green (6mm)', 'grass', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700325/grass-6mm.jpg_zvt4du.jpg'); return false;" class="btn-add-cart" aria-label="Add 6mm grass to quotation list">
+                        <button type="button" onclick="quickAddToCart('grass-6', 'Habib Eco Green (6mm)', 'grass', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775700325/grass-6mm.jpg_zvt4du.jpg');" class="btn-add-cart" data-product-id="grass-6" data-product-name="Habib Eco Green (6mm)" aria-label="Add 6mm grass to quotation list">
                             <i class="fas fa-cart-plus" aria-hidden="true"></i> Add to Quotation List
-                        </a>
+                        </button>
                         <a href="product.html?id=6" class="btn-details" aria-label="View 6mm grass details">Engineering Specifications</a>
                     </div>
                 </div>
@@ -1174,6 +1261,8 @@
                         <div class="badge">BEST VALUE</div>
                         <img
                             src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775849160/nagel_habib_turky_lsx54o.jpg"
+                            srcset="https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775849160/nagel_habib_turky_lsx54o.jpg 270w, https://res.cloudinary.com/dwa0e5sup/image/upload/w_600,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775849160/nagel_habib_turky_lsx54o.jpg 600w"
+                            sizes="(max-width: 768px) 46vw, 390px"
                             alt="Premium Turkish 20mm turf from Habib Store"
                             width="400"
                             height="400"
@@ -1185,15 +1274,15 @@
                         <h3>Habib Turkish Premium (20mm)</h3>
                         <p>Premium Turkish turf with a natural look and smart value, ideal for rooftops, seating areas, and medium-use spaces, with excellent sun resistance and long-term color stability.</p>
                         <div class="desc-bullets">
-                            <div><i class="fas fa-home"></i> Best for: Rooftops – Seating Areas – Small Gardens</div>
-                            <div><i class="fas fa-clock"></i> Installation time: Within 48 hours</div>
+                            <div><i class="fas fa-home" aria-hidden="true"></i> Best for: Rooftops – Seating Areas – Small Gardens</div>
+                            <div><i class="fas fa-clock" aria-hidden="true"></i> Installation time: Within 48 hours</div>
                         </div>
                     </div>
                     <div class="card-actions">
-                        <a href="#" onclick="quickAddToCart('grass-20', 'Habib Turkish Premium (20mm)', 'grass', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775849160/nagel_habib_turky_lsx54o.jpg'); return false;" class="btn-add-cart" aria-label="Add 20mm grass to quotation list">
+                        <button type="button" onclick="quickAddToCart('grass-20', 'Habib Turkish Premium (20mm)', 'grass', 'https://res.cloudinary.com/dwa0e5sup/image/upload/w_270,q_auto:eco,f_auto,e_contrast:10,e_brightness:5/l_My%20Brand:Habib_Landscape_Boutique_lfd7am,w_80,o_90/fl_layer_apply,g_south_east,x_15,y_15/v1775849160/nagel_habib_turky_lsx54o.jpg');" class="btn-add-cart" data-product-id="grass-20" data-product-name="Habib Turkish Premium (20mm)" aria-label="Add 20mm grass to quotation list">
                             <i class="fas fa-cart-plus" aria-hidden="true"></i> Add to Quotation List
-                        </a>
-                        <a href="product.html?id=20" class="btn-details" aria-label="View 20mm grass details">Engineering Specifications</a>
+                        </button>
+                        <a href="product.html?id=turkey-20" class="btn-details" aria-label="View 20mm grass details">Engineering Specifications</a>
                     </div>
                 </div>
             </div>
@@ -1229,7 +1318,7 @@
             </div>
 
             <div class="related-section">
-                <h3>Complete the Masterpiece with Our Engineered Additions</h3>
+                <h2>Complete the Masterpiece with Our Engineered Additions</h2>
                 <div class="horizontal-slider" id="relatedSlider"></div>
             </div>
         </div>
@@ -1270,30 +1359,35 @@
         </a>
     </div>
 
-    <div class="catalog-float-btn" onclick="openCatalog('nageel')" style="position: fixed; bottom: 105px; right: 40px; background: var(--royal-green); color: white; padding: 12px 25px; border-radius: 50px; cursor: pointer; z-index: 1000; font-weight: 800; display: flex; align-items: center; gap: 10px; box-shadow: 0 10px 25px rgba(0,0,0,0.25); border: 1px solid var(--gold); transition: 0.3s; will-change: transform;">
+    <button type="button" class="catalog-float-btn" onclick="openCatalog('nageel')" style="position: fixed; bottom: 105px; right: 40px; background: var(--royal-green); color: white; padding: 12px 25px; border-radius: 50px; cursor: pointer; z-index: 1000; font-weight: 800; font-family: inherit; font-size: 1rem; line-height: 1.2; display: flex; align-items: center; gap: 10px; box-shadow: 0 10px 25px rgba(0,0,0,0.25); border: 1px solid var(--gold); transition: 0.3s; will-change: transform;">
         <i class="fas fa-camera" aria-hidden="true"></i> View Our Portfolio
-    </div>
+    </button>
 
-    <a href="https://wa.me/201505543649" target="_blank" rel="noopener" class="expert-btn" aria-label="Contact Habib engineer on WhatsApp for consultation">
+    <a href="https://wa.me/201505543649" target="_blank" rel="noopener noreferrer" class="expert-btn" aria-label="Contact Habib engineer on WhatsApp for consultation">
         <i class="fab fa-whatsapp" style="font-size: 1.6rem;" aria-hidden="true"></i>
         <span>Free VIP Engineering Consultation</span>
     </a>
 
     <div id="catalogLightbox" class="catalog-lightbox" onclick="closeCatalog(event)">
-        <button class="close-btn" onclick="closeCatalog(event)" aria-label="Close gallery">&times;</button>
+        <button type="button" class="close-btn" onclick="closeCatalog(event)" aria-label="Close gallery">&times;</button>
         <div class="slider-container">
-            <button class="nav-arrow nav-left" onclick="prevCatalogImage(); event.stopPropagation();" aria-label="Previous project image"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+            <button type="button" class="nav-arrow nav-left" onclick="prevCatalogImage(); event.stopPropagation();" aria-label="Previous project image"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
             <img id="catalogMainImage" src="" alt="Habib Store portfolio" width="800" height="600" loading="lazy" decoding="async">
-            <button class="nav-arrow nav-right" onclick="nextCatalogImage(); event.stopPropagation();" aria-label="Next project image"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+            <button type="button" class="nav-arrow nav-right" onclick="nextCatalogImage(); event.stopPropagation();" aria-label="Next project image"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
         </div>
         <p id="catalogDescription" style="color: white; text-align: center; margin-top: 15px; font-weight: bold; font-size: 1.1rem; display: none;"></p>
-        <button class="order-design-btn" onclick="orderCurrentDesign(); event.stopPropagation();">
+        <button type="button" class="order-design-btn" onclick="orderCurrentDesign(); event.stopPropagation();">
             I want this royal design implemented <i class="fab fa-whatsapp" style="font-size: 1.3rem;" aria-hidden="true"></i>
         </button>
     </div>
 
     <footer>
         <p class="footer-brand">HABIB STORE</p>
+        <p style="margin: 6px 0 18px; font-size: 0.95rem;">
+            <i class="fas fa-map-marker-alt" style="color: var(--gold);" aria-hidden="true"></i> Street 105, Maadi, Cairo, Egypt
+            &nbsp;|&nbsp;
+            <a href="tel:+201505543649" style="color: inherit; text-decoration: none; font-weight: 700;">+20 150 554 3649</a>
+        </p>
 
         <div class="footer-grid">
             <div class="footer-group">
@@ -1306,7 +1400,6 @@
                 <h4>Policies</h4>
                 <a href="https://habib-landscape-boutique.com/terms.html">Terms & Conditions</a>
                 <a href="https://habib-landscape-boutique.com/refund.html">Return & Exchange Policy</a>
-                <a href="https://habib-landscape-boutique.com/policy.html">Commitment Document & Inspection Policy</a>
                 <a href="https://habib-landscape-boutique.com/policy.html">Commitment Document & Inspection Policy</a>
             </div>
         </div>
@@ -1329,6 +1422,7 @@
 
         updateCartCount();
         window.addEventListener('storage', updateCartCount);
+        window.addEventListener('pageshow', updateCartCount);
 
         const complements = [
             {
@@ -1356,7 +1450,7 @@
             const cardsHTML = complements.map(item => `
                 <a href="${item.link}" class="glass-product-card" aria-label="Link to ${item.name}">
                     <img src="${item.img}" alt="Image of ${item.name}" loading="lazy" decoding="async" width="280" height="160">
-                    <h4>${item.name}</h4>
+                    <h3>${item.name}</h3>
                     <p>${item.desc}</p>
                 </a>
             `).join('');
@@ -1433,9 +1527,36 @@
             }
         });
 
-        window.pageshow = function () {
-            updateCartCount();
-        };
+        // Track WhatsApp, phone, and add-to-quote clicks in dataLayer
+        document.addEventListener('click', function (event) {
+            const waTarget = event.target.closest('a[href*="wa.me"]');
+            if (waTarget) {
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({
+                    event: 'grass_en_whatsapp_conversion',
+                    cta_location: 'whatsapp_click',
+                    link_url: waTarget.href
+                });
+            }
+            const telTarget = event.target.closest('a[href^="tel:"]');
+            if (telTarget) {
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({
+                    event: 'grass_en_whatsapp_conversion',
+                    cta_location: 'phone_call_click',
+                    link_url: telTarget.href
+                });
+            }
+            const cartBtn = event.target.closest('.btn-add-cart');
+            if (cartBtn && cartBtn.dataset.productId) {
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({
+                    event: 'grass_en_add_to_quote',
+                    product_id: cartBtn.dataset.productId,
+                    product_name: cartBtn.dataset.productName || ''
+                });
+            }
+        });
     </script>
 </body>
 </html>
