@@ -1,6 +1,11 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
+    <!-- Initialize dataLayer before lazy-loaded GTM so zero early clicks are lost -->
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    </script>
+
     <!-- Microsoft Clarity -->
     <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
@@ -32,108 +37,239 @@
             window.addEventListener(event, loadGTM, { once: true, passive: true });
         });
 
-        setTimeout(loadGTM, 2000);
+        setTimeout(loadGTM, 5500);
     });
     </script>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Habib Store | تفاصيل الأحجار الفاخرة والزلط للديكور واللاندسكيب. جودة احترافية وإشراف هندسي للتنفيذ في القصور والفلل بمصر.">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="author" content="Habib Store">
 
-    <!-- Favicon -->
+    <!-- Favicon & Manifest -->
     <link rel="icon" href="https://res.cloudinary.com/dwa0e5sup/image/upload/c_pad,w_192,h_192,f_auto/v1775695027/My%20Brand/Habib_Landscape_Boutique_lfd7am.png" type="image/png" sizes="192x192">
     <link rel="apple-touch-icon" href="https://res.cloudinary.com/dwa0e5sup/image/upload/c_pad,w_192,h_192,f_auto/v1775695027/My%20Brand/Habib_Landscape_Boutique_lfd7am.png">
+    <link rel="manifest" href="/manifest.json">
 
-    <title>تفاصيل الأحجار الفاخرة والزلط للديكور | Habib Store</title>
+    <title>Habib Black Royal Zalat | تفاصيل الأحجار والزلط للديكور | Habib Store</title>
+
+    <link rel="preconnect" href="https://res.cloudinary.com" crossorigin>
+    <link rel="dns-prefetch" href="https://res.cloudinary.com">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Preload default image for faster LCP -->
+    <link rel="preload" as="image" href="../assets/images/zalat/zalat-black-royal.jpg" fetchpriority="high">
 
     <link rel="canonical" href="https://habib-landscape-boutique.com/products/zalat.html">
     <link rel="alternate" hreflang="ar-EG" href="https://habib-landscape-boutique.com/products/zalat.html">
     <link rel="alternate" hreflang="x-default" href="https://habib-landscape-boutique.com/products/zalat.html">
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_EG">
+    <meta property="og:site_name" content="Habib Store">
+    <meta property="og:title" content="Habib Store | تفاصيل الأحجار الفاخرة والزلط للديكور">
+    <meta property="og:description" content="تفاصيل الأحجار الفاخرة والزلط للديكور واللاندسكيب. جودة احترافية وإشراف هندسي للتنفيذ في القصور والفلل بمصر.">
+    <meta property="og:image" content="https://habib-landscape-boutique.com/assets/images/zalat/zalat-black-royal.jpg">
+    <meta property="og:url" content="https://habib-landscape-boutique.com/products/zalat.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Habib Store | تفاصيل الأحجار الفاخرة والزلط للديكور">
+    <meta name="twitter:description" content="تفاصيل الأحجار الفاخرة والزلط للديكور واللاندسكيب. جودة احترافية وإشراف هندسي للتنفيذ في القصور والفلل بمصر.">
+    <meta name="twitter:image" content="https://habib-landscape-boutique.com/assets/images/zalat/zalat-black-royal.jpg">
+
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" as="style" crossorigin onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"></noscript>
+
     <link rel="stylesheet" href="../style.css">
     <script src="../main.js" defer></script>
 
+    <!-- Structured Data Graph (valid without Product offers/review/aggregateRating) -->
+    <script type="application/ld+json" id="pageSchema">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "HomeAndConstructionBusiness",
+          "@id": "https://habib-landscape-boutique.com/#organization",
+          "name": "Habib Store",
+          "image": "https://res.cloudinary.com/dwa0e5sup/image/upload/q_auto,f_auto,w_600/v1775695027/My%20Brand/Habib_Landscape_Boutique_lfd7am.png",
+          "url": "https://habib-landscape-boutique.com/",
+          "telephone": "+201505543649",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "شارع 105",
+            "addressLocality": "المعادي",
+            "addressRegion": "القاهرة",
+            "postalCode": "11728",
+            "addressCountry": "EG"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 29.9628,
+            "longitude": 31.2590
+          },
+          "areaServed": [
+            { "@type": "City", "name": "Cairo" },
+            { "@type": "City", "name": "Giza" },
+            { "@type": "Neighborhood", "name": "New Cairo" },
+            { "@type": "City", "name": "Sheikh Zayed" }
+          ],
+          "priceRange": "$$$$"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "الرئيسية",
+              "item": "https://habib-landscape-boutique.com/index.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "معرض الزلط والأحجار الديكورية",
+              "item": "https://habib-landscape-boutique.com/products/white-marble.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Habib Black Royal Zalat",
+              "item": "https://habib-landscape-boutique.com/products/zalat.html"
+            }
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://habib-landscape-boutique.com/products/zalat.html#webpage",
+          "name": "Habib Black Royal Zalat | Habib Store",
+          "description": "Habib Store | تفاصيل الأحجار الفاخرة والزلط للديكور واللاندسكيب. جودة احترافية وإشراف هندسي للتنفيذ في القصور والفلل بمصر.",
+          "url": "https://habib-landscape-boutique.com/products/zalat.html",
+          "inLanguage": "ar-EG",
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://habib-landscape-boutique.com/assets/images/zalat/zalat-black-royal.jpg"
+          },
+          "isPartOf": {
+            "@type": "WebSite",
+            "name": "Habib Landscape Boutique",
+            "url": "https://habib-landscape-boutique.com/"
+          },
+          "publisher": {
+            "@id": "https://habib-landscape-boutique.com/#organization"
+          }
+        }
+      ]
+    }
+    </script>
+
     <style>
         :root { --royal-green: #1a3c34; --gold: #c5a059; --soft-gray: #f8fafa; }
-        body { font-family: 'Cairo', sans-serif; background-color: var(--soft-gray); margin: 0; color: #333; line-height: 1.8; overflow-x: hidden; }
-        
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Cairo', sans-serif; background-color: var(--soft-gray); margin: 0; color: #333; line-height: 1.8; overflow-x: clip; }
+        img { max-width: 100%; }
+
+        .skip-link { position: absolute; top: -100px; right: 16px; background: var(--royal-green); color: #fff; padding: 10px 16px; border-radius: 6px; z-index: 2000; text-decoration: none; font-weight: 700; }
+        .skip-link:focus { top: 12px; }
+
         .cart-float { position: fixed; top: 70px; left: 20px; background: white; color: var(--royal-green); width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 5px 15px rgba(0,0,0,0.15); text-decoration: none; z-index: 1000; font-size: 1.2rem; transition: 0.3s; border: 1px solid rgba(197, 160, 89, 0.5); }
         .cart-float:hover { transform: scale(1.1) rotate(5deg); color: var(--gold); border-color: var(--gold); }
-        .cart-badge { position: absolute; top: -5px; right: -5px; background: var(--gold); color: white; font-size: 0.75rem; width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+        .cart-badge { position: absolute; top: -5px; right: -5px; background: var(--gold); color: var(--royal-green); font-size: 0.75rem; width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
 
-        .product-wrapper { max-width: 1200px; margin: 80px auto; padding: 0 20px; display: flex; flex-wrap: wrap; gap: 60px; align-items: flex-start; }
-        
-        .image-section { flex: 1.1; min-width: 350px; position: sticky; top: 40px; }
-        .main-display { width: 100%; border-radius: 25px; overflow: hidden; box-shadow: 0 25px 50px rgba(0,0,0,0.1); background: #fff; border: 1px solid rgba(0,0,0,0.05); padding: 15px; box-sizing: border-box; }
-        .main-display img { width: 100%; height: auto; max-height: 600px; object-fit: contain; display: block; transition: transform 0.6s ease; }
+        .breadcrumbs { max-width: 1200px; margin: 28px auto 0; padding: 0 20px; font-size: 0.9rem; color: #666; font-weight: 600; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+        .breadcrumbs a { color: var(--royal-green); text-decoration: none; }
+        .breadcrumbs a:hover { color: var(--gold); text-decoration: underline; }
+        .breadcrumbs span[aria-hidden="true"] { color: #999; }
+
+        .product-wrapper { max-width: 1200px; margin: 28px auto 80px; padding: 0 20px; display: flex; flex-wrap: wrap; gap: 60px; align-items: flex-start; }
+
+        .image-section { flex: 1.1; min-width: 320px; position: sticky; top: 40px; }
+        .main-display { width: 100%; border-radius: 25px; overflow: hidden; box-shadow: 0 25px 50px rgba(0,0,0,0.1); background: #fff; border: 1px solid rgba(0,0,0,0.05); padding: 15px; }
+        .main-display img { width: 100%; height: auto; max-height: 600px; object-fit: contain; display: block; transition: transform 0.6s ease; border-radius: 15px; }
         .main-display:hover img { transform: scale(1.02); }
 
-        .content-section { flex: 1; min-width: 320px; padding-top: 20px; }
-        .brand-tag { color: var(--gold); font-size: 0.9rem; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; display: block; margin-bottom: 5px; }
-        
-        .phone-trust { display: inline-flex; align-items: center; gap: 8px; background: rgba(26, 60, 52, 0.08); padding: 6px 15px; border-radius: 20px; font-weight: bold; color: var(--royal-green); margin-bottom: 15px; font-size: 0.9rem; border: 1px solid rgba(26, 60, 52, 0.1); direction: ltr; }
+        .content-section { flex: 1; min-width: 300px; padding-top: 10px; }
+        .brand-tag { color: var(--gold); font-size: 0.9rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; display: block; margin-bottom: 10px; }
 
-        .content-section h1 { font-size: 2.5rem; color: var(--royal-green); font-weight: 800; margin: 0 0 25px 0; line-height: 1.3; }
-        .luxury-line { width: 60px; height: 3px; background: var(--gold); margin-bottom: 30px; }
-        
-        .description-text { font-size: 1.15rem; color: #555; margin-bottom: 30px; text-align: justify; font-weight: 500; line-height: 1.9;}
-        
+        .phone-trust { display: inline-flex; align-items: center; gap: 8px; background: rgba(26, 60, 52, 0.08); padding: 6px 15px; border-radius: 20px; font-weight: bold; color: var(--royal-green); margin-bottom: 15px; font-size: 0.95rem; border: 1px solid rgba(26, 60, 52, 0.15); direction: ltr; text-decoration: none; transition: 0.3s; }
+        .phone-trust:hover { background: var(--royal-green); color: #fff; border-color: var(--royal-green); }
+
+        .content-section h1 { font-size: clamp(1.9rem, 4vw, 2.5rem); color: var(--royal-green); font-weight: 800; margin: 0 0 25px 0; line-height: 1.3; }
+        .luxury-line { width: 60px; height: 3px; background: var(--gold); margin-bottom: 30px; border-radius: 5px; }
+
+        .description-text { font-size: 1.15rem; color: #555; margin: 0 0 30px; text-align: right; font-weight: 500; line-height: 1.9; }
+
         .trust-badge { background: rgba(197, 160, 89, 0.08); border-right: 4px solid var(--gold); padding: 25px; border-radius: 12px; margin-bottom: 30px; }
-        .trust-badge h4 { color: var(--royal-green); margin: 0 0 10px 0; font-size: 1.2rem; font-weight: 800; display: flex; align-items: center; gap: 10px; }
-        .trust-badge p { margin: 0; font-size: 1.05rem; color: #555; font-weight: 600; line-height: 1.6; }
+        .trust-badge h2 { color: var(--royal-green); margin: 0 0 10px 0; font-size: 1.2rem; font-weight: 800; display: flex; align-items: center; gap: 10px; }
+        .trust-badge p { margin: 0; font-size: 1.05rem; color: #555; font-weight: 600; line-height: 1.7; }
 
-        .speed-badge { display: inline-flex; align-items: center; gap: 8px; background: #fff; border: 1px solid var(--gold); padding: 8px 15px; border-radius: 8px; color: var(--royal-green); font-weight: 700; font-size: 0.95rem; margin-bottom: 40px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+        .speed-badge { display: inline-flex; align-items: center; gap: 8px; background: #fff; border: 1px solid var(--gold); padding: 8px 15px; border-radius: 8px; color: var(--royal-green); font-weight: 700; font-size: 0.95rem; margin-bottom: 35px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
 
-        .features-list { list-style: none; padding: 0; margin-bottom: 50px; }
+        .features-list { list-style: none; padding: 0; margin: 0 0 45px; }
         .features-list li { margin-bottom: 18px; display: flex; align-items: center; gap: 15px; color: var(--royal-green); font-weight: 600; font-size: 1.05rem; }
-        .features-list li i { color: var(--gold); font-size: 1.3rem; }
+        .features-list li i { color: var(--gold); font-size: 1.3rem; flex-shrink: 0; }
+
+        .cta-box { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; margin-top: 40px; }
+
+        .add-to-cart-btn { background: var(--royal-green); color: white; border: none; padding: 15px 30px; border-radius: 30px; font-size: 1.1rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 10px; transition: 0.3s; box-shadow: 0 10px 20px rgba(26, 60, 52, 0.2); font-family: inherit; }
+        .add-to-cart-btn:hover { background: var(--gold); transform: translateY(-3px); box-shadow: 0 15px 25px rgba(197, 160, 89, 0.3); color: var(--royal-green); }
+        .add-to-cart-btn.added { background: #25d366; color: #fff; box-shadow: 0 10px 20px rgba(37, 211, 102, 0.3); }
+
+        .back-gallery { text-decoration: none; color: #555; font-size: 0.95rem; transition: 0.3s; display: inline-flex; align-items: center; gap: 10px; border-bottom: 1px solid transparent; padding-bottom: 3px; font-weight: 700; }
+        .back-gallery:hover { color: var(--royal-green); border-color: var(--royal-green); }
+
+        .spider-web-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 35px; }
+        .spider-btn { background: #fff; border: 1.5px solid var(--gold); color: var(--royal-green); padding: 10px 18px; border-radius: 25px; font-weight: 700; font-size: 0.9rem; text-decoration: none; transition: 0.3s; display: inline-flex; align-items: center; gap: 8px; }
+        .spider-btn:hover { background: var(--gold); color: #fff; transform: translateY(-2px); }
 
         .complements-section { margin-top: 50px; border-top: 1px solid #eaeaea; padding-top: 40px; }
-        .complements-section h3 { color: var(--royal-green); font-weight: 800; font-size: 1.5rem; margin-bottom: 25px; }
+        .complements-section h2 { color: var(--royal-green); font-weight: 800; font-size: 1.5rem; margin: 0 0 25px; }
         .slider-container { display: flex; gap: 20px; overflow-x: auto; padding-bottom: 20px; scrollbar-width: thin; }
         .slider-container::-webkit-scrollbar { height: 6px; }
         .slider-container::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 10px; }
-        .insta-card { min-width: 220px; display: block; text-decoration: none; border-radius: 15px; overflow: hidden; background: #fff; box-shadow: 0 10px 20px rgba(0,0,0,0.05); transition: 0.3s; border: 1px solid rgba(0,0,0,0.02); }
+        .insta-card { min-width: 220px; display: block; text-decoration: none; border-radius: 15px; overflow: hidden; background: #fff; box-shadow: 0 10px 20px rgba(0,0,0,0.05); transition: 0.3s; border: 1px solid rgba(0,0,0,0.04); }
         .insta-card:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); border-color: var(--gold); }
-        .insta-card img { width: 100%; height: 140px; object-fit: cover; }
+        .insta-card img { width: 100%; height: 140px; object-fit: cover; display: block; }
         .insta-card-info { padding: 15px; text-align: center; }
-        .insta-card-info h4 { margin: 0; color: var(--royal-green); font-size: 0.95rem; font-weight: 700; }
+        .insta-card-info h3 { margin: 0; color: var(--royal-green); font-size: 0.95rem; font-weight: 700; }
 
-        .cta-box { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; margin-top: 40px; }
-        
-        .add-to-cart-btn { background: var(--royal-green); color: white; border: none; padding: 15px 30px; border-radius: 30px; font-size: 1.1rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 10px; transition: 0.4s; box-shadow: 0 10px 20px rgba(26, 60, 52, 0.2); font-family: inherit; }
-        .add-to-cart-btn:hover { background: var(--gold); transform: translateY(-3px); box-shadow: 0 15px 25px rgba(197, 160, 89, 0.3); color: var(--royal-green); }
+        .expert-btn { position: fixed; bottom: 40px; right: 40px; background: #25d366; color: white; padding: 18px 35px; border-radius: 60px; text-decoration: none; box-shadow: 0 15px 35px rgba(37, 211, 102, 0.25); z-index: 1000; font-weight: 700; display: flex; align-items: center; gap: 15px; transition: 0.3s; }
+        .expert-btn:hover { transform: translateY(-5px) scale(1.03); background: #1ebe57; }
 
-        .back-gallery { text-decoration: none; color: #777; font-size: 0.95rem; transition: 0.3s; display: flex; align-items: center; gap: 10px; border-bottom: 1px solid transparent; padding-bottom: 3px; font-weight: 600; }
-        .back-gallery:hover { color: var(--royal-green); border-color: var(--royal-green); }
-
-        .expert-btn { position: fixed; bottom: 40px; left: 40px; background: #25d366; color: white; padding: 18px 35px; border-radius: 60px; text-decoration: none; box-shadow: 0 15px 35px rgba(37, 211, 102, 0.25); z-index: 1000; font-weight: 700; display: flex; align-items: center; gap: 15px; transition: 0.4s; animation: pulseBtn 2s infinite; }
-        @keyframes pulseBtn { 0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); } 70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); } 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); } }
-        .expert-btn:hover { transform: translateY(-5px) scale(1.05); background: #1ebe57; animation: none; }
-
-        @media (max-width: 768px) { 
-            .content-section h1 { font-size: 2.1rem; } 
-            .product-wrapper { margin: 40px auto; } 
-            .expert-btn { bottom: 20px; left: 20px; padding: 15px 25px; font-size: 0.9rem; animation: pulseBtnMobile 2s infinite; } 
-            @keyframes pulseBtnMobile { 0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); } 70% { box-shadow: 0 0 0 10px rgba(37, 211, 102, 0); } 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); } }
-            .expert-btn span { display: none; } 
-            .cta-box { flex-direction: column; align-items: stretch; } 
-            .add-to-cart-btn { width: 100%; justify-content: center; }
-        }
-
-        #smartGlassSlider { position: fixed; bottom: 110px; left: 50%; transform: translate(-50%, 200%); background: rgba(255, 255, 255, 0.65); backdrop-filter: blur(15px); -webkit-backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.4); border-radius: 20px; padding: 10px 20px; display: flex; gap: 20px; z-index: 999; transition: 1s cubic-bezier(0.175, 0.885, 0.32, 1.275); box-shadow: 0 15px 35px rgba(0,0,0,0.15); width: max-content; }
+        #smartGlassSlider { position: fixed; bottom: 110px; left: 50%; transform: translate(-50%, 200%); background: rgba(255, 255, 255, 0.65); backdrop-filter: blur(15px); -webkit-backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.4); border-radius: 20px; padding: 10px 20px; display: flex; gap: 20px; z-index: 999; transition: 1s cubic-bezier(0.175, 0.885, 0.32, 1.275); box-shadow: 0 15px 35px rgba(0,0,0,0.15); width: max-content; max-width: calc(100vw - 24px); }
         #smartGlassSlider.visible { transform: translate(-50%, 0); }
         .smart-glass-item { display: flex; flex-direction: column; align-items: center; text-decoration: none; transition: 0.3s; }
         .smart-glass-item:hover { transform: translateY(-5px); }
         .smart-glass-item img { width: 50px; height: 50px; object-fit: cover; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
         .smart-glass-item span { font-size: 0.75rem; color: var(--royal-green); font-weight: 800; margin-top: 5px; }
+
+        @media (max-width: 768px) {
+            .cart-float { top: 64px; left: 14px; width: 46px; height: 46px; }
+            .breadcrumbs { margin-top: 18px; padding: 0 14px; font-size: 0.82rem; }
+            .product-wrapper { margin: 18px auto 110px; padding: 0 14px; gap: 28px; }
+            .image-section { position: static; min-width: 0; width: 100%; }
+            .content-section { min-width: 0; width: 100%; padding-top: 0; }
+            .main-display { padding: 10px; border-radius: 18px; }
+            .expert-btn { bottom: 20px; right: 20px; padding: 14px 17px; border-radius: 50%; }
+            .expert-btn span { display: none; }
+            .cta-box { flex-direction: column; align-items: stretch; }
+            .add-to-cart-btn { width: 100%; justify-content: center; }
+            .back-gallery { justify-content: center; }
+            .spider-web-links { justify-content: center; }
+            #smartGlassSlider { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; background: rgba(255, 255, 255, 0.94); bottom: 92px; padding: 8px 14px; gap: 14px; }
+            .insta-card:hover, .smart-glass-item:hover, .main-display:hover img { transform: none !important; }
+        }
     </style>
 </head>
 <body>
 
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NT75WPGT" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+    <a class="skip-link" href="#main-content">تخطي إلى المحتوى</a>
 
     <header>
         <a href="https://habib-landscape-boutique.com/index.html" class="logo">HABIB STORE</a>
@@ -154,91 +290,123 @@
             <a href="https://habib-landscape-boutique.com/products/marble.html"><i class="fas fa-cubes" aria-hidden="true"></i> معرض الرخام</a>
             <a href="https://habib-landscape-boutique.com/products/white-marble.html"><i class="fas fa-gem" aria-hidden="true"></i> معرض الزلط</a>
             <a href="https://habib-landscape-boutique.com/products/trees.html"><i class="fas fa-tree" aria-hidden="true"></i> معرض الأشجار</a>
+            <a href="https://habib-landscape-boutique.com/blog/"><i class="fas fa-book-open" aria-hidden="true"></i> المدونة الهندسية</a>
             <a href="https://habib-landscape-boutique.com/contact.html" class="mobile-menu-contact-link"><i class="fas fa-envelope" aria-hidden="true"></i> اتصل بنا</a>
         </nav>
     </div>
 
-    <a href="https://habib-landscape-boutique.com/cart.html" class="cart-float" aria-label="قائمة المقايسة">
+    <a href="https://habib-landscape-boutique.com/cart.html" class="cart-float" aria-label="الذهاب إلى قائمة المقايسة" title="قائمة المقايسة">
         <i class="fas fa-clipboard-list" aria-hidden="true"></i>
         <span class="cart-badge" id="cartCount">0</span>
     </a>
 
-    <div class="product-wrapper">
-        <div class="image-section">
-            <div class="main-display">
-                <img id="productImage" src="" alt="Habib Luxury Stones" fetchpriority="high" onerror="this.src='../assets/images/zalat/zalat-black-royal.jpg'">
-            </div>
-        </div>
+    <main id="main-content">
+        <nav class="breadcrumbs" aria-label="مسار التنقل">
+            <a href="https://habib-landscape-boutique.com/index.html">الرئيسية</a>
+            <span aria-hidden="true">/</span>
+            <a href="https://habib-landscape-boutique.com/products/white-marble.html">معرض الزلط والأحجار الديكورية</a>
+            <span aria-hidden="true">/</span>
+            <span id="breadcrumbCurrent" aria-current="page">Habib Black Royal Zalat</span>
+        </nav>
 
-        <div class="content-section">
-            <span class="brand-tag">Habib Store | Premium Selection</span>
-            <div class="phone-trust"><i class="fas fa-phone-alt" aria-hidden="true"></i> +20 150 554 3649</div>
-
-            <h1 id="productTitle">جاري تحميل التفاصيل...</h1>
-            <div class="luxury-line"></div>
-            
-            <p class="description-text" id="productDescription">
-                لأننا في Habib Store ندرك أن التفاصيل الدقيقة هي ما يصنع الفارق في المشاريع الفاخرة، نقدم لكم هذا التكوين الطبيعي النادر. تم اختيار هذه الأحجار بعناية فائقة لتتكامل مع رؤيتكم الهندسية، مانحةً مساراتكم وواجهاتكم لمسة من الـ <strong>Modern Luxury</strong> والهدوء البصري الذي يليق بمكانتكم.
-            </p>
-
-            <div class="trust-badge">
-                <h4><i class="fas fa-hard-hat" aria-hidden="true"></i> توريد وتركيب بأيدي خبراء ومهندسين</h4>
-                <p>جمال الحجر يكتمل بالتركيب الدقيق. يتم توريد وتوزيع الزلط والأحجار تحت إشراف <strong>Professional Engineers</strong> لضمان تحقيق التباين البصري السليم وضمان <strong>Professional Finish</strong> يدوم لسنوات.</p>
-            </div>
-
-            <div class="speed-badge">
-                <i class="fas fa-stopwatch" aria-hidden="true"></i> معاينة فورية وتركيب هندسي دقيق في خلال 48 ساعة
+        <div class="product-wrapper">
+            <div class="image-section">
+                <div class="main-display">
+                    <img
+                        id="productImage"
+                        src="../assets/images/zalat/zalat-black-royal.jpg"
+                        alt="Habib Black Royal Zalat"
+                        width="800"
+                        height="800"
+                        fetchpriority="high"
+                        decoding="async"
+                        onerror="this.onerror=null;this.src='../assets/images/zalat/zalat-black-royal.jpg';">
+                </div>
             </div>
 
-            <ul class="features-list">
-                <li><i class="fas fa-check-double" aria-hidden="true"></i> انتقاء يدوي دقيق من أنقى المصادر الطبيعية</li>
-                <li><i class="fas fa-check-double" aria-hidden="true"></i> ثبات لوني يقاوم العوامل الجوية لسنوات</li>
-                <li><i class="fas fa-check-double" aria-hidden="true"></i> أبعاد متناسقة تخدم أرقى التصميمات الهندسية</li>
-                <li><i class="fas fa-check-double" aria-hidden="true"></i> لمسة طبيعية تعزز من طاقة المكان وهدوئه</li>
-            </ul>
-
-            <div class="cta-box">
-                <button id="addToCartBtn" class="add-to-cart-btn">
-                    <i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة
-                </button>
-
-                <a href="white-marble.html" class="back-gallery">
-                    <i class="fas fa-arrow-right" aria-hidden="true"></i> العودة إلى معرض الزلط والأحجار
+            <div class="content-section">
+                <span class="brand-tag">Habib Store | Premium Selection</span>
+                <a href="tel:+201505543649" class="phone-trust" aria-label="اتصل على رقم 01505543649">
+                    <i class="fas fa-phone-alt" aria-hidden="true"></i> +20 150 554 3649
                 </a>
-            </div>
 
-            <div class="complements-section">
-                <h3>يكتمل جمال حديقتك مع:</h3>
-                <div class="slider-container" id="complementary-slider">
-                    </div>
-            </div>
+                <h1 id="productTitle">Habib Black Royal Zalat</h1>
+                <div class="luxury-line"></div>
 
+                <p class="description-text" id="productDescription">
+                    لأننا في Habib Store ندرك أن التفاصيل الدقيقة هي ما يصنع الفارق في المشاريع الفاخرة، نقدم لكم هذا التكوين الطبيعي النادر. تم اختيار هذه الأحجار بعناية فائقة لتتكامل مع رؤيتكم الهندسية، مانحةً مساراتكم وواجهاتكم لمسة من الفخامة العصرية والهدوء البصري الذي يليق بمكانتكم.
+                </p>
+
+                <div class="trust-badge">
+                    <h2><i class="fas fa-hard-hat" aria-hidden="true"></i> توريد وتركيب بأيدي خبراء ومهندسين</h2>
+                    <p>جمال الحجر يكتمل بالتركيب الدقيق. يتم توريد وتوزيع الزلط والأحجار تحت إشراف <strong>مهندسين متخصصين</strong> لضمان تحقيق التباين البصري السليم والتشطيب الاحترافي الذي يدوم لسنوات.</p>
+                </div>
+
+                <div class="speed-badge">
+                    <i class="fas fa-stopwatch" aria-hidden="true"></i> معاينة فورية وتركيب هندسي دقيق في خلال 48 ساعة
+                </div>
+
+                <ul class="features-list">
+                    <li><i class="fas fa-check-double" aria-hidden="true"></i> انتقاء يدوي دقيق من أنقى المصادر الطبيعية</li>
+                    <li><i class="fas fa-check-double" aria-hidden="true"></i> ثبات لوني يقاوم العوامل الجوية لسنوات</li>
+                    <li><i class="fas fa-check-double" aria-hidden="true"></i> أبعاد متناسقة تخدم أرقى التصميمات الهندسية</li>
+                    <li><i class="fas fa-check-double" aria-hidden="true"></i> لمسة طبيعية تعزز من طاقة المكان وهدوئه</li>
+                </ul>
+
+                <div class="cta-box">
+                    <button type="button" id="addToCartBtn" class="add-to-cart-btn">
+                        <i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة
+                    </button>
+
+                    <a href="white-marble.html" class="back-gallery">
+                        <i class="fas fa-arrow-right" aria-hidden="true"></i> العودة إلى معرض الزلط والأحجار
+                    </a>
+                </div>
+
+                <div class="spider-web-links" aria-label="أدلة هندسية مرتبطة">
+                    <a href="../blog/01-luxury-roof-zalat-decor.html" class="spider-btn">
+                        <i class="fas fa-book-open" aria-hidden="true"></i> دليل تنسيق الرووف بالزلط الديكوري
+                    </a>
+                    <a href="../blog/09-stone-marble-zalat-supply-regions-egypt.html" class="spider-btn">
+                        <i class="fas fa-truck" aria-hidden="true"></i> خريطة توريد الزلط وتكلفة الشحن
+                    </a>
+                </div>
+
+                <div class="complements-section">
+                    <h2>يكتمل جمال حديقتك مع:</h2>
+                    <div class="slider-container" id="complementary-slider"></div>
+                </div>
+            </div>
         </div>
-    </div>
-    
+    </main>
+
     <div id="smartGlassSlider">
         <a href="grass-gallery.html" class="smart-glass-item">
-            <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_150,q_auto,f_auto/v1775700146/grass-50mm.jpg_jksw1m.jpg" alt="معرض النجيل" loading="lazy" width="50" height="50">
+            <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_150,q_auto,f_auto/v1775700146/grass-50mm.jpg_jksw1m.jpg" alt="معرض النجيل" loading="lazy" decoding="async" width="50" height="50">
             <span>معرض النجيل</span>
         </a>
         <a href="marble.html" class="smart-glass-item">
-            <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_150,q_auto:eco,f_auto/v1775732441/habib-landscape-boutique-luxury-wall-cladding-villa.jpg_xtxuid.jpg" alt="معرض الرخام" loading="lazy" width="50" height="50">
+            <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_150,q_auto:eco,f_auto/v1775732441/habib-landscape-boutique-luxury-wall-cladding-villa.jpg_xtxuid.jpg" alt="معرض الرخام" loading="lazy" decoding="async" width="50" height="50">
             <span>معرض الرخام</span>
         </a>
         <a href="trees.html" class="smart-glass-item">
-            <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_150,q_auto:eco,f_auto/v1775785894/Banana_Palmo_idrc9m.jpg" alt="معرض الأشجار" loading="lazy" width="50" height="50">
+            <img src="https://res.cloudinary.com/dwa0e5sup/image/upload/w_150,q_auto:eco,f_auto/v1775785894/Banana_Palmo_idrc9m.jpg" alt="معرض الأشجار" loading="lazy" decoding="async" width="50" height="50">
             <span>معرض الأشجار</span>
         </a>
     </div>
 
-
-    <a id="p-whatsapp" href="https://wa.me/201505543649" class="expert-btn" target="_blank" rel="noopener" aria-label="تواصل معنا عبر الواتساب للاستشارة والمقايسة">
-        <i class="fab fa-whatsapp" style="font-size: 1.5rem;" aria-hidden="true"></i>
+    <a id="p-whatsapp" href="https://wa.me/201505543649" class="expert-btn" target="_blank" rel="noopener noreferrer" aria-label="تواصل معنا عبر الواتساب للاستشارة والمقايسة">
+        <i class="fab fa-whatsapp" style="font-size: 1.6rem;" aria-hidden="true"></i>
         <span>استشارة هندسية ومقايسة مجانية</span>
     </a>
 
     <footer>
         <p class="footer-brand">HABIB STORE</p>
+        <p style="margin: 6px 0 18px; font-size: 0.95rem;">
+            <i class="fas fa-map-marker-alt" style="color: var(--gold);" aria-hidden="true"></i> شارع 105، المعادي، القاهرة، مصر
+            &nbsp;|&nbsp;
+            <a href="tel:+201505543649" dir="ltr" style="color: inherit; text-decoration: none; font-weight: 700;">+20 150 554 3649</a>
+        </p>
 
         <div class="footer-grid">
             <div class="footer-group">
@@ -276,81 +444,138 @@
         };
 
         const complements = [
-            { link: "grass-gallery.html", name: "معرض النجيل الفاخر", img: "modern-landscape-design.jpg", folder: "nageel" },
-            { link: "marble.html", name: "معرض الرخام", img: "marble-galala.jpg", folder: "marble" },
-            { link: "trees.html", name: "معرض الأشجار والنباتات", img: "Areca Palm.jpeg", folder: "Greenery" }
+            { link: "grass-gallery.html", name: "معرض النجيل الفاخر", img: "https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto/v1775700336/grass-40mm.jpg_bokwik.jpg" },
+            { link: "marble.html", name: "معرض الرخام", img: "https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto/v1775732441/habib-landscape-boutique-luxury-wall-cladding-villa.jpg_xtxuid.jpg" },
+            { link: "trees.html", name: "معرض الأشجار والنباتات", img: "https://res.cloudinary.com/dwa0e5sup/image/upload/w_400,q_auto,f_auto/v1775785894/Banana_Palmo_idrc9m.jpg" }
         ];
 
         const urlParams = new URLSearchParams(window.location.search);
-        const productId = urlParams.get('id');
+        const rawId = urlParams.get('id');
+        const productId = (rawId && Object.prototype.hasOwnProperty.call(zalatData, rawId)) ? rawId : 'black-royal';
         const product = zalatData[productId];
+        const productImgPath = '../assets/images/zalat/' + product.img;
+        const productAbsoluteImg = 'https://habib-landscape-boutique.com/assets/images/zalat/' + product.img;
 
         const displayImg = document.getElementById('productImage');
         const displayTitle = document.getElementById('productTitle');
+        const crumbCurrent = document.getElementById('breadcrumbCurrent');
 
-        const fallbackImg = '../assets/images/zalat/zalat-black-royal.jpg';
+        document.title = `${product.title} | Habib Store`;
+        const metaDesc = document.querySelector('meta[name="description"]');
+        if (metaDesc) metaDesc.setAttribute('content', `${product.title} — تفاصيل الأحجار الفاخرة والزلط للديكور واللاندسكيب من Habib Store. توريد وإشراف هندسي في مصر.`);
 
-        if (product) {
-            displayTitle.innerText = product.title;
-            displayImg.src = '../assets/images/zalat/' + product.img;
+        displayTitle.textContent = product.title;
+        displayImg.src = productImgPath;
+        displayImg.alt = product.title;
+        if (crumbCurrent) crumbCurrent.textContent = product.title;
 
-            const whatsappMsg = encodeURIComponent("تحياتي Habib Store، مهتم بمعرفة تفاصيل المقايسة لـ " + product.title);
-            document.getElementById('p-whatsapp').href = "https://wa.me/201505543649?text=" + whatsappMsg;
-        } else {
-            displayTitle.innerText = 'Habib Premium Stones';
-            displayImg.src = fallbackImg;
-        }
+        const whatsappMsg = encodeURIComponent("تحياتي Habib Store، مهتم بمعرفة تفاصيل المقايسة لـ " + product.title);
+        document.getElementById('p-whatsapp').href = "https://wa.me/201505543649?text=" + whatsappMsg;
 
-        let sliderHTML = '';
-        complements.forEach(item => {
-            sliderHTML += `
-                <a href="${item.link}" class="insta-card">
-                    <img src="../assets/images/${item.folder}/${item.img}" alt="${item.name}" loading="lazy" width="220" height="140">
+        (function syncSchema() {
+            const schemaEl = document.getElementById('pageSchema');
+            if (!schemaEl) return;
+            try {
+                const graphObj = JSON.parse(schemaEl.textContent);
+                if (!Array.isArray(graphObj['@graph'])) return;
+                graphObj['@graph'].forEach(node => {
+                    if (node['@type'] === 'WebPage') {
+                        node.name = `${product.title} | Habib Store`;
+                        node.primaryImageOfPage = { '@type': 'ImageObject', url: productAbsoluteImg };
+                    }
+                    if (node['@type'] === 'BreadcrumbList' && Array.isArray(node.itemListElement) && node.itemListElement[2]) {
+                        node.itemListElement[2].name = product.title;
+                    }
+                });
+                schemaEl.textContent = JSON.stringify(graphObj);
+            } catch (e) {
+                console.error("Schema Sync Error", e);
+            }
+        })();
+
+        const slider = document.getElementById('complementary-slider');
+        if (slider) {
+            slider.innerHTML = complements.map(item => `
+                <a href="${item.link}" class="insta-card" aria-label="رابط إلى ${item.name}">
+                    <img src="${item.img}" alt="${item.name}" loading="lazy" decoding="async" width="220" height="140">
                     <div class="insta-card-info">
-                        <h4>${item.name}</h4>
+                        <h3>${item.name}</h3>
                     </div>
-                </a>`;
-        });
-        document.getElementById('complementary-slider').innerHTML = sliderHTML;
+                </a>
+            `).join('');
+        }
 
         function updateCartCount() {
             try {
                 let cart = JSON.parse(localStorage.getItem('cart')) || [];
                 let count = cart.reduce((total, item) => total + (item.quantity || 1), 0);
                 const badge = document.getElementById('cartCount');
-                if(badge) badge.textContent = count;
-            } catch(e) {
-                console.error("Cart empty or error reading it.");
+                if (badge) badge.textContent = count;
+            } catch (e) {
+                console.error("Cart empty or error reading it.", e);
             }
         }
         updateCartCount();
         window.addEventListener('storage', updateCartCount);
+        window.addEventListener('pageshow', updateCartCount);
 
-        document.getElementById('addToCartBtn').addEventListener('click', function() {
-            if(!product) return;
-            
-            if (typeof quickAddToCart === 'function') {
-                quickAddToCart(productId, product.title, 'zalat', '../assets/images/zalat/' + product.img);
+        function safeAddToCart(btn) {
+            if (typeof quickAddToCart !== 'function') {
+                alert('جاري تحميل قائمة المقايسة — برجاء المحاولة بعد ثانية أو التواصل عبر واتساب.');
+                return;
             }
-            
-            let btn = this;
-            let originalText = btn.innerHTML;
-            btn.innerHTML = '<i class="fas fa-check-circle" aria-hidden="true"></i> تمت الإضافة للمقايسة بنجاح';
-            btn.style.background = '#25d366';
-            btn.style.color = 'white';
-            btn.style.boxShadow = '0 10px 20px rgba(37, 211, 102, 0.3)';
-            
-            setTimeout(() => {
-                btn.innerHTML = originalText;
-                btn.style.background = '';
-                btn.style.boxShadow = '';
-            }, 2500);
-        });
+            quickAddToCart(productId, product.title, 'zalat', productImgPath);
+
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({
+                event: 'zalat_detail_add_to_quote',
+                product_id: productId,
+                product_name: product.title
+            });
+
+            if (btn) {
+                if (btn._resetTimer) clearTimeout(btn._resetTimer);
+                btn.classList.add('added');
+                btn.innerHTML = '<i class="fas fa-check-circle" aria-hidden="true"></i> تمت الإضافة للمقايسة بنجاح';
+                btn._resetTimer = setTimeout(() => {
+                    btn.classList.remove('added');
+                    btn.innerHTML = '<i class="fas fa-plus-circle" aria-hidden="true"></i> أضف للمقايسة';
+                }, 2500);
+            }
+        }
+
+        const addToCartBtn = document.getElementById('addToCartBtn');
+        if (addToCartBtn) {
+            addToCartBtn.addEventListener('click', function() {
+                safeAddToCart(this);
+            });
+        }
 
         setTimeout(() => {
             const glassSlider = document.getElementById('smartGlassSlider');
-            if(glassSlider) glassSlider.classList.add('visible');
-        }, 5000);
+            if (glassSlider) glassSlider.classList.add('visible');
+        }, window.innerWidth <= 768 ? 8000 : 5000);
+
+        document.addEventListener('click', function(event) {
+            const waTarget = event.target.closest('a[href*="wa.me"]');
+            if (waTarget) {
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({
+                    event: 'zalat_detail_whatsapp_conversion',
+                    cta_location: 'whatsapp_click',
+                    link_url: waTarget.href
+                });
+            }
+            const telTarget = event.target.closest('a[href^="tel:"]');
+            if (telTarget) {
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({
+                    event: 'zalat_detail_phone_click',
+                    cta_location: 'phone_call_click',
+                    link_url: telTarget.href
+                });
+            }
+        });
     </script>
 </body>
 </html>
