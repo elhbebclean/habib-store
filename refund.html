@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="سياسة الاسترجاع والاستبدال الخاصة بـ Habib Store لخدمات توريد النجيل الصناعي، الزلط الديكوري، والرخام في مصر. استرجاع مجاني خلال 14 يوماً.">
+    <meta name="description" content="سياسة الاسترجاع والاستبدال الخاصة بـ Habib Store لمنتجات النجيل الصناعي، الزلط الديكوري، والأحجار والرخام في مصر. استرجاع مجاني خلال 14 يوماً.">
     <meta name="robots" content="index, follow">
     <title>سياسة الاسترجاع والاستبدال | حبيب ستور للاندسكيب</title>
 
@@ -15,47 +15,51 @@
     <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 
     <style>
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
         :root {
-            --green:#1a3c34;
-            --gold:#c5a059;
-            --bg:#f8f9fa;
-            --text:#222;
-            --muted:#555;
+            --green: #1a3c34;
+            --gold: #c5a059;
+            --bg: #f8f9fa;
+            --text: #222;
+            --muted: #555;
         }
 
-        body{
-            font-family:'Cairo',sans-serif;
-            background:var(--bg);
-            margin:0;
-            color:var(--text);
-            line-height:1.9;
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: var(--bg);
+            margin: 0;
+            color: var(--text);
+            line-height: 1.9;
         }
 
-        header{
-            position:sticky;
-            top:0;
-            background:white;
-            padding:16px 5%;
-            display:flex;
-            justify-content:space-between;
-            align-items:center;
-            border-bottom:1px solid rgba(0,0,0,0.05);
+        header {
+            position: sticky;
+            top: 0;
+            background: white;
+            padding: 16px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
             z-index: 1000;
         }
 
-        .logo{
-            font-family:'Amiri',serif;
-            font-size:24px;
-            color:var(--green);
-            text-decoration:none;
-            font-weight:700;
+        .logo {
+            font-family: 'Amiri', serif;
+            font-size: 24px;
+            color: var(--green);
+            text-decoration: none;
+            font-weight: 700;
             letter-spacing: 1px;
         }
 
-        .back{
-            text-decoration:none;
-            color:var(--green);
-            font-weight:bold;
+        .back {
+            text-decoration: none;
+            color: var(--green);
+            font-weight: bold;
             transition: 0.3s;
         }
 
@@ -63,36 +67,41 @@
             color: var(--gold);
         }
 
-        .container{
-            max-width:900px;
-            margin:auto;
-            padding:50px 20px;
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 50px 20px;
         }
 
-        h1{
-            font-family:'Amiri',serif;
-            color:var(--green);
-            margin-bottom:20px;
+        h1 {
+            font-family: 'Amiri', serif;
+            color: var(--green);
+            margin-top: 0;
+            margin-bottom: 20px;
             font-size: 36px;
         }
 
-        h2{
-            color:var(--green);
-            margin-top:35px;
+        h2 {
+            color: var(--green);
+            margin-top: 35px;
             font-size: 22px;
             border-right: 4px solid var(--gold);
             padding-right: 10px;
         }
 
-        p, li{
-            color:var(--muted);
+        p, li {
+            color: var(--muted);
         }
 
-        ul {
+        ul, ol {
             margin: 10px 0;
-            padding-right: 20px;
+            padding-right: 22px;
         }
-        
+
+        li {
+            margin-bottom: 6px;
+        }
+
         .highlight-box {
             background-color: rgba(197, 160, 89, 0.1);
             border-right: 4px solid var(--gold);
@@ -105,38 +114,78 @@
             margin: 0;
             color: var(--green);
             font-weight: 600;
-            font-size: 1.1rem;
+            font-size: 1.05rem;
         }
 
-        footer{
-            text-align:center;
-            padding:40px;
-            border-top:1px solid rgba(0,0,0,0.05);
-            margin-top:60px;
+        .contact-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 18px;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            padding: 10px 18px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            background: var(--green);
+            color: #fff;
+            transition: 0.3s;
+        }
+
+        .contact-btn.outline {
+            background: #fff;
+            color: var(--green);
+            border: 1.5px solid var(--green);
+        }
+
+        .contact-btn:hover {
+            opacity: 0.9;
+        }
+
+        .contact-number {
+            direction: ltr;
+            display: inline-block;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            border-top: 1px solid rgba(0, 0, 0, 0.05);
+            margin-top: 60px;
             background: white;
         }
 
-        .links{
-            margin-bottom:15px;
+        .links {
+            margin-bottom: 15px;
         }
 
-        .links a{
-            margin:0 10px;
-            color:#666;
-            text-decoration:none;
-            border-bottom:1px solid var(--gold);
+        .links a {
+            margin: 0 10px;
+            color: #666;
+            text-decoration: none;
+            border-bottom: 1px solid var(--gold);
         }
-        
+
         .links a:hover {
             color: var(--green);
         }
 
-        .contact-number {
-            color: var(--green);
-            font-weight: bold;
-            font-size: 18px;
-            direction: ltr;
-            display: inline-block;
+        @media (max-width: 600px) {
+            .container {
+                padding: 32px 16px;
+            }
+
+            h1 {
+                font-size: 30px;
+            }
+
+            .contact-btn {
+                width: 100%;
+                text-align: center;
+            }
         }
     </style>
 </head>
@@ -144,68 +193,72 @@
 <body>
 
 <header>
-    <a href="index.html" class="logo">HABIB STORE</a>
-    <a href="index.html" class="back">العودة للرئيسية</a>
+    <a href="/" class="logo">HABIB STORE</a>
+    <a href="/" class="back">العودة للرئيسية</a>
 </header>
 
-<div class="container">
+<main class="container">
 
     <h1>سياسة الاسترجاع والاستبدال</h1>
-    
+
     <div class="highlight-box">
         <p>
-            تتيح سياسة حبيب ستور (Habib Store) للعملاء طلب استرجاع أو استبدال جميع المنتجات (سواء كانت معيبة أو غير معيبة) خلال 14 يوماً من تاريخ استلام الطلب، مع إرجاع مجاني بالكامل بدون أي رسوم إضافية أو رسوم إعادة تخزين، ورد كامل المبلغ خلال 14 يوماً.
+            يتيح Habib Store لعملائه في جميع أنحاء جمهورية مصر العربية طلب استرجاع أو استبدال جميع المنتجات (سواء كانت معيبة أو غير معيبة) خلال 14 يوماً تقويمياً من تاريخ الاستلام، بإرجاع مجاني بالكامل وبدون أي رسوم إعادة تخزين، مع رد كامل المبلغ خلال مدة أقصاها 14 يوماً تقويمياً من تاريخ استلام المنتج المرتجع وفحصه.
         </p>
     </div>
 
     <p>
-        نلتزم في Habib Store بتوفير أعلى معايير الجودة لعملائنا في جميع أنحاء جمهورية مصر العربية، ونوفر سياسة استرجاع واستبدال مرنة وواضحة لجميع المنتجات المعروضة في متجرنا.
+        نلتزم في Habib Store بوضوح شروط البيع وما بعد البيع لجميع المنتجات المعروضة في متجرنا الإلكتروني.
     </p>
 
-    <h2>1. مدة الاسترجاع والاستبدال (14 يوماً)</h2>
+    <h2>1. مدة وحالات قبول الاسترجاع</h2>
     <ul>
-        <li>يحق للعميل طلب <strong>استرجاع أو استبدال</strong> المنتج خلال <strong>14 يوماً</strong> من تاريخ استلام الطلب.</li>
-        <li>نقبل طلبات الاسترجاع لكافة المنتجات سواء كانت <strong>معيبة (Defective)</strong> أو <strong>غير معيبة (Non-defective)</strong> في حال رغبة العميل في إرجاعها.</li>
+        <li>يحق للعميل طلب <strong>استرجاع أو استبدال</strong> المنتج خلال <strong>14 يوماً تقويمياً</strong> من تاريخ استلام الطلب.</li>
+        <li>تُقبل طلبات الإرجاع للمنتجات <strong>المعيبة</strong> أو <strong>غير المعيبة</strong> (في حال تغيير رأي العميل) ضمن المدة المحددة.</li>
     </ul>
 
-    <h2>2. شروط قبول المنتج المرتجع</h2>
+    <h2>2. شروط حالة المنتج المرتجع</h2>
     <ul>
-        <li>يجب أن يكون المنتج <strong>جديداً وفي حالته الأصلية (New condition)</strong> وغير مستخدم، وبنفس حالته وتغليفه الأصلي عند الاستلام.</li>
+        <li>يجب أن يكون المنتج <strong>جديداً وغير مستخدم وفي حالته الأصلية</strong> وبنفس تغليفه الأصلي عند الاستلام.</li>
     </ul>
 
     <h2>3. طرق الإرجاع المتاحة</h2>
-    <p>
-        يمكن للعميل إرجاع المنتجات بكل سهولة عبر إحدى الطريقتين التاليتين:
-    </p>
+    <p>يمكن للعميل إرجاع المنتجات عبر إحدى الطريقتين التاليتين:</p>
     <ul>
-        <li><strong>عن طريق البريد أو شركات الشحن (By mail):</strong> إرسال المنتج عبر شركة الشحن باستخدام بوليصة الإرجاع المجانية المرفقة أو المرسلة للعميل.</li>
-        <li><strong>التسليم المباشر في مقرنا (Drop-off location):</strong> تسليم المنتج مباشرة في مقر الشركة في <strong>شارع 105، المعادي، القاهرة</strong>.</li>
+        <li><strong>عن طريق البريد أو شركات الشحن:</strong> إرسال المنتج عبر شركة الشحن باستخدام بوليصة الإرجاع المجانية المرفقة داخل الشحنة عند الاستلام.</li>
+        <li><strong>التسليم المباشر في مقرنا:</strong> تسليم المنتج مباشرةً في مقر الشركة في <strong>شارع 105، المعادي، القاهرة، مصر</strong>، يومياً من <strong>10 صباحاً حتى 10 مساءً</strong>.</li>
     </ul>
 
-    <h2>4. تكلفة الشحن ورسوم إعادة التخزين</h2>
+    <h2>4. تكلفة الإرجاع ورسوم إعادة التخزين</h2>
     <ul>
-        <li><strong>تكلفة الإرجاع:</strong> مجانية بالكامل (0 ج.م) ويتحمل Habib Store تكلفة بوليصة الإرجاع.</li>
-        <li><strong>رسوم إعادة التخزين:</strong> لا توجد أي رسوم إعادة تخزين (No cost) على العميل.</li>
+        <li><strong>تكلفة الإرجاع:</strong> مجانية بالكامل (0 ج.م)، ويتحمل Habib Store تكلفة الشحن وبوليصة الإرجاع.</li>
+        <li><strong>رسوم إعادة التخزين:</strong> لا توجد أي رسوم إعادة تخزين على العميل.</li>
     </ul>
 
-    <h2>5. سياسة الاستبدال (Exchanges)</h2>
+    <h2>5. سياسة الاستبدال</h2>
     <p>
-        نقبل طلبات <strong>الاستبدال</strong> خلال <strong>14 يوماً</strong> من تاريخ الاستلام بنفس الشروط المذكورة أعلاه، مع تسوية فرق السعر إن وجد.
+        نقبل طلبات <strong>الاستبدال</strong> خلال <strong>14 يوماً تقويمياً</strong> من تاريخ الاستلام بنفس الشروط المذكورة أعلاه، مع تسوية فرق السعر إن وجد.
     </p>
 
-    <h2>6. مدة وطريقة رد الأموال (Refund Processing Time)</h2>
+    <h2>6. مدة وطريقة رد الأموال</h2>
     <ul>
-        <li>بعد استلام المنتج المرتجع وفحصه والتأكد من مطابقته للشروط، يتم رد كامل المبلغ المدفوع للعميل خلال مدة أقصاها <strong>14 يوماً</strong> بنفس وسيلة الدفع أو بالتحويل البنكي/النقدي حسب الاتفاق.</li>
+        <li>بعد استلام المنتج المرتجع وفحصه والتأكد من مطابقته للشروط، يتم رد كامل المبلغ المدفوع للعميل خلال مدة أقصاها <strong>14 يوماً تقويمياً</strong> بنفس وسيلة الدفع الأصلية أو عبر التحويل البنكي أو الدفع النقدي حسب الاتفاق.</li>
     </ul>
 
-    <h2>7. التواصل وطلب الاسترجاع</h2>
-    <p>
-        لبدء إجراءات الاسترجاع أو الاستبدال أو لأي استفسار، يسعدنا تواصلكم معنا عبر الواتساب أو الاتصال المباشر على الرقم:
-        <br>
-        <span class="contact-number">+201505543649</span>
-    </p>
+    <h2>7. خطوات طلب الاسترجاع أو الاستبدال</h2>
+    <ol>
+        <li>تواصل معنا خلال 14 يوماً تقويمياً من تاريخ الاستلام عبر الهاتف أو الواتساب، مع إرسال بيانات الطلب وسبب الإرجاع (وصور واضحة في حال وجود عيب).</li>
+        <li>نؤكد قبول الطلب ونرشدك لاستخدام بوليصة الإرجاع المجانية المرفقة داخل الشحنة (للإرجاع عبر الشحن)، أو نؤكد موعد التسليم المباشر في مقر المعادي.</li>
+        <li>يُسلَّم المنتج بحالته وتغليفه الأصلي عبر شركة الشحن أو مباشرةً في مقر الشركة.</li>
+        <li>بعد استلام المنتج وفحصه، نُتم الاستبدال أو نرد كامل المبلغ خلال مدة أقصاها 14 يوماً تقويمياً.</li>
+    </ol>
 
-</div>
+    <div class="contact-actions">
+        <a href="tel:+201505543649" class="contact-btn">اتصال: <span class="contact-number">+201505543649</span></a>
+        <a href="https://wa.me/201505543649" class="contact-btn outline" target="_blank" rel="noopener">طلب عبر واتساب</a>
+    </div>
+
+</main>
 
 <footer>
     <div class="links">
