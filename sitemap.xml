@@ -21,7 +21,7 @@
   <!-- إدارة العقارات والشقق الفندقية -->
   <url>
     <loc>https://habib-landscape-boutique.com/property-management-egypt.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
 
   <!-- متاجر المبيعات المباشرة -->
@@ -44,7 +44,7 @@
   <!-- معارض الإلهام البصري -->
   <url>
     <loc>https://habib-landscape-boutique.com/products/grass-gallery.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <image:image>
       <image:loc>https://res.cloudinary.com/dwa0e5sup/image/upload/w_1200,q_auto:eco,f_auto/v1775849160/nagel_habib_turky_lsx54o.jpg</image:loc>
     </image:image>
@@ -70,7 +70,7 @@
 
   <url>
     <loc>https://habib-landscape-boutique.com/products/trees.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
 
   <!-- صفحة المدونة الرئيسية -->
@@ -90,7 +90,7 @@
 
   <url>
     <loc>https://habib-landscape-boutique.com/blog/02-artificial-grass-installation-guide.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <image:image>
       <image:loc>https://res.cloudinary.com/dwa0e5sup/image/upload/w_1200,q_auto:eco,f_auto/v1775849160/nagel_habib_turky_lsx54o.jpg</image:loc>
     </image:image>
@@ -103,12 +103,12 @@
 
   <url>
     <loc>https://habib-landscape-boutique.com/blog/04-marble-natural-stone-facades-guide.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
 
   <url>
     <loc>https://habib-landscape-boutique.com/blog/05-modern-garden-walkways-landscape-design.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
 
   <url>
@@ -118,22 +118,22 @@
 
   <url>
     <loc>https://habib-landscape-boutique.com/blog/07-waterfalls-indoor-stone-decor-marble.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
 
   <url>
     <loc>https://habib-landscape-boutique.com/blog/08-villa-walls-entrances-stone-marble-cladding.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
 
   <url>
     <loc>https://habib-landscape-boutique.com/blog/09-stone-marble-zalat-supply-regions-egypt.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
 
   <url>
     <loc>https://habib-landscape-boutique.com/blog/10-hashmi-stone-vs-marble-facades-comparison.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
 
   <url>
@@ -197,11 +197,6 @@
   </url>
 
   <url>
-    <loc>https://habib-landscape-boutique.com/blog/23-villa-facades-stone-installation-egypt.html</loc>
-    <lastmod>2026-09-25</lastmod>
-  </url>
-
-  <url>
     <loc>https://habib-landscape-boutique.com/blog/24-artificial-grass-pebbles-landscaping-egypt.html</loc>
     <lastmod>2026-09-25</lastmod>
   </url>
@@ -228,11 +223,6 @@
 
   <url>
     <loc>https://habib-landscape-boutique.com/blog/29-landscape-and-facades-expert-guide-egypt.html</loc>
-    <lastmod>2026-09-25</lastmod>
-  </url>
-
-  <url>
-    <loc>https://habib-landscape-boutique.com/blog/30-habib-store-master-hub-network-egypt.html</loc>
     <lastmod>2026-09-25</lastmod>
   </url>
 
@@ -267,27 +257,42 @@
   <!-- صفحات الاتصال والسياسات -->
   <url>
     <loc>https://habib-landscape-boutique.com/contact.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
 
   <url>
     <loc>https://habib-landscape-boutique.com/privacy.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
 
   <url>
     <loc>https://habib-landscape-boutique.com/terms.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
 
   <url>
     <loc>https://habib-landscape-boutique.com/refund.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
 
   <url>
     <loc>https://habib-landscape-boutique.com/policy.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+
+
+  <!-- صفحات المنتجات المضافة -->
+  <url>
+    <loc>https://habib-landscape-boutique.com/products/product.html</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://habib-landscape-boutique.com/products/stones.html</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://habib-landscape-boutique.com/products/zalat.html</loc>
+    <lastmod>2027-01-02</lastmod>
   </url>
 
 </urlset>
